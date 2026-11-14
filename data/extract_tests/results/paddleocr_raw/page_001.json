@@ -1,0 +1,102 @@
+[
+  {
+    "text": "I'Houmeau",
+    "score": 0.9887294769287109,
+    "box": [
+      232,
+      376,
+      621,
+      465
+    ]
+  },
+  {
+    "text": "CERTIFICAT ADMINSITRATIF",
+    "score": 0.9994831085205078,
+    "box": [
+      577,
+      574,
+      970,
+      606
+    ]
+  },
+  {
+    "text": "Je soussigné, Jean-Luc ALGAY, Maire de la commune, certifie qu'il y a lieu de procéder au",
+    "score": 0.9872477054595947,
+    "box": [
+      220,
+      759,
+      1319,
+      797
+    ]
+  },
+  {
+    "text": "remboursement de la somme de 87.00 € à M.ALGAY Jean-Luc. Cette somme correspond à un",
+    "score": 0.989301323890686,
+    "box": [
+      221,
+      796,
+      1319,
+      834
+    ]
+  },
+  {
+    "text": "déjeuner de travail du 07/07/2020 avec le Maire de La Jarrie et un conseiller départemental (Mr",
+    "score": 0.9950408935546875,
+    "box": [
+      221,
+      834,
+      1318,
+      871
+    ]
+  },
+  {
+    "text": "BAUDON). Cette facture a été entièrement prise en charge par M.ALGAY.",
+    "score": 0.9992131590843201,
+    "box": [
+      222,
+      873,
+      1010,
+      905
+    ]
+  },
+  {
+    "text": "Cette dépense sera imputé à l'article budgétaire 6532 « Frais de mission ».",
+    "score": 0.9814565181732178,
+    "box": [
+      227,
+      1056,
+      1028,
+      1088
+    ]
+  },
+  {
+    "text": "Fait à l'Houmeau, le 28/07/2020",
+    "score": 0.9891988635063171,
+    "box": [
+      899,
+      1304,
+      1245,
+      1337
+    ]
+  },
+  {
+    "text": "Le Maire, Jean-Luc ALGAY,",
+    "score": 0.9974184632301331,
+    "box": [
+      898,
+      1427,
+      1181,
+      1458
+    ]
+  },
+  {
+    "text": "费",
+    "score": 0.6040729284286499,
+    "box": [
+      1080,
+      1642,
+      1100,
+      1660
+    ]
+  }
+]

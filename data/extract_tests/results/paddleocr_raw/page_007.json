@@ -1,0 +1,112 @@
+[
+  {
+    "text": "I'Houmeau",
+    "score": 0.9231691360473633,
+    "box": [
+      233,
+      321,
+      556,
+      406
+    ]
+  },
+  {
+    "text": "Mon village littoral",
+    "score": 0.9996673464775085,
+    "box": [
+      314,
+      371,
+      545,
+      405
+    ]
+  },
+  {
+    "text": "CERTIFICAT ADMINISTRATIF",
+    "score": 0.9990954995155334,
+    "box": [
+      579,
+      521,
+      967,
+      555
+    ]
+  },
+  {
+    "text": "Je soussigné, Jean-Luc ALGAy, certifie qu'il y a lieu de procéder au remboursement de la somme de",
+    "score": 0.9879453182220459,
+    "box": [
+      220,
+      649,
+      1319,
+      685
+    ]
+  },
+  {
+    "text": "288,83€. Cette somme correspond aux frais d'hébergement et de déplacement de Monsieur ALGAY",
+    "score": 0.9908486604690552,
+    "box": [
+      221,
+      684,
+      1320,
+      722
+    ]
+  },
+  {
+    "text": "les 15 et 16 novembre 2023 pour se rendre à Paris.",
+    "score": 0.9975564479827881,
+    "box": [
+      222,
+      725,
+      772,
+      756
+    ]
+  },
+  {
+    "text": "Cette dépense s'inscrit à l'article 6532 « Frais de mission ».",
+    "score": 0.987227201461792,
+    "box": [
+      222,
+      785,
+      854,
+      817
+    ]
+  },
+  {
+    "text": "Fait pour valoir ce que de droit",
+    "score": 0.9987040758132935,
+    "box": [
+      221,
+      908,
+      565,
+      938
+    ]
+  },
+  {
+    "text": "A l'Houmeau, le 13 novembre 2023,",
+    "score": 0.9833436608314514,
+    "box": [
+      925,
+      1034,
+      1313,
+      1064
+    ]
+  },
+  {
+    "text": "Le Maire, Jean-Luc ALGAY",
+    "score": 0.9996106028556824,
+    "box": [
+      1038,
+      1097,
+      1314,
+      1124
+    ]
+  },
+  {
+    "text": "JianlLue ALGAY",
+    "score": 0.7226942181587219,
+    "box": [
+      1054,
+      1244,
+      1247,
+      1271
+    ]
+  }
+]

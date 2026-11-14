@@ -1,0 +1,122 @@
+[
+  {
+    "text": "I'Houmeau",
+    "score": 0.9765661954879761,
+    "box": [
+      244,
+      368,
+      585,
+      458
+    ]
+  },
+  {
+    "text": "CERTIFICAT ADMINISTRATIF",
+    "score": 0.9998788833618164,
+    "box": [
+      568,
+      640,
+      954,
+      674
+    ]
+  },
+  {
+    "text": "Je soussigné, Jean-Luc ALGAy, Maire de la commune de l'Houmeau, certifie qu'il convient de me",
+    "score": 0.9825412631034851,
+    "box": [
+      214,
+      766,
+      1304,
+      803
+    ]
+  },
+  {
+    "text": "rembourser les frais engagés pour se rendre au Carrefour des Communes de Saintes le jeudi 28",
+    "score": 0.9884606003761292,
+    "box": [
+      215,
+      805,
+      1304,
+      839
+    ]
+  },
+  {
+    "text": "septembre 2023.",
+    "score": 0.9999109506607056,
+    "box": [
+      216,
+      843,
+      403,
+      870
+    ]
+  },
+  {
+    "text": "A l'appui de ce certificat administratif, vous trouverez les tickets justificatifs.",
+    "score": 0.9887343049049377,
+    "box": [
+      214,
+      964,
+      1018,
+      996
+    ]
+  },
+  {
+    "text": "Il convient d'imputer cette dépense de 9.00 euros à l'article 6532 « Frais de mission »",
+    "score": 0.9869353175163269,
+    "box": [
+      213,
+      1083,
+      1128,
+      1116
+    ]
+  },
+  {
+    "text": "Fait pour valoir ce que de droit",
+    "score": 0.9998074173927307,
+    "box": [
+      211,
+      1205,
+      551,
+      1235
+    ]
+  },
+  {
+    "text": "A l'Houmeau, le 29 septembre 2023",
+    "score": 0.9866849780082703,
+    "box": [
+      910,
+      1331,
+      1295,
+      1361
+    ]
+  },
+  {
+    "text": "Le Maire, Jean-Luc ALGAY",
+    "score": 0.9996297955513,
+    "box": [
+      1013,
+      1453,
+      1294,
+      1480
+    ]
+  },
+  {
+    "text": "1:13,0",
+    "score": 0.6067158579826355,
+    "box": [
+      1112,
+      1542,
+      1217,
+      1573
+    ]
+  },
+  {
+    "text": "EIIC ALGA",
+    "score": 0.6496157646179199,
+    "box": [
+      1075,
+      1574,
+      1256,
+      1603
+    ]
+  }
+]

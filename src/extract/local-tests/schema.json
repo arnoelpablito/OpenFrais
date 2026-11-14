@@ -1,0 +1,73 @@
+{
+  "type": "object",
+  "properties": {
+    "page": {
+      "type": "integer"
+    },
+    "document_type": {
+      "type": ["string", "null"],
+      "enum": [
+        "certificat_administratif",
+        "facture",
+        "ticket",
+        "billet",
+        "releve",
+        "autre",
+        null
+      ]
+    },
+    "expenses": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "date": {
+            "type": ["string", "null"]
+          },
+          "year": {
+            "type": ["integer", "null"]
+          },
+          "elected_name": {
+            "type": ["string", "null"]
+          },
+          "category": {
+            "type": ["string", "null"],
+            "enum": [
+              "transport",
+              "hebergement",
+              "restauration",
+              "representation",
+              "autre",
+              null
+            ]
+          },
+          "amount_incurred": {
+            "type": ["number", "null"]
+          },
+          "amount_reimbursed": {
+            "type": ["number", "null"]
+          },
+          "description": {
+            "type": ["string", "null"]
+          }
+        },
+        "required": [
+          "date",
+          "year",
+          "elected_name",
+          "category",
+          "amount_incurred",
+          "amount_reimbursed",
+          "description"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "page",
+    "document_type",
+    "expenses"
+  ],
+  "additionalProperties": false
+}

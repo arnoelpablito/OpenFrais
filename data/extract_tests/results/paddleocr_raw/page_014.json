@@ -1,0 +1,112 @@
+[
+  {
+    "text": "I'Houmeau",
+    "score": 0.9777439832687378,
+    "box": [
+      259,
+      286,
+      574,
+      369
+    ]
+  },
+  {
+    "text": "Mon vicge iltorcl",
+    "score": 0.8664121627807617,
+    "box": [
+      336,
+      339,
+      564,
+      368
+    ]
+  },
+  {
+    "text": "CERTIFICAT ADMINISTRATIF",
+    "score": 0.999799907207489,
+    "box": [
+      598,
+      487,
+      983,
+      520
+    ]
+  },
+  {
+    "text": "Je soussigné, Jean-Luc ALGAY, certifie qu'il y a lieu de procéder au remboursement de la somme de",
+    "score": 0.992673397064209,
+    "box": [
+      240,
+      614,
+      1331,
+      652
+    ]
+  },
+  {
+    "text": "65.20 €. Cette somme correspond aux frais de déplacement et de restauration de Monsieur ALGAY",
+    "score": 0.998435914516449,
+    "box": [
+      241,
+      651,
+      1331,
+      690
+    ]
+  },
+  {
+    "text": "suite à réunion avec le ministère de l'Intérieur le mercredi 15 novembre 2023.",
+    "score": 0.9984402656555176,
+    "box": [
+      241,
+      688,
+      1074,
+      724
+    ]
+  },
+  {
+    "text": "Cette dépense s'inscrit à l'article 6532 « Frais de mission ».",
+    "score": 0.9970624446868896,
+    "box": [
+      240,
+      810,
+      871,
+      843
+    ]
+  },
+  {
+    "text": "A l'appui ce certificat administratif, vous trouverez les différents justificatifs ainsi que la convocation.",
+    "score": 0.9966296553611755,
+    "box": [
+      239,
+      932,
+      1305,
+      969
+    ]
+  },
+  {
+    "text": "Fait pour valoir ce que de droit",
+    "score": 0.9938113689422607,
+    "box": [
+      237,
+      1114,
+      578,
+      1145
+    ]
+  },
+  {
+    "text": "A l'Houmeau, le 16 novembre 2023,",
+    "score": 0.9868794083595276,
+    "box": [
+      936,
+      1243,
+      1320,
+      1274
+    ]
+  },
+  {
+    "text": "Le Maire, Jean-Luc ALGAY,",
+    "score": 0.9976752996444702,
+    "box": [
+      1041,
+      1366,
+      1319,
+      1396
+    ]
+  }
+]

@@ -1,0 +1,252 @@
+[
+  {
+    "text": "Votre réservation a été modifiée",
+    "score": 0.9997175931930542,
+    "box": [
+      363,
+      259,
+      1024,
+      309
+    ]
+  },
+  {
+    "text": "Réservation modifiée le lundi 13 novembre 2023 09:40",
+    "score": 0.9992831945419312,
+    "box": [
+      363,
+      337,
+      950,
+      372
+    ]
+  },
+  {
+    "text": "Référence IHE7D2",
+    "score": 0.9991179704666138,
+    "box": [
+      396,
+      475,
+      644,
+      508
+    ]
+  },
+  {
+    "text": "Séjour du mercredi 15 novembre 2023 au jeudi 16 novembre 2023 - 1 nuit",
+    "score": 0.9940276145935059,
+    "box": [
+      394,
+      530,
+      1190,
+      570
+    ]
+  },
+  {
+    "text": "Bonjour M. Jean Luc Algay",
+    "score": 0.9999131560325623,
+    "box": [
+      393,
+      582,
+      686,
+      615
+    ]
+  },
+  {
+    "text": "Nous avons pris en compte les modifications de votre reservation.",
+    "score": 0.9942992925643921,
+    "box": [
+      392,
+      627,
+      1099,
+      664
+    ]
+  },
+  {
+    "text": "Merci d'avoir choisi Hôtel Agenor pour votre séjour. Nous sommes impatients de vous",
+    "score": 0.9948431849479675,
+    "box": [
+      392,
+      671,
+      1308,
+      711
+    ]
+  },
+  {
+    "text": "accueillir parmi nous.",
+    "score": 0.9985731244087219,
+    "box": [
+      391,
+      700,
+      623,
+      730
+    ]
+  },
+  {
+    "text": "Détails de la modification",
+    "score": 0.9760310649871826,
+    "box": [
+      355,
+      823,
+      877,
+      871
+    ]
+  },
+  {
+    "text": "Garantie sur la nouvelle réservation",
+    "score": 0.9996023178100586,
+    "box": [
+      388,
+      994,
+      846,
+      1032
+    ]
+  },
+  {
+    "text": "140 €",
+    "score": 0.9964700937271118,
+    "box": [
+      1241,
+      1002,
+      1326,
+      1041
+    ]
+  },
+  {
+    "text": "Garantie déjà payée",
+    "score": 0.9936992526054382,
+    "box": [
+      386,
+      1057,
+      651,
+      1097
+    ]
+  },
+  {
+    "text": "99 €",
+    "score": 0.9919936656951904,
+    "box": [
+      1253,
+      1067,
+      1327,
+      1105
+    ]
+  },
+  {
+    "text": "Différence de Garantie",
+    "score": 0.9994102716445923,
+    "box": [
+      385,
+      1174,
+      679,
+      1210
+    ]
+  },
+  {
+    "text": "41 €",
+    "score": 0.9931854009628296,
+    "box": [
+      1252,
+      1185,
+      1321,
+      1219
+    ]
+  },
+  {
+    "text": "Frais de modification",
+    "score": 0.9999192357063293,
+    "box": [
+      383,
+      1239,
+      654,
+      1274
+    ]
+  },
+  {
+    "text": "99 €",
+    "score": 0.9996235370635986,
+    "box": [
+      1252,
+      1248,
+      1320,
+      1283
+    ]
+  },
+  {
+    "text": "Montant total à payer",
+    "score": 0.9986626505851746,
+    "box": [
+      383,
+      1301,
+      678,
+      1339
+    ]
+  },
+  {
+    "text": "140 €",
+    "score": 0.9973999261856079,
+    "box": [
+      1234,
+      1309,
+      1320,
+      1349
+    ]
+  },
+  {
+    "text": "Conditions d'annulation",
+    "score": 0.9998213052749634,
+    "box": [
+      381,
+      1419,
+      713,
+      1454
+    ]
+  },
+  {
+    "text": "Si annulée ou en cas de non présentation à l'hôtel, la première nuit sans les extras est",
+    "score": 0.9987285137176514,
+    "box": [
+      380,
+      1475,
+      1299,
+      1515
+    ]
+  },
+  {
+    "text": "facturée et non remboursable.",
+    "score": 0.9999498724937439,
+    "box": [
+      379,
+      1504,
+      703,
+      1534
+    ]
+  },
+  {
+    "text": "Hôtel Agenor",
+    "score": 0.9997332692146301,
+    "box": [
+      337,
+      1624,
+      620,
+      1678
+    ]
+  },
+  {
+    "text": "X",
+    "score": 0.3092796802520752,
+    "box": [
+      385,
+      1780,
+      417,
+      1814
+    ]
+  },
+  {
+    "text": "2",
+    "score": 0.9999964237213135,
+    "box": [
+      741,
+      1965,
+      762,
+      1991
+    ]
+  }
+]

@@ -13,7 +13,7 @@ from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
 
 PROJECT_DIR = Path(__file__).resolve().parent.parent
-DATA_DIR = PROJECT_DIR / "madada"
+DATA_DIR = PROJECT_DIR / "data/madada"
 REQUESTS_DIR = DATA_DIR / "demandes"
 REQUESTS_FILE = DATA_DIR / "mairie_requests.csv"
 METADATA_FILE = DATA_DIR / "metadata.csv"

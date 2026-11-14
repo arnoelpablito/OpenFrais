@@ -1,0 +1,36 @@
+BECHANGEUR 33 A10
+79360
+GRANZAY-GRIPT
+-CHANGEUR 33 A10
+Tel:3605
+79360
+GRANZAY-GRIPT
+Tel:3605
+RECU
+N°R2710926185372400070
+Date..
+RECU
+.28/09/23
+N°R2711449495440600141
+Sortie.......
+SAINTES
+Jate.
+Entree.
+.CABARIOT
+Classe-tarif..1 km..041
+Entree.
+Classe-tarif
+.Saintes
+PRIX HT.......3,75 euros
+km..041
+TVA 20,00%....0,75 euros
+PRIX HT
+PRIX TTC......4,50 euros
+....3,75 euros
+TVA 20,00%....0,75 euros
+PRIX TTC......4,50 euros
+Paiement ...4,50 E ..CB
+Paiement.. 4,50 E ..CB
+N°carte:XX04
+N° carte:
+XX04

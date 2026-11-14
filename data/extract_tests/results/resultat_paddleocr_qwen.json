@@ -1,0 +1,422 @@
+{
+  "pdf": "exemple.pdf",
+  "method": "paddleocr_plus_qwen_text",
+  "run_qwen": true,
+  "pages": [
+    {
+      "page": 1,
+      "document_type": "certificat_administratif",
+      "expenses": [
+        {
+          "date": "28/07/2020",
+          "year": 2020,
+          "elected_name": "Jean-Luc ALGAY",
+          "category": "transport",
+          "amount_incurred": 87.0,
+          "amount_reimbursed": null,
+          "description": "déjeuner de travail"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "document_type": "certificat_administratif",
+      "expenses": [
+        {
+          "date": "15.11.2021",
+          "year": 2021,
+          "elected_name": "Jean-Luc ALGAY",
+          "category": "restauration",
+          "amount_incurred": 112.8,
+          "amount_reimbursed": null,
+          "description": "déjeuner de travail en présence de Monsieur le Préfet, du Secrétaire Général au Sous-Préfet et de Monsieur le 1er Adjoint"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "document_type": "certificat_administratif",
+      "expenses": [
+        {
+          "date": "10/02021",
+          "year": 2021,
+          "elected_name": "ADIN",
+          "category": "autre",
+          "amount_incurred": 12980,
+          "amount_reimbursed": null,
+          "description": "EXCESSO"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "document_type": "certificat_administratif",
+      "expenses": [
+        {
+          "date": "28 septembre 2023",
+          "year": 2023,
+          "elected_name": "Jean-Luc ALGAy",
+          "category": "transport",
+          "amount_incurred": 9.0,
+          "amount_reimbursed": null,
+          "description": "Frais de mission"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "document_type": "certificat_administratif",
+      "expenses": [
+        {
+          "date": "28/09/23",
+          "year": 2023,
+          "elected_name": "Saintes",
+          "category": "transport",
+          "amount_incurred": 3750,
+          "amount_reimbursed": null,
+          "description": "Prix HT.......3,75 euros km..041"
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "document_type": "certificat_administratif",
+      "expenses": [
+        {
+          "date": "15 novembre 2023",
+          "year": 2023,
+          "elected_name": "Jean-Luc ALGAy",
+          "category": "hebergement",
+          "amount_incurred": 288.83,
+          "amount_reimbursed": null,
+          "description": "Frais d'hébergement et de déplacement"
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "document_type": "billet",
+      "expenses": [
+        {
+          "date": "09:04",
+          "year": 2023,
+          "elected_name": "PARIS MONT 1 ET 2",
+          "category": "transport",
+          "amount_incurred": 0,
+          "amount_reimbursed": 0,
+          "description": "Mon billet"
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "document_type": "billet",
+      "expenses": [
+        {
+          "date": "09:03",
+          "year": 2023,
+          "elected_name": "Ry",
+          "category": "transport",
+          "amount_incurred": 87.0,
+          "amount_reimbursed": null,
+          "description": "Voiture8Place17"
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "document_type": "certificat_administratif",
+      "expenses": [
+        {
+          "date": "09:05",
+          "year": 2023,
+          "elected_name": "sncfconnect",
+          "category": "transport",
+          "amount_incurred": 87.0,
+          "amount_reimbursed": null,
+          "description": "Récapitulatif de la demande"
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "document_type": "certificat_administratif",
+      "expenses": [
+        {
+          "date": null,
+          "year": 2023,
+          "elected_name": null,
+          "category": "transport",
+          "amount_incurred": 87.0,
+          "amount_reimbursed": null,
+          "description": "Transport"
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "document_type": "certificat_administratif",
+      "expenses": [
+        {
+          "date": "2023-11-13",
+          "year": 2023,
+          "elected_name": "M. Jean Luc Algay",
+          "category": "transport",
+          "amount_incurred": 140,
+          "amount_reimbursed": null,
+          "description": "Garantie sur la nouvelle réservation"
+        },
+        {
+          "date": "2023-11-15",
+          "year": 2023,
+          "elected_name": "M. Jean Luc Algay",
+          "category": "hebergement",
+          "amount_incurred": 99,
+          "amount_reimbursed": null,
+          "description": "Garantie déjà payée"
+        },
+        {
+          "date": "2023-11-16",
+          "year": 2023,
+          "elected_name": "M. Jean Luc Algay",
+          "category": "restauration",
+          "amount_incurred": 99,
+          "amount_reimbursed": null,
+          "description": "Frais de modification"
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "document_type": "certificat_administratif",
+      "expenses": [
+        {
+          "date": "mercredi 15 novembre 2023",
+          "year": 2023,
+          "elected_name": "Jean Luc Algay",
+          "category": "hebergement",
+          "amount_incurred": 100.0,
+          "amount_reimbursed": null,
+          "description": "Hôtel Agenor"
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "document_type": "certificat_administratif",
+      "expenses": [
+        {
+          "date": "16 novembre 2023",
+          "year": 2023,
+          "elected_name": "Jean-Luc ALGAY",
+          "category": "restauration",
+          "amount_incurred": 65.2,
+          "amount_reimbursed": null,
+          "description": "Frais de déplacement et de restauration"
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "document_type": "certificat_administratif",
+      "expenses": [
+        {
+          "date": null,
+          "year": 2023,
+          "elected_name": "Gérald DARMANIN",
+          "category": "autre",
+          "amount_incurred": 87.0,
+          "amount_reimbursed": null,
+          "description": "Une pièce d'identité"
+        }
+      ]
+    }
+  ],
+  "errors": [
+    {
+      "page": 2,
+      "stage": "qwen",
+      "error": "Expecting ',' delimiter: line 10 column 32 (char 227)",
+      "ocr_text": "1\nR 2..0\nC 251\nC5\n800201IS5\nCLEF\n0\nO VENDEUR\n0\nVENDEUR\n0/21/0\nCAISSE\n1\n87.00\n8.97\nTotaux\n78.03\n73.00\n66.36\n2 7TV 1.03\n6.4\n14.00\n11.67\n2.33\n1T 20.0\nT1C\nJH\nTUA\nC0DE\n2\nOM CLES\n87.08\nTOTAL TIC\n73.002\n36.50\nSE TAP\n14.00 1\n_ BLALIS\n7.00\nTotal1 e T\nn.d\nE INATION\n0 20 0\nrTE 303\nREPAS  PLE\nSIR4018\n1\nog.fr\n金55.2.52\nRANCE\n713LEA\n6/   or\n02o2/td/te\nACES\ndom p\nAndV ouomene op rof sop gromaenagry\nON VV  AISNEN\nJUSTIFICATIF\nZoaio peo gorne"
+    }
+  ],
+  "model": "Qwen3-0.6B",
+  "expenses": [
+    {
+      "date": "28/07/2020",
+      "year": 2020,
+      "elected_name": "Jean-Luc ALGAY",
+      "category": "transport",
+      "amount_incurred": 87.0,
+      "amount_reimbursed": null,
+      "description": "déjeuner de travail",
+      "source_page": 1,
+      "document_type": "certificat_administratif"
+    },
+    {
+      "date": "15.11.2021",
+      "year": 2021,
+      "elected_name": "Jean-Luc ALGAY",
+      "category": "restauration",
+      "amount_incurred": 112.8,
+      "amount_reimbursed": null,
+      "description": "déjeuner de travail en présence de Monsieur le Préfet, du Secrétaire Général au Sous-Préfet et de Monsieur le 1er Adjoint",
+      "source_page": 3,
+      "document_type": "certificat_administratif"
+    },
+    {
+      "date": "10/02021",
+      "year": 2021,
+      "elected_name": "ADIN",
+      "category": "autre",
+      "amount_incurred": 12980,
+      "amount_reimbursed": null,
+      "description": "EXCESSO",
+      "source_page": 4,
+      "document_type": "certificat_administratif"
+    },
+    {
+      "date": "28 septembre 2023",
+      "year": 2023,
+      "elected_name": "Jean-Luc ALGAy",
+      "category": "transport",
+      "amount_incurred": 9.0,
+      "amount_reimbursed": null,
+      "description": "Frais de mission",
+      "source_page": 5,
+      "document_type": "certificat_administratif"
+    },
+    {
+      "date": "28/09/23",
+      "year": 2023,
+      "elected_name": "Saintes",
+      "category": "transport",
+      "amount_incurred": 3750,
+      "amount_reimbursed": null,
+      "description": "Prix HT.......3,75 euros km..041",
+      "source_page": 6,
+      "document_type": "certificat_administratif"
+    },
+    {
+      "date": "15 novembre 2023",
+      "year": 2023,
+      "elected_name": "Jean-Luc ALGAy",
+      "category": "hebergement",
+      "amount_incurred": 288.83,
+      "amount_reimbursed": null,
+      "description": "Frais d'hébergement et de déplacement",
+      "source_page": 7,
+      "document_type": "certificat_administratif"
+    },
+    {
+      "date": "09:04",
+      "year": 2023,
+      "elected_name": "PARIS MONT 1 ET 2",
+      "category": "transport",
+      "amount_incurred": 0,
+      "amount_reimbursed": 0,
+      "description": "Mon billet",
+      "source_page": 8,
+      "document_type": "billet"
+    },
+    {
+      "date": "09:03",
+      "year": 2023,
+      "elected_name": "Ry",
+      "category": "transport",
+      "amount_incurred": 87.0,
+      "amount_reimbursed": null,
+      "description": "Voiture8Place17",
+      "source_page": 9,
+      "document_type": "billet"
+    },
+    {
+      "date": "09:05",
+      "year": 2023,
+      "elected_name": "sncfconnect",
+      "category": "transport",
+      "amount_incurred": 87.0,
+      "amount_reimbursed": null,
+      "description": "Récapitulatif de la demande",
+      "source_page": 10,
+      "document_type": "certificat_administratif"
+    },
+    {
+      "date": null,
+      "year": 2023,
+      "elected_name": null,
+      "category": "transport",
+      "amount_incurred": 87.0,
+      "amount_reimbursed": null,
+      "description": "Transport",
+      "source_page": 11,
+      "document_type": "certificat_administratif"
+    },
+    {
+      "date": "2023-11-13",
+      "year": 2023,
+      "elected_name": "M. Jean Luc Algay",
+      "category": "transport",
+      "amount_incurred": 140,
+      "amount_reimbursed": null,
+      "description": "Garantie sur la nouvelle réservation",
+      "source_page": 12,
+      "document_type": "certificat_administratif"
+    },
+    {
+      "date": "2023-11-15",
+      "year": 2023,
+      "elected_name": "M. Jean Luc Algay",
+      "category": "hebergement",
+      "amount_incurred": 99,
+      "amount_reimbursed": null,
+      "description": "Garantie déjà payée",
+      "source_page": 12,
+      "document_type": "certificat_administratif"
+    },
+    {
+      "date": "2023-11-16",
+      "year": 2023,
+      "elected_name": "M. Jean Luc Algay",
+      "category": "restauration",
+      "amount_incurred": 99,
+      "amount_reimbursed": null,
+      "description": "Frais de modification",
+      "source_page": 12,
+      "document_type": "certificat_administratif"
+    },
+    {
+      "date": "mercredi 15 novembre 2023",
+      "year": 2023,
+      "elected_name": "Jean Luc Algay",
+      "category": "hebergement",
+      "amount_incurred": 100.0,
+      "amount_reimbursed": null,
+      "description": "Hôtel Agenor",
+      "source_page": 13,
+      "document_type": "certificat_administratif"
+    },
+    {
+      "date": "16 novembre 2023",
+      "year": 2023,
+      "elected_name": "Jean-Luc ALGAY",
+      "category": "restauration",
+      "amount_incurred": 65.2,
+      "amount_reimbursed": null,
+      "description": "Frais de déplacement et de restauration",
+      "source_page": 14,
+      "document_type": "certificat_administratif"
+    },
+    {
+      "date": null,
+      "year": 2023,
+      "elected_name": "Gérald DARMANIN",
+      "category": "autre",
+      "amount_incurred": 87.0,
+      "amount_reimbursed": null,
+      "description": "Une pièce d'identité",
+      "source_page": 15,
+      "document_type": "certificat_administratif"
+    }
+  ]
+}

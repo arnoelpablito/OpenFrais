@@ -1,0 +1,1002 @@
+[
+  {
+    "res": {
+      "input_path": null,
+      "page_index": null,
+      "page_count": null,
+      "width": 2338,
+      "height": 1654,
+      "model_settings": {
+        "use_doc_preprocessor": true,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": true,
+        "merge_layout_blocks": true,
+        "markdown_ignore_labels": [
+          "number",
+          "footnote",
+          "header",
+          "header_image",
+          "footer",
+          "footer_image",
+          "aside_text"
+        ],
+        "return_layout_polygon_points": true
+      },
+      "parsing_res_list": [
+        {
+          "block_label": "text",
+          "block_content": "Marie de la Tถue",
+          "block_bbox": [
+            1670,
+            119,
+            1975,
+            157
+          ],
+          "block_id": 0,
+          "block_order": 1,
+          "group_id": 0,
+          "block_polygon_points": [
+            [
+              1670.0,
+              119.0
+            ],
+            [
+              1975.0,
+              119.0
+            ],
+            [
+              1975.0,
+              157.0
+            ],
+            [
+              1670.0,
+              157.0
+            ]
+          ]
+        },
+        {
+          "block_label": "image",
+          "block_content": "<div style=\"text-align: center;\"><img src=\"imgs/img_in_image_box_1655_58_2070_592.jpg\" alt=\"Image\" width=\"17%\" /></div>\n",
+          "block_bbox": [
+            1655,
+            58,
+            2070,
+            592
+          ],
+          "block_id": 1,
+          "block_order": null,
+          "group_id": 1,
+          "block_polygon_points": [
+            [
+              1667.0,
+              75.0
+            ],
+            [
+              1655.0,
+              223.0
+            ],
+            [
+              1655.0,
+              485.0
+            ],
+            [
+              1667.0,
+              550.0
+            ],
+            [
+              1655.0,
+              559.0
+            ],
+            [
+              2046.0,
+              559.0
+            ],
+            [
+              2069.0,
+              501.0
+            ],
+            [
+              2069.0,
+              67.0
+            ],
+            [
+              1679.0,
+              67.0
+            ]
+          ]
+        },
+        {
+          "block_label": "doc_title",
+          "block_content": "# JUSTIFICATIF",
+          "block_bbox": [
+            1808,
+            209,
+            1921,
+            248
+          ],
+          "block_id": 2,
+          "block_order": 2,
+          "group_id": 2,
+          "block_polygon_points": [
+            [
+              1808.0,
+              209.0
+            ],
+            [
+              1921.0,
+              209.0
+            ],
+            [
+              1921.0,
+              248.0
+            ],
+            [
+              1808.0,
+              248.0
+            ]
+          ]
+        },
+        {
+          "block_label": "text",
+          "block_content": "NON VALABLE POUR ENCAISSEMENT",
+          "block_bbox": [
+            1727,
+            243,
+            1996,
+            286
+          ],
+          "block_id": 3,
+          "block_order": 3,
+          "group_id": 3,
+          "block_polygon_points": [
+            [
+              1727.0,
+              243.0
+            ],
+            [
+              1996.0,
+              243.0
+            ],
+            [
+              1996.0,
+              286.0
+            ],
+            [
+              1727.0,
+              286.0
+            ]
+          ]
+        },
+        {
+          "block_label": "text",
+          "block_content": "*****",
+          "block_bbox": [
+            1744,
+            285,
+            1978,
+            314
+          ],
+          "block_id": 4,
+          "block_order": 4,
+          "group_id": 4,
+          "block_polygon_points": [
+            [
+              1744.0,
+              285.0
+            ],
+            [
+              1978.0,
+              285.0
+            ],
+            [
+              1978.0,
+              314.0
+            ],
+            [
+              1744.0,
+              314.0
+            ]
+          ]
+        },
+        {
+          "block_label": "text",
+          "block_content": "dans le cadre d'un dejeuner de bornail.",
+          "block_bbox": [
+            1675,
+            339,
+            2021,
+            373
+          ],
+          "block_id": 5,
+          "block_order": 5,
+          "group_id": 5,
+          "block_polygon_points": [
+            [
+              1675.0,
+              339.0
+            ],
+            [
+              2021.0,
+              339.0
+            ],
+            [
+              2021.0,
+              373.0
+            ],
+            [
+              1675.0,
+              373.0
+            ]
+          ]
+        },
+        {
+          "block_label": "text",
+          "block_content": "COQUILLAGES ET CRUSTACES 07/07/2020",
+          "block_bbox": [
+            1745,
+            371,
+            2066,
+            403
+          ],
+          "block_id": 6,
+          "block_order": 6,
+          "group_id": 6,
+          "block_polygon_points": [
+            [
+              1745.0,
+              371.0
+            ],
+            [
+              2066.0,
+              371.0
+            ],
+            [
+              2066.0,
+              403.0
+            ],
+            [
+              1745.0,
+              403.0
+            ]
+          ]
+        },
+        {
+          "block_label": "text",
+          "block_content": "05.46.45.32.52",
+          "block_bbox": [
+            1790,
+            464,
+            1924,
+            490
+          ],
+          "block_id": 7,
+          "block_order": 7,
+          "group_id": 7,
+          "block_polygon_points": [
+            [
+              1790.0,
+              464.0
+            ],
+            [
+              1924.0,
+              464.0
+            ],
+            [
+              1924.0,
+              490.0
+            ],
+            [
+              1790.0,
+              490.0
+            ]
+          ]
+        },
+        {
+          "block_label": "text",
+          "block_content": "coquillagesetcrustaces@orange.fr",
+          "block_bbox": [
+            1705,
+            487,
+            2004,
+            513
+          ],
+          "block_id": 8,
+          "block_order": 8,
+          "group_id": 8,
+          "block_polygon_points": [
+            [
+              1705.0,
+              487.0
+            ],
+            [
+              2004.0,
+              487.0
+            ],
+            [
+              2004.0,
+              513.0
+            ],
+            [
+              1705.0,
+              513.0
+            ]
+          ]
+        },
+        {
+          "block_label": "text",
+          "block_content": "CODE NAF 5610A TVA FR72 49478489500018",
+          "block_bbox": [
+            1676,
+            509,
+            2038,
+            536
+          ],
+          "block_id": 9,
+          "block_order": 9,
+          "group_id": 9,
+          "block_polygon_points": [
+            [
+              1676.0,
+              509.0
+            ],
+            [
+              2038.0,
+              509.0
+            ],
+            [
+              2038.0,
+              536.0
+            ],
+            [
+              1676.0,
+              536.0
+            ]
+          ]
+        },
+        {
+          "block_label": "text",
+          "block_content": "SIRET 494 784 895 00018",
+          "block_bbox": [
+            1749,
+            531,
+            1965,
+            559
+          ],
+          "block_id": 10,
+          "block_order": 10,
+          "group_id": 10,
+          "block_polygon_points": [
+            [
+              1749.0,
+              531.0
+            ],
+            [
+              1965.0,
+              531.0
+            ],
+            [
+              1965.0,
+              559.0
+            ],
+            [
+              1749.0,
+              559.0
+            ]
+          ]
+        },
+        {
+          "block_label": "text",
+          "block_content": "REPAS COMPLET",
+          "block_bbox": [
+            1660,
+            574,
+            1782,
+            613
+          ],
+          "block_id": 11,
+          "block_order": 11,
+          "group_id": 11,
+          "block_polygon_points": [
+            [
+              1660.0,
+              574.0
+            ],
+            [
+              1782.0,
+              574.0
+            ],
+            [
+              1782.0,
+              613.0
+            ],
+            [
+              1660.0,
+              613.0
+            ]
+          ]
+        },
+        {
+          "block_label": "text",
+          "block_content": "Sur TABLE 303",
+          "block_bbox": [
+            1661,
+            611,
+            1782,
+            636
+          ],
+          "block_id": 12,
+          "block_order": 12,
+          "group_id": 12,
+          "block_polygon_points": [
+            [
+              1661.0,
+              611.0
+            ],
+            [
+              1782.0,
+              611.0
+            ],
+            [
+              1782.0,
+              636.0
+            ],
+            [
+              1661.0,
+              636.0
+            ]
+          ]
+        },
+        {
+          "block_label": "text",
+          "block_content": "MAR 07 JUI 2020 14:40",
+          "block_bbox": [
+            1754,
+            635,
+            1960,
+            663
+          ],
+          "block_id": 13,
+          "block_order": 13,
+          "group_id": 13,
+          "block_polygon_points": [
+            [
+              1754.0,
+              635.0
+            ],
+            [
+              1960.0,
+              635.0
+            ],
+            [
+              1960.0,
+              663.0
+            ],
+            [
+              1754.0,
+              663.0
+            ]
+          ]
+        },
+        {
+          "block_label": "table",
+          "block_content": "\n<table border=1 style='margin: auto; word-wrap: break-word;'><tr><td colspan=\"3\">QTE DESIGNATION</td><td style='text-align: center; word-wrap: break-word;'>P.U</td><td style='text-align: center; word-wrap: break-word;'>Total € T</td></tr><tr><td colspan=\"3\">2 BOISSONS ALCOOLISE\\n2 SOIREE ETAPE</td><td style='text-align: center; word-wrap: break-word;'>7.00</td><td style='text-align: center; word-wrap: break-word;'>14.00 1</td></tr><tr><td colspan=\"3\"></td><td style='text-align: center; word-wrap: break-word;'>36.50</td><td style='text-align: center; word-wrap: break-word;'>73.00 2</td></tr><tr><td colspan=\"4\">TOTAL TTC</td><td style='text-align: center; word-wrap: break-word;'>87.00€</td></tr><tr><td colspan=\"3\">NOMBRE LIGNES ARTICLES</td><td colspan=\"2\">2</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>CODE</td><td style='text-align: center; word-wrap: break-word;'>TUA</td><td style='text-align: center; word-wrap: break-word;'>HT</td><td style='text-align: center; word-wrap: break-word;'>TTC</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>1 TVA</td><td style='text-align: center; word-wrap: break-word;'>20.00$</td><td style='text-align: center; word-wrap: break-word;'>2.33</td><td style='text-align: center; word-wrap: break-word;'>11.67</td><td style='text-align: center; word-wrap: break-word;'>14.00</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>2 TVA</td><td style='text-align: center; word-wrap: break-word;'>10.00$</td><td style='text-align: center; word-wrap: break-word;'>6.64</td><td style='text-align: center; word-wrap: break-word;'>66.36</td><td style='text-align: center; word-wrap: break-word;'>73.00</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Totaux</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'>8.97</td><td style='text-align: center; word-wrap: break-word;'>78.03</td><td style='text-align: center; word-wrap: break-word;'>87.00</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>CAISSE</td><td style='text-align: center; word-wrap: break-word;'>1</td><td style='text-align: center; word-wrap: break-word;'>07/07/2020</td><td style='text-align: center; word-wrap: break-word;'>14:40</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>VENDEUR</td><td style='text-align: center; word-wrap: break-word;'>0</td><td style='text-align: center; word-wrap: break-word;'>VENDEUR</td><td style='text-align: center; word-wrap: break-word;'>0</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>CLEF</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td colspan=\"5\">B00200IS5\\nTICKET ORIGINAL 020522\\nTICKET INITIAL 020521\\nVERSION 9.2.0.0</td></tr></table>",
+          "block_bbox": [
+            1648,
+            667,
+            2050,
+            1244
+          ],
+          "block_id": 14,
+          "block_order": null,
+          "group_id": 14,
+          "block_polygon_points": [
+            [
+              1648.0,
+              667.0
+            ],
+            [
+              2050.0,
+              667.0
+            ],
+            [
+              2050.0,
+              1244.0
+            ],
+            [
+              1648.0,
+              1244.0
+            ]
+          ]
+        }
+      ],
+      "doc_preprocessor_res": {
+        "input_path": null,
+        "page_index": null,
+        "model_settings": {
+          "use_doc_orientation_classify": true,
+          "use_doc_unwarping": false
+        },
+        "angle": 270
+      },
+      "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+          {
+            "cls_id": 22,
+            "label": "text",
+            "score": 0.30932167172431946,
+            "coordinate": [
+              1670,
+              119,
+              1975,
+              157
+            ],
+            "order": 1,
+            "polygon_points": [
+              [
+                1670.0,
+                119.0
+              ],
+              [
+                1975.0,
+                119.0
+              ],
+              [
+                1975.0,
+                157.0
+              ],
+              [
+                1670.0,
+                157.0
+              ]
+            ]
+          },
+          {
+            "cls_id": 14,
+            "label": "image",
+            "score": 0.3170388638973236,
+            "coordinate": [
+              1655,
+              58,
+              2070,
+              592
+            ],
+            "order": null,
+            "polygon_points": [
+              [
+                1667.0,
+                75.0
+              ],
+              [
+                1655.0,
+                223.0
+              ],
+              [
+                1655.0,
+                485.0
+              ],
+              [
+                1667.0,
+                550.0
+              ],
+              [
+                1655.0,
+                559.0
+              ],
+              [
+                2046.0,
+                559.0
+              ],
+              [
+                2069.0,
+                501.0
+              ],
+              [
+                2069.0,
+                67.0
+              ],
+              [
+                1679.0,
+                67.0
+              ]
+            ]
+          },
+          {
+            "cls_id": 6,
+            "label": "doc_title",
+            "score": 0.3370400667190552,
+            "coordinate": [
+              1808,
+              209,
+              1921,
+              248
+            ],
+            "order": 2,
+            "polygon_points": [
+              [
+                1808.0,
+                209.0
+              ],
+              [
+                1921.0,
+                209.0
+              ],
+              [
+                1921.0,
+                248.0
+              ],
+              [
+                1808.0,
+                248.0
+              ]
+            ]
+          },
+          {
+            "cls_id": 22,
+            "label": "text",
+            "score": 0.32506582140922546,
+            "coordinate": [
+              1727,
+              243,
+              1996,
+              286
+            ],
+            "order": 3,
+            "polygon_points": [
+              [
+                1727.0,
+                243.0
+              ],
+              [
+                1996.0,
+                243.0
+              ],
+              [
+                1996.0,
+                286.0
+              ],
+              [
+                1727.0,
+                286.0
+              ]
+            ]
+          },
+          {
+            "cls_id": 22,
+            "label": "text",
+            "score": 0.3340406119823456,
+            "coordinate": [
+              1744,
+              285,
+              1978,
+              314
+            ],
+            "order": 4,
+            "polygon_points": [
+              [
+                1744.0,
+                285.0
+              ],
+              [
+                1978.0,
+                285.0
+              ],
+              [
+                1978.0,
+                314.0
+              ],
+              [
+                1744.0,
+                314.0
+              ]
+            ]
+          },
+          {
+            "cls_id": 22,
+            "label": "text",
+            "score": 0.3153367042541504,
+            "coordinate": [
+              1675,
+              339,
+              2021,
+              373
+            ],
+            "order": 5,
+            "polygon_points": [
+              [
+                1675.0,
+                339.0
+              ],
+              [
+                2021.0,
+                339.0
+              ],
+              [
+                2021.0,
+                373.0
+              ],
+              [
+                1675.0,
+                373.0
+              ]
+            ]
+          },
+          {
+            "cls_id": 22,
+            "label": "text",
+            "score": 0.37269291281700134,
+            "coordinate": [
+              1745,
+              371,
+              2066,
+              403
+            ],
+            "order": 6,
+            "polygon_points": [
+              [
+                1745.0,
+                371.0
+              ],
+              [
+                2066.0,
+                371.0
+              ],
+              [
+                2066.0,
+                403.0
+              ],
+              [
+                1745.0,
+                403.0
+              ]
+            ]
+          },
+          {
+            "cls_id": 22,
+            "label": "text",
+            "score": 0.37025564908981323,
+            "coordinate": [
+              1790,
+              464,
+              1924,
+              490
+            ],
+            "order": 7,
+            "polygon_points": [
+              [
+                1790.0,
+                464.0
+              ],
+              [
+                1924.0,
+                464.0
+              ],
+              [
+                1924.0,
+                490.0
+              ],
+              [
+                1790.0,
+                490.0
+              ]
+            ]
+          },
+          {
+            "cls_id": 22,
+            "label": "text",
+            "score": 0.3648439645767212,
+            "coordinate": [
+              1705,
+              487,
+              2004,
+              513
+            ],
+            "order": 8,
+            "polygon_points": [
+              [
+                1705.0,
+                487.0
+              ],
+              [
+                2004.0,
+                487.0
+              ],
+              [
+                2004.0,
+                513.0
+              ],
+              [
+                1705.0,
+                513.0
+              ]
+            ]
+          },
+          {
+            "cls_id": 22,
+            "label": "text",
+            "score": 0.36078161001205444,
+            "coordinate": [
+              1676,
+              509,
+              2038,
+              536
+            ],
+            "order": 9,
+            "polygon_points": [
+              [
+                1676.0,
+                509.0
+              ],
+              [
+                2038.0,
+                509.0
+              ],
+              [
+                2038.0,
+                536.0
+              ],
+              [
+                1676.0,
+                536.0
+              ]
+            ]
+          },
+          {
+            "cls_id": 22,
+            "label": "text",
+            "score": 0.3897661566734314,
+            "coordinate": [
+              1749,
+              531,
+              1965,
+              559
+            ],
+            "order": 10,
+            "polygon_points": [
+              [
+                1749.0,
+                531.0
+              ],
+              [
+                1965.0,
+                531.0
+              ],
+              [
+                1965.0,
+                559.0
+              ],
+              [
+                1749.0,
+                559.0
+              ]
+            ]
+          },
+          {
+            "cls_id": 22,
+            "label": "text",
+            "score": 0.4203859269618988,
+            "coordinate": [
+              1660,
+              574,
+              1782,
+              613
+            ],
+            "order": 11,
+            "polygon_points": [
+              [
+                1660.0,
+                574.0
+              ],
+              [
+                1782.0,
+                574.0
+              ],
+              [
+                1782.0,
+                613.0
+              ],
+              [
+                1660.0,
+                613.0
+              ]
+            ]
+          },
+          {
+            "cls_id": 22,
+            "label": "text",
+            "score": 0.4410662055015564,
+            "coordinate": [
+              1661,
+              611,
+              1782,
+              636
+            ],
+            "order": 12,
+            "polygon_points": [
+              [
+                1661.0,
+                611.0
+              ],
+              [
+                1782.0,
+                611.0
+              ],
+              [
+                1782.0,
+                636.0
+              ],
+              [
+                1661.0,
+                636.0
+              ]
+            ]
+          },
+          {
+            "cls_id": 22,
+            "label": "text",
+            "score": 0.5054951906204224,
+            "coordinate": [
+              1754,
+              635,
+              1960,
+              663
+            ],
+            "order": 13,
+            "polygon_points": [
+              [
+                1754.0,
+                635.0
+              ],
+              [
+                1960.0,
+                635.0
+              ],
+              [
+                1960.0,
+                663.0
+              ],
+              [
+                1754.0,
+                663.0
+              ]
+            ]
+          },
+          {
+            "cls_id": 21,
+            "label": "table",
+            "score": 0.8318023085594177,
+            "coordinate": [
+              1648,
+              667,
+              2050,
+              1244
+            ],
+            "order": null,
+            "polygon_points": [
+              [
+                1648.0,
+                667.0
+              ],
+              [
+                2050.0,
+                667.0
+              ],
+              [
+                2050.0,
+                1244.0
+              ],
+              [
+                1648.0,
+                1244.0
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  }
+]

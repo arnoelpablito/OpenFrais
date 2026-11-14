@@ -1,0 +1,172 @@
+[
+  {
+    "text": "01/05/2025 11:23",
+    "score": 0.9791260957717896,
+    "box": [
+      98,
+      83,
+      257,
+      110
+    ]
+  },
+  {
+    "text": "Courrier - Jean-Luc Algay - Outlook",
+    "score": 0.9885202646255493,
+    "box": [
+      714,
+      94,
+      1017,
+      122
+    ]
+  },
+  {
+    "text": "Outlook",
+    "score": 0.9999866485595703,
+    "box": [
+      229,
+      175,
+      342,
+      215
+    ]
+  },
+  {
+    "text": "(*) Réunion informelle organisée par M. Grégoire POTTON, Conseiller à l'Elysée - Mardi 29 avril",
+    "score": 0.9839058518409729,
+    "box": [
+      165,
+      271,
+      1323,
+      316
+    ]
+  },
+  {
+    "text": "2024 à 18:00 sur « L’adaptation et le recul du trait de côte »",
+    "score": 0.9829006791114807,
+    "box": [
+      162,
+      307,
+      894,
+      347
+    ]
+  },
+  {
+    "text": "À partir de POTTON Grégoire - Secrétariat <secretariat.potton@elysee.fr>",
+    "score": 0.9988159537315369,
+    "box": [
+      167,
+      383,
+      932,
+      424
+    ]
+  },
+  {
+    "text": "Date",
+    "score": 0.9999707937240601,
+    "box": [
+      165,
+      423,
+      224,
+      452
+    ]
+  },
+  {
+    "text": "Jeu 13/03/2025 18:56",
+    "score": 0.9970657229423523,
+    "box": [
+      287,
+      424,
+      514,
+      455
+    ]
+  },
+  {
+    "text": "Mesdames, Messieurs,",
+    "score": 0.9967697262763977,
+    "box": [
+      618,
+      516,
+      884,
+      552
+    ]
+  },
+  {
+    "text": "Grégoire POTTON, Conseiller à la Présidence de la République, a le plaisir de vous convier à une",
+    "score": 0.9943724274635315,
+    "box": [
+      176,
+      575,
+      1323,
+      624
+    ]
+  },
+  {
+    "text": "réunion informelle qui se tiendra",
+    "score": 0.9999743103981018,
+    "box": [
+      557,
+      615,
+      940,
+      650
+    ]
+  },
+  {
+    "text": "en présence de Laurent CARRIÉ, Conseiller Territoires, Benoît FARACO, Conseiller énergie,",
+    "score": 0.9930527210235596,
+    "box": [
+      191,
+      639,
+      1301,
+      691
+    ]
+  },
+  {
+    "text": "environnement, transports et agriculture",
+    "score": 0.9983989596366882,
+    "box": [
+      514,
+      681,
+      981,
+      717
+    ]
+  },
+  {
+    "text": "et Camille de MORFOUACE de BROUCKER, Conseillère affaires globales,",
+    "score": 0.9982482194900513,
+    "box": [
+      287,
+      707,
+      1204,
+      753
+    ]
+  },
+  {
+    "text": "Mardi 29 avril 2025 de 18:00 à 19:30 à la Présidence de la République",
+    "score": 0.9888936877250671,
+    "box": [
+      315,
+      771,
+      1174,
+      817
+    ]
+  },
+  {
+    "text": "23, Avenue de Marigny à Paris 8ème – Salon Jaune",
+    "score": 0.9914986491203308,
+    "box": [
+      448,
+      811,
+      1042,
+      855
+    ]
+  },
+  {
+    "text": "修",
+    "score": 0.37605422735214233,
+    "box": [
+      753,
+      877,
+      772,
+      896
+    ]
+  }
+]

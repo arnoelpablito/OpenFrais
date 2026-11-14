@@ -1,0 +1,102 @@
+[
+  {
+    "text": "I'Houmeau",
+    "score": 0.8681358098983765,
+    "box": [
+      167,
+      279,
+      559,
+      389
+    ]
+  },
+  {
+    "text": "Mon village littoral",
+    "score": 0.996566653251648,
+    "box": [
+      264,
+      354,
+      546,
+      384
+    ]
+  },
+  {
+    "text": "CERTIFICAT ADMINISTRATIF",
+    "score": 0.9996392726898193,
+    "box": [
+      559,
+      488,
+      953,
+      518
+    ]
+  },
+  {
+    "text": "Je soussigné, Jean-Luc ALGAY, certifie qu'il y a lieu de procéder au remboursement de la somme de",
+    "score": 0.9832676649093628,
+    "box": [
+      206,
+      678,
+      1301,
+      707
+    ]
+  },
+  {
+    "text": "112.80 € à M.ALGAY Jean-Luc. Cette somme correspond à un déjeuner de travail en présence de",
+    "score": 0.99339359998703,
+    "box": [
+      208,
+      717,
+      1301,
+      744
+    ]
+  },
+  {
+    "text": "Monsieur le Préfet, du Secrétaire Général au Sous-Préfet et de Monsieur le 1er Adjoint. Cette facture",
+    "score": 0.9888009428977966,
+    "box": [
+      208,
+      753,
+      1300,
+      780
+    ]
+  },
+  {
+    "text": "a été entièrement prise en charge par M.ALGAY.",
+    "score": 0.9997120499610901,
+    "box": [
+      207,
+      790,
+      732,
+      818
+    ]
+  },
+  {
+    "text": "Cette dépense s'inscrit à l'article budgétaire 6532 « Frais de mission ».",
+    "score": 0.9932632446289062,
+    "box": [
+      209,
+      975,
+      965,
+      1002
+    ]
+  },
+  {
+    "text": "Fait à l'Houmeau, le 15.11.2021",
+    "score": 0.9960246682167053,
+    "box": [
+      957,
+      1156,
+      1298,
+      1183
+    ]
+  },
+  {
+    "text": "Le Maire, Jean-Luc ALGAY",
+    "score": 0.9847030639648438,
+    "box": [
+      1014,
+      1278,
+      1298,
+      1306
+    ]
+  }
+]

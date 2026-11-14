@@ -1,0 +1,722 @@
+[
+  {
+    "text": "TGV",
+    "score": 0.9999845623970032,
+    "box": [
+      1217,
+      103,
+      1287,
+      137
+    ]
+  },
+  {
+    "text": "Mon billet",
+    "score": 0.9999930262565613,
+    "box": [
+      349,
+      111,
+      517,
+      146
+    ]
+  },
+  {
+    "text": "!nOui",
+    "score": 0.8532107472419739,
+    "box": [
+      1210,
+      118,
+      1439,
+      213
+    ]
+  },
+  {
+    "text": "Dossier voyage : VKJKAD",
+    "score": 0.9992126822471619,
+    "box": [
+      825,
+      244,
+      1143,
+      271
+    ]
+  },
+  {
+    "text": "Nom : ALGAY",
+    "score": 0.9548696875572205,
+    "box": [
+      824,
+      279,
+      983,
+      303
+    ]
+  },
+  {
+    "text": "Prénom : Jean Luc",
+    "score": 0.9974731206893921,
+    "box": [
+      822,
+      312,
+      1034,
+      339
+    ]
+  },
+  {
+    "text": "Voyageur : Adulte",
+    "score": 0.9978571534156799,
+    "box": [
+      823,
+      347,
+      1018,
+      374
+    ]
+  },
+  {
+    "text": "N° e-billet : 884836912",
+    "score": 0.9543280601501465,
+    "box": [
+      821,
+      420,
+      1021,
+      442
+    ]
+  },
+  {
+    "text": "MERCREDI 30 AVRIL 2025",
+    "score": 0.9935191869735718,
+    "box": [
+      130,
+      437,
+      521,
+      465
+    ]
+  },
+  {
+    "text": "Prix : 86,00 EUR",
+    "score": 0.9911916255950928,
+    "box": [
+      821,
+      450,
+      967,
+      469
+    ]
+  },
+  {
+    "text": "09h27",
+    "score": 0.9999769330024719,
+    "box": [
+      128,
+      473,
+      202,
+      498
+    ]
+  },
+  {
+    "text": "PARIS MONTPARNASSE 1 ET 2",
+    "score": 0.9799361228942871,
+    "box": [
+      250,
+      473,
+      616,
+      498
+    ]
+  },
+  {
+    "text": "TGV INOUI 8375 - 1• CLASSE",
+    "score": 0.9627453684806824,
+    "box": [
+      251,
+      503,
+      513,
+      525
+    ]
+  },
+  {
+    "text": "Acheté sur",
+    "score": 0.9999741315841675,
+    "box": [
+      821,
+      506,
+      917,
+      527
+    ]
+  },
+  {
+    "text": "sncfconnect",
+    "score": 0.9995095729827881,
+    "box": [
+      961,
+      510,
+      1104,
+      534
+    ]
+  },
+  {
+    "text": "2h58",
+    "score": 0.9999675750732422,
+    "box": [
+      172,
+      547,
+      210,
+      565
+    ]
+  },
+  {
+    "text": "Voiture 3 Haut - Place 121",
+    "score": 0.9819614887237549,
+    "box": [
+      250,
+      560,
+      523,
+      584
+    ]
+  },
+  {
+    "text": "PRÉTS?EMBARQUEZ!",
+    "score": 0.9796174168586731,
+    "box": [
+      880,
+      560,
+      1181,
+      593
+    ]
+  },
+  {
+    "text": "Duo Vis À Vis",
+    "score": 0.9992982149124146,
+    "box": [
+      250,
+      588,
+      368,
+      609
+    ]
+  },
+  {
+    "text": "12h25",
+    "score": 0.9999859929084778,
+    "box": [
+      127,
+      613,
+      201,
+      638
+    ]
+  },
+  {
+    "text": "LA ROCHELLE VILLE",
+    "score": 0.997363805770874,
+    "box": [
+      248,
+      613,
+      496,
+      638
+    ]
+  },
+  {
+    "text": "Je télécharge mon billet sur mon smartphone",
+    "score": 0.9982520937919617,
+    "box": [
+      860,
+      634,
+      1192,
+      656
+    ]
+  },
+  {
+    "text": "ou je l'imprime.",
+    "score": 0.9955558776855469,
+    "box": [
+      862,
+      656,
+      976,
+      673
+    ]
+  },
+  {
+    "text": "Je prends ma pièce d'identité (originale et valide) et ma carte de réduction ou",
+    "score": 0.989693284034729,
+    "box": [
+      859,
+      704,
+      1411,
+      728
+    ]
+  },
+  {
+    "text": "abonnement en cas de contrôle à quai et/ou à bord",
+    "score": 0.9924561381340027,
+    "box": [
+      859,
+      725,
+      1229,
+      745
+    ]
+  },
+  {
+    "text": "Je pense à étiqueter mes bagages, c'est obligatoire. Par personne : maximum",
+    "score": 0.9810181856155396,
+    "box": [
+      858,
+      770,
+      1410,
+      794
+    ]
+  },
+  {
+    "text": "2 valises (90x70x50cm/valise) + 1 bagage à main (40x30x15cm).",
+    "score": 0.9763131141662598,
+    "box": [
+      858,
+      790,
+      1325,
+      813
+    ]
+  },
+  {
+    "text": "Je me présente à l'embarquement jusqu'à 2 min avant le départ. Passé ce",
+    "score": 0.9775292873382568,
+    "box": [
+      858,
+      841,
+      1382,
+      863
+    ]
+  },
+  {
+    "text": "délai, l'accès au train me sera interdit.",
+    "score": 0.9921954274177551,
+    "box": [
+      858,
+      861,
+      1129,
+      880
+    ]
+  },
+  {
+    "text": "Je range mon bagage cabine sous mon siège ou au-dessus une fois à bord.",
+    "score": 0.9962036609649658,
+    "box": [
+      858,
+      910,
+      1388,
+      934
+    ]
+  },
+  {
+    "text": "Pour mes autres bagages : à l'entrée ou au centre de la voiture.",
+    "score": 0.9972305297851562,
+    "box": [
+      857,
+      931,
+      1303,
+      952
+    ]
+  },
+  {
+    "text": "BON À SAVOIR",
+    "score": 0.9977491497993469,
+    "box": [
+      120,
+      1114,
+      319,
+      1148
+    ]
+  },
+  {
+    "text": "Parce que vos bagages",
+    "score": 0.999454140663147,
+    "box": [
+      857,
+      1148,
+      1311,
+      1201
+    ]
+  },
+  {
+    "text": "Comment utiliser votre billet ?",
+    "score": 0.9911946654319763,
+    "box": [
+      121,
+      1155,
+      402,
+      1175
+    ]
+  },
+  {
+    "text": "Votre billet est nominatif, personnel, incessible, valable uniquement sur le train, la",
+    "score": 0.9774618744850159,
+    "box": [
+      120,
+      1176,
+      703,
+      1198
+    ]
+  },
+  {
+    "text": "date, la classe et le parcours désignés. À télécharger sur Fappli SNCF Connect ou",
+    "score": 0.9624413251876831,
+    "box": [
+      118,
+      1194,
+      704,
+      1217
+    ]
+  },
+  {
+    "text": "sont précieux",
+    "score": 0.9768374562263489,
+    "box": [
+      857,
+      1204,
+      1134,
+      1248
+    ]
+  },
+  {
+    "text": "à imprimer chez vous ou en gare.",
+    "score": 0.9821711182594299,
+    "box": [
+      119,
+      1213,
+      358,
+      1232
+    ]
+  },
+  {
+    "text": "Un contre-temps ? Besoin de modifier votre billet?",
+    "score": 0.9903169274330139,
+    "box": [
+      119,
+      1236,
+      590,
+      1258
+    ]
+  },
+  {
+    "text": "> TGV INOUI 8375",
+    "score": 0.9767036437988281,
+    "box": [
+      118,
+      1260,
+      256,
+      1279
+    ]
+  },
+  {
+    "text": "Allez à l'essentiel",
+    "score": 0.9960391521453857,
+    "box": [
+      857,
+      1273,
+      1097,
+      1306
+    ]
+  },
+  {
+    "text": "Tarif STANDARD PREMIÈRE - JR11",
+    "score": 0.981279194355011,
+    "box": [
+      117,
+      1281,
+      382,
+      1302
+    ]
+  },
+  {
+    "text": "Billet échangeable (avec ajustement au tarif en vigueur) et remboursable sans frais",
+    "score": 0.9951642751693726,
+    "box": [
+      118,
+      1304,
+      701,
+      1324
+    ]
+  },
+  {
+    "text": "jusqu'à J-7. A partir de J-6 et jusqu'au départ: 19€ de frais sur TGV et 40% du prix",
+    "score": 0.9852483868598938,
+    "box": [
+      117,
+      1322,
+      701,
+      1343
+    ]
+  },
+  {
+    "text": "Vous devez être en mesure de porter",
+    "score": 0.9989640116691589,
+    "box": [
+      855,
+      1331,
+      1267,
+      1363
+    ]
+  },
+  {
+    "text": "(max 15€) sur Intercités. Dès 30 min avant départ, billet échangeable une seule fois",
+    "score": 0.9871019721031189,
+    "box": [
+      117,
+      1340,
+      700,
+      1360
+    ]
+  },
+  {
+    "text": "et non remboursabie ensuite.",
+    "score": 0.9927214980125427,
+    "box": [
+      117,
+      1357,
+      321,
+      1375
+    ]
+  },
+  {
+    "text": "vous-même en une fois tous vos bagages.",
+    "score": 0.9999746680259705,
+    "box": [
+      855,
+      1359,
+      1309,
+      1391
+    ]
+  },
+  {
+    "text": "Plus d'infos sur la modification de votre billel sur SNCF Connect, ou en gare, en",
+    "score": 0.9815930128097534,
+    "box": [
+      117,
+      1389,
+      700,
+      1411
+    ]
+  },
+  {
+    "text": "Sontautorisés, par personne",
+    "score": 0.975304365158081,
+    "box": [
+      855,
+      1389,
+      1161,
+      1417
+    ]
+  },
+  {
+    "text": "boutique, par téléphone au 36 35 (service gratuit + prix d'un appel local).",
+    "score": 0.9902415871620178,
+    "box": [
+      116,
+      1407,
+      634,
+      1429
+    ]
+  },
+  {
+    "text": "Quelle garantie en cas de retard?",
+    "score": 0.9964461922645569,
+    "box": [
+      116,
+      1443,
+      426,
+      1466
+    ]
+  },
+  {
+    "text": "Vous bénéficiez de la Garantie G30 sur TGV INOUI et INTERCITÉS.",
+    "score": 0.9823361039161682,
+    "box": [
+      115,
+      1466,
+      592,
+      1485
+    ]
+  },
+  {
+    "text": "Faites votre demande sur tout-oui.sncf.com.",
+    "score": 0.9837572574615479,
+    "box": [
+      115,
+      1484,
+      422,
+      1503
+    ]
+  },
+  {
+    "text": "2 gros bagages",
+    "score": 0.999893844127655,
+    "box": [
+      849,
+      1641,
+      1031,
+      1685
+    ]
+  },
+  {
+    "text": "1 bagage à main",
+    "score": 0.9986262917518616,
+    "box": [
+      1166,
+      1646,
+      1358,
+      1686
+    ]
+  },
+  {
+    "text": "70×90×50cm max",
+    "score": 0.9698830842971802,
+    "box": [
+      851,
+      1680,
+      1029,
+      1707
+    ]
+  },
+  {
+    "text": "40 × 30 × 15 cm max",
+    "score": 0.9517406821250916,
+    "box": [
+      1168,
+      1684,
+      1345,
+      1708
+    ]
+  },
+  {
+    "text": "Valisus, aros sacs à clos, sacs",
+    "score": 0.9197016954421997,
+    "box": [
+      852,
+      1709,
+      1094,
+      1735
+    ]
+  },
+  {
+    "text": "Sac à cus, cabas",
+    "score": 0.9366196990013123,
+    "box": [
+      1168,
+      1712,
+      1308,
+      1737
+    ]
+  },
+  {
+    "text": "da randonnee, sats de sport..",
+    "score": 0.93168705701828,
+    "box": [
+      852,
+      1734,
+      1109,
+      1757
+    ]
+  },
+  {
+    "text": "sacoche d ordinateur.",
+    "score": 0.916249692440033,
+    "box": [
+      1166,
+      1737,
+      1350,
+      1760
+    ]
+  },
+  {
+    "text": "À bord, restez connecté !",
+    "score": 0.973293125629425,
+    "box": [
+      148,
+      1769,
+      404,
+      1799
+    ]
+  },
+  {
+    "text": "Sélectionnez le réseau_SNCF_WIFI INOU]",
+    "score": 0.9662152528762817,
+    "box": [
+      111,
+      1804,
+      405,
+      1823
+    ]
+  },
+  {
+    "text": "écouvrez le Portail TGV INOUI et ses services à l'adresse https://wifi.sncf",
+    "score": 0.9622212648391724,
+    "box": [
+      112,
+      1823,
+      617,
+      1843
+    ]
+  },
+  {
+    "text": "tgvinoui.sncf",
+    "score": 0.8968241214752197,
+    "box": [
+      1205,
+      1829,
+      1313,
+      1843
+    ]
+  },
+  {
+    "text": "ousncf-voyageurs.com",
+    "score": 0.9834562540054321,
+    "box": [
+      960,
+      1845,
+      1147,
+      1865
+    ]
+  },
+  {
+    "text": "Faites un geste pour la planète!",
+    "score": 0.9858158826828003,
+    "box": [
+      151,
+      1859,
+      476,
+      1884
+    ]
+  },
+  {
+    "text": "En France, voyager en train longue distance plutôt qu'en voiture ou en aviun,",
+    "score": 0.9701648950576782,
+    "box": [
+      109,
+      1890,
+      631,
+      1912
+    ]
+  },
+  {
+    "text": "c'est réduire en moyenue de 95% ses émussions de gaz à effet de serre (GES)",
+    "score": 0.9740604758262634,
+    "box": [
+      109,
+      1910,
+      626,
+      1930
+    ]
+  },
+  {
+    "text": "Plus dinios su and-voyageurs cam",
+    "score": 0.8636877536773682,
+    "box": [
+      108,
+      1929,
+      297,
+      1947
+    ]
+  },
+  {
+    "text": "SNCF",
+    "score": 0.9708295464515686,
+    "box": [
+      113,
+      1975,
+      164,
+      1993
+    ]
+  }
+]

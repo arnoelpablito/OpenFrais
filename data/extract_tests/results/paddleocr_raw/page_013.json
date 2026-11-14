@@ -1,0 +1,302 @@
+[
+  {
+    "text": "Informations sur l'hôtel",
+    "score": 0.9721634984016418,
+    "box": [
+      393,
+      292,
+      716,
+      325
+    ]
+  },
+  {
+    "text": "Hôtel Agenor",
+    "score": 0.9996771812438965,
+    "box": [
+      391,
+      396,
+      546,
+      430
+    ]
+  },
+  {
+    "text": "Envoyer un email à l'hôtel",
+    "score": 0.9960370659828186,
+    "box": [
+      861,
+      403,
+      1152,
+      430
+    ]
+  },
+  {
+    "text": "22 rue Cels",
+    "score": 0.9997958540916443,
+    "box": [
+      389,
+      435,
+      528,
+      471
+    ]
+  },
+  {
+    "text": "Téléphone: +(33) 0143224725",
+    "score": 0.9939445853233337,
+    "box": [
+      859,
+      462,
+      1211,
+      492
+    ]
+  },
+  {
+    "text": "75014 Paris",
+    "score": 0.999704122543335,
+    "box": [
+      389,
+      476,
+      532,
+      509
+    ]
+  },
+  {
+    "text": "Visiter le site web",
+    "score": 0.9999676942825317,
+    "box": [
+      859,
+      522,
+      1058,
+      550
+    ]
+  },
+  {
+    "text": "La réception est ouverte 24h / 24",
+    "score": 0.9770469665527344,
+    "box": [
+      390,
+      541,
+      747,
+      570
+    ]
+  },
+  {
+    "text": "Directions",
+    "score": 0.9999935030937195,
+    "box": [
+      388,
+      675,
+      506,
+      706
+    ]
+  },
+  {
+    "text": "Hôtel typique du quartier très animé de Montparnasse, vous nous rejoindrez",
+    "score": 0.9998928904533386,
+    "box": [
+      387,
+      748,
+      1239,
+      784
+    ]
+  },
+  {
+    "text": "facilement grâce à la proximité immédiate (5mn à pied) des navettes en",
+    "score": 0.9998063445091248,
+    "box": [
+      386,
+      789,
+      1190,
+      824
+    ]
+  },
+  {
+    "text": "provenance directe des aéroports Charles De Gaulle et Orly, du R.E.R. Ligne B",
+    "score": 0.9961509108543396,
+    "box": [
+      387,
+      831,
+      1274,
+      864
+    ]
+  },
+  {
+    "text": "Station Denfert-Rochereau (8mn avec accès direct à l'Aéroport CDG et au Parc",
+    "score": 0.9814560413360596,
+    "box": [
+      386,
+      870,
+      1276,
+      903
+    ]
+  },
+  {
+    "text": "des Expositions de Villepinte), de la gare Montparnasse (5mn) et des stations de",
+    "score": 0.9963430166244507,
+    "box": [
+      385,
+      911,
+      1287,
+      945
+    ]
+  },
+  {
+    "text": "Métro Gaîté (200m) et Montparnasse-Bienvenue (400m avec accès direct au Parc",
+    "score": 0.995425283908844,
+    "box": [
+      385,
+      951,
+      1304,
+      985
+    ]
+  },
+  {
+    "text": "des Expositions de la Porte de Versailles).",
+    "score": 0.9942436814308167,
+    "box": [
+      384,
+      990,
+      860,
+      1024
+    ]
+  },
+  {
+    "text": "Détails devotre réservation",
+    "score": 0.981513500213623,
+    "box": [
+      346,
+      1114,
+      915,
+      1161
+    ]
+  },
+  {
+    "text": "Nom du client",
+    "score": 0.9927420020103455,
+    "box": [
+      382,
+      1264,
+      578,
+      1298
+    ]
+  },
+  {
+    "text": "Jean Luc Algay",
+    "score": 0.999590277671814,
+    "box": [
+      1110,
+      1269,
+      1313,
+      1306
+    ]
+  },
+  {
+    "text": "Nombre de personnes",
+    "score": 0.99996417760849,
+    "box": [
+      382,
+      1353,
+      691,
+      1387
+    ]
+  },
+  {
+    "text": "1 adulte",
+    "score": 0.9997431635856628,
+    "box": [
+      1202,
+      1358,
+      1312,
+      1393
+    ]
+  },
+  {
+    "text": "Votre réservation",
+    "score": 0.9999745488166809,
+    "box": [
+      380,
+      1442,
+      621,
+      1475
+    ]
+  },
+  {
+    "text": "1 nuit, 1 chambre",
+    "score": 0.9879202842712402,
+    "box": [
+      1085,
+      1449,
+      1310,
+      1480
+    ]
+  },
+  {
+    "text": "Date d'arrivée (à partir de 14:00)",
+    "score": 0.9993118047714233,
+    "box": [
+      380,
+      1532,
+      820,
+      1568
+    ]
+  },
+  {
+    "text": "mercredi 15 novembre 2023",
+    "score": 0.9866702556610107,
+    "box": [
+      946,
+      1537,
+      1308,
+      1569
+    ]
+  },
+  {
+    "text": "Date de départ (jusqu'à 12:00)",
+    "score": 0.9984555840492249,
+    "box": [
+      378,
+      1620,
+      791,
+      1659
+    ]
+  },
+  {
+    "text": "jeudi 16 novembre 2023",
+    "score": 0.9802411794662476,
+    "box": [
+      995,
+      1628,
+      1307,
+      1658
+    ]
+  },
+  {
+    "text": "Heure d'arrivée estimée",
+    "score": 0.9998720288276672,
+    "box": [
+      377,
+      1710,
+      705,
+      1743
+    ]
+  },
+  {
+    "text": "14:00",
+    "score": 0.9999523162841797,
+    "box": [
+      1227,
+      1713,
+      1309,
+      1750
+    ]
+  },
+  {
+    "text": "3",
+    "score": 0.9999887943267822,
+    "box": [
+      744,
+      1969,
+      765,
+      1996
+    ]
+  }
+]

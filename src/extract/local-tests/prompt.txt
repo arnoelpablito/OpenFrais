@@ -1,0 +1,48 @@
+Tu analyses le texte OCR d'un document administratif concernant les frais d'un élu local français.
+
+Identifie toutes les dépenses présentes dans le document.
+
+Pour chaque dépense :
+
+- identifie la date si elle est indiquée ;
+- identifie l'année ;
+- identifie le nom de l'élu si disponible ;
+- classe la dépense dans une des catégories autorisées ;
+- identifie le montant réellement dépensé ;
+- identifie le montant effectivement remboursé par la collectivité ;
+- donne une courte description de la dépense.
+
+Catégories autorisées :
+
+- transport
+- hebergement
+- restauration
+- representation
+- autre
+
+Exemples :
+
+- train, avion, taxi, métro, péage, parking, indemnités kilométriques → transport
+- hôtel, nuitée → hebergement
+- restaurant, déjeuner, dîner, repas → restauration
+- réception, invitation, événement ou dépense officielle de représentation → representation
+- toute dépense ne correspondant pas clairement aux catégories précédentes → autre
+
+Attention :
+
+- Le montant dépensé et le montant remboursé peuvent être différents.
+- Exemple : un repas de 42,50 € peut n'être remboursé qu'à hauteur de 20 €. Dans ce cas :
+  amount_incurred = 42.50
+  amount_reimbursed = 20.00
+
+- Si un seul montant est indiqué et qu'il est clairement présenté comme un remboursement, utilise ce montant pour amount_reimbursed et laisse amount_incurred à null si le montant réellement dépensé n'est pas connu.
+
+- Une page peut contenir plusieurs dépenses.
+- Une page peut ne contenir aucune dépense.
+- N'invente jamais une information.
+- Si une information n'est pas présente ou ne peut pas être déterminée, utilise null.
+- Les montants doivent être des nombres sans symbole €.
+- Les dates doivent être au format YYYY-MM-DD lorsque cela est possible.
+- Ne considère pas automatiquement tous les nombres présents dans le document comme des dépenses.
+
+Retourne uniquement le JSON demandé, sans commentaire ni Markdown.

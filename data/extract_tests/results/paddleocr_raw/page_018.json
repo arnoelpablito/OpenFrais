@@ -1,0 +1,162 @@
+[
+  {
+    "text": "I'Houmeau",
+    "score": 0.9633147120475769,
+    "box": [
+      210,
+      319,
+      566,
+      404
+    ]
+  },
+  {
+    "text": "CERTIFICAT ADMINISTRATIF",
+    "score": 0.9997065663337708,
+    "box": [
+      595,
+      501,
+      926,
+      531
+    ]
+  },
+  {
+    "text": "Je soussigné, Jean-Luc ALGAy, Maire de la commune de l'Houmeau, certifie qu'il y a lieu de procéder",
+    "score": 0.9778458476066589,
+    "box": [
+      214,
+      625,
+      1304,
+      660
+    ]
+  },
+  {
+    "text": "au remboursement de la somme de 59 € à M.ALGAY Jean-Luc. Cette somme correspond à un",
+    "score": 0.9980043768882751,
+    "box": [
+      215,
+      662,
+      1303,
+      697
+    ]
+  },
+  {
+    "text": "déjeuner de travail avec le Maire de la commune de La Jarrie. Cette facture a été entièrement prise",
+    "score": 0.9955734014511108,
+    "box": [
+      216,
+      699,
+      1302,
+      734
+    ]
+  },
+  {
+    "text": "en charge par M.ALGAY.",
+    "score": 0.9981800317764282,
+    "box": [
+      216,
+      738,
+      471,
+      764
+    ]
+  },
+  {
+    "text": "A l’appui de ce certificat, vous trouverez le ticket de caisse.",
+    "score": 0.9892230033874512,
+    "box": [
+      215,
+      797,
+      840,
+      828
+    ]
+  },
+  {
+    "text": "Cette dépense doit s'inscrire à l'article budgétaire 65312 « Frais de mission et de déplacement ».",
+    "score": 0.9905862808227539,
+    "box": [
+      214,
+      919,
+      1242,
+      953
+    ]
+  },
+  {
+    "text": "Fait pour valoir ce que de droit",
+    "score": 0.9912840127944946,
+    "box": [
+      211,
+      1037,
+      550,
+      1070
+    ]
+  },
+  {
+    "text": "A I'Houmeau, le 10/01/2025",
+    "score": 0.9822110533714294,
+    "box": [
+      990,
+      1164,
+      1295,
+      1195
+    ]
+  },
+  {
+    "text": "Le Maire, Jean-Luc ALGAY",
+    "score": 0.9991168975830078,
+    "box": [
+      1013,
+      1227,
+      1295,
+      1255
+    ]
+  },
+  {
+    "text": "de",
+    "score": 0.9996826648712158,
+    "box": [
+      1086,
+      1325,
+      1130,
+      1360
+    ]
+  },
+  {
+    "text": "L'H",
+    "score": 0.9875082969665527,
+    "box": [
+      1118,
+      1326,
+      1157,
+      1350
+    ]
+  },
+  {
+    "text": "★",
+    "score": 0.9705734252929688,
+    "box": [
+      1203,
+      1419,
+      1224,
+      1438
+    ]
+  },
+  {
+    "text": "8",
+    "score": 0.5590804219245911,
+    "box": [
+      1200,
+      1448,
+      1214,
+      1462
+    ]
+  },
+  {
+    "text": "Char",
+    "score": 0.9988642334938049,
+    "box": [
+      1073,
+      1461,
+      1137,
+      1513
+    ]
+  }
+]

@@ -1,0 +1,212 @@
+[
+  {
+    "text": "MINISTÈRE",
+    "score": 0.999675989151001,
+    "box": [
+      145,
+      174,
+      390,
+      222
+    ]
+  },
+  {
+    "text": "DE L'INTÉRIEUR",
+    "score": 0.9982196092605591,
+    "box": [
+      145,
+      219,
+      488,
+      266
+    ]
+  },
+  {
+    "text": "ET DESOUTRE-MER",
+    "score": 0.988622784614563,
+    "box": [
+      145,
+      266,
+      569,
+      310
+    ]
+  },
+  {
+    "text": "Gérald DARMANIN,",
+    "score": 0.9898293614387512,
+    "box": [
+      823,
+      303,
+      1287,
+      362
+    ]
+  },
+  {
+    "text": "Liberté",
+    "score": 0.9974310994148254,
+    "box": [
+      146,
+      314,
+      228,
+      347
+    ]
+  },
+  {
+    "text": "Égalité",
+    "score": 0.9919681549072266,
+    "box": [
+      147,
+      344,
+      231,
+      377
+    ]
+  },
+  {
+    "text": "Fraternité",
+    "score": 0.9988642930984497,
+    "box": [
+      145,
+      373,
+      258,
+      404
+    ]
+  },
+  {
+    "text": "Ministre de l'Intérieur et des Outre-mer",
+    "score": 0.997917652130127,
+    "box": [
+      618,
+      378,
+      1490,
+      439
+    ]
+  },
+  {
+    "text": "a le plaisir de vous convier à la première édition des Rencontres de Beauvau,",
+    "score": 0.9990975260734558,
+    "box": [
+      231,
+      487,
+      1868,
+      562
+    ]
+  },
+  {
+    "text": "le mercredi 15 novembre 2023 à 17 heures, à l'Hôtel de Beauvau.",
+    "score": 0.9937273263931274,
+    "box": [
+      346,
+      550,
+      1755,
+      618
+    ]
+  },
+  {
+    "text": "Cette réunion d'élus sera consacrée au thème du",
+    "score": 0.9927521347999573,
+    "box": [
+      535,
+      673,
+      1569,
+      736
+    ]
+  },
+  {
+    "text": "pouvoir d'agir des maires face aux incivilités et aux violences.",
+    "score": 0.9977214336395264,
+    "box": [
+      371,
+      734,
+      1721,
+      799
+    ]
+  },
+  {
+    "text": "Elle sera animée par Violette SPILLEBOUT, députée du Nord,",
+    "score": 0.9981570839881897,
+    "box": [
+      505,
+      849,
+      1591,
+      909
+    ]
+  },
+  {
+    "text": "co-rapporteure de la mission d'information sur le statut de l'élu local, et",
+    "score": 0.9881963133811951,
+    "box": [
+      418,
+      902,
+      1682,
+      957
+    ]
+  },
+  {
+    "text": "Alexandre VINCENDET, député du Rhône, co-rapporteur de la mission d'information",
+    "score": 0.9961299896240234,
+    "box": [
+      305,
+      946,
+      1791,
+      1011
+    ]
+  },
+  {
+    "text": "sur les missions et l'attractivité de la police municipale.",
+    "score": 0.9985746741294861,
+    "box": [
+      562,
+      1000,
+      1528,
+      1053
+    ]
+  },
+  {
+    "text": "R.S.V.P. : bdc-protocole@interieur.gouv.fr",
+    "score": 0.9986797571182251,
+    "box": [
+      175,
+      1140,
+      1094,
+      1205
+    ]
+  },
+  {
+    "text": "Heure limite d'arrivée : 16h45",
+    "score": 0.9985272884368896,
+    "box": [
+      1263,
+      1155,
+      1915,
+      1212
+    ]
+  },
+  {
+    "text": "Cette invitation est personnelle.",
+    "score": 0.9997953772544861,
+    "box": [
+      109,
+      1262,
+      598,
+      1309
+    ]
+  },
+  {
+    "text": "Adresse : 1 place Beauvau, 75008 Paris",
+    "score": 0.9992690086364746,
+    "box": [
+      1256,
+      1298,
+      1875,
+      1348
+    ]
+  },
+  {
+    "text": "Une pièce d'identité vous sera demandée à l'entrée.",
+    "score": 0.9890813827514648,
+    "box": [
+      110,
+      1307,
+      907,
+      1356
+    ]
+  }
+]
