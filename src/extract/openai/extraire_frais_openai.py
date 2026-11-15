@@ -34,7 +34,7 @@ PROMPT = """Tu extrais les frais des élus municipaux à partir de tous les PDF 
 
 1. Situe la demande. Dans objet_demande, résume qui ou quoi est visé et la période demandée. Dans couverture_pdf, décris ce que les pièces reçues couvrent réellement (dates, élus, services, périmètre ou lieu) et signale les divergences. Une période demandée ne devient pas une période couverte. Renseigne aussi periode_demandee et periodes_recues, avec des bornes inclusives AAAA-MM-JJ. Pour un mois ou une année entière explicitement visés, prends leur premier et dernier jour. Mets à null toute borne inconnue. Conserve les interruptions entre périodes reçues. Si la mairie explique pourquoi des dates ou périodes manquent, reporte son explication dans date_manquante_raison_declaree, sinon null. Cite les pièces et pages dans sources_couverture et les numéros des messages pertinents dans messages_sources.
 
-2. Relève les dépenses documentées dans au moins un PDF. Fais une ligne par opération. Pour chaque source, indique l'identifiant du PDF fourni dans la requête et ses pages physiques (première page = 1). Rapproche les répétitions évidentes entre reçu, note et récapitulatif en gardant toutes leurs sources et les informations complémentaires. Si le lien reste incertain, garde des lignes séparées. Signale dans libelle toute divergence importante non résolue. Garde un total seulement s'il n'est pas détaillé ou s'il correspond à un versement global distinct. Un courrier seul ne suffit pas pour ajouter une dépense.
+2. Dans depenses, relève les opérations documentées dans au moins un PDF. Fais une ligne par opération. Pour chaque source, indique l'identifiant du PDF fourni dans la requête et ses pages physiques (première page = 1). Rapproche les répétitions évidentes entre reçu, note et récapitulatif en gardant toutes leurs sources et les informations complémentaires. Si le lien reste incertain, garde des lignes séparées. Signale dans libelle toute divergence importante non résolue. Un versement global effectivement documenté peut figurer ici s'il constitue une opération à part entière. Les sous-totaux et totaux de tableaux vont dans lignes_agregees. Un courrier seul ne suffit pas pour ajouter une dépense.
 - recu : true si un reçu correspondant à l'opération figure parmi les PDF, même s'il est la seule pièce. mention_officielle : true si un récapitulatif ou une autre pièce officielle distincte du reçu mentionne précisément l'opération. Les deux peuvent être true. Qualifie chaque source par recu, mention_officielle ou autre selon ce qu'elle montre. Une mention du reçu sans le reçu lui-même ne suffit pas.
 - date_ou_periode : date de la dépense ou intervalle, avec la précision connue. Écris AAAA-MM-JJ, AAAA-MM ou AAAA. Pour un intervalle, écris « début / fin » et laisse vide le côté inconnu. N'utilise ni la date du courrier ni la période de la demande comme date de dépense. La réponse de la mairie peut compléter la date si elle relie explicitement cette opération à un événement daté.
 - nature et libelle : nature décrit ce qui a été acheté ou remboursé. Choisis transport (train, taxi, carburant, péage, indemnité kilométrique), repas (restaurant, traiteur), hebergement (hôtel, nuitée) ou autre (garde, formation, achat divers, forfait ou total qui mélange plusieurs natures). Écris un libellé bref et concret.
@@ -43,7 +43,11 @@ PROMPT = """Tu extrais les frais des élus municipaux à partir de tous les PDF 
 - nom_beneficiaire et position_beneficiaire : identifie la personne qui demande le remboursement ou qui est remboursée (maire, adjoint, autre). Une pièce d'identité n'est pas nécessaire. Applique le nom du maire indiqué en introduction aux lignes suivantes si le document précise qu'elles concernent ses remboursements. Un bénéficiaire identifié peut aussi être un fournisseur payé directement (autre). Un signataire ou le demandeur MaDada ne suffit pas à établir le bénéficiaire. N'inclus pas d'adresse privée ou de données bancaires.
 - motif_et_cadre : dis pourquoi la dépense a été engagée, si la pièce ou la réponse de la mairie le précise. Ajoute le cadre juridique en quelques mots seulement s'il est identifiable. Indique « cadre probable » lorsqu'il s'agit d'un rapprochement. Repères du CGCT : mandat spécial autorisé par le conseil (L. 2123-18) ; réunion hors commune où l'élu représente la commune (L. 2123-18-1) ; représentation du maire votée par le conseil (L. 2123-19) ; garde ou assistance liée au mandat (L. 2123-18-2), aide CESU (L. 2123-18-4), secours d'urgence (L. 2123-18-3) ; formation des élus (L. 2123-14). Par exemple, un repas est une nature, et « mandat spécial pour un congrès » est un motif et un cadre. Le reçu d'un restaurant ne permet pas à lui seul d'inférer le cadre.
 
-3. Choisis le constat. depenses_documentees si au moins une pièce documente une dépense. absence_explicitement_indiquee si une pièce ou la mairie affirme qu'aucuns frais n'ont été engagés ou remboursés dans le périmètre pertinent ; précise lequel. indetermine si aucune dépense n'est vérifiable et qu'aucune absence n'est établie. Utilise une liste vide de dépenses pour les deux derniers constats. Utilise null pour les champs inconnus et une liste vide si aucune période reçue ou source pertinente n'est identifiable. N'invente rien."""
+3. Dans lignes_agregees, relève les postes, sous-totaux et totaux liés à la demande, y compris dans un récapitulatif placé au début du PDF. Garde-les même si les opérations détaillées figurent ailleurs. Reprends le libellé exact du poste (ex. « Frais de mission des élus »), son code budgétaire si indiqué, l'exercice ou la période, le montant et, si visible, le libellé de sa colonne dans libelle_montant. Cite les PDF et pages. Utilise null pour un montant non indiqué. Un poste budgétaire ou une catégorie n'a pas de fournisseur.
+- credit_vote : si un compte rendu ou une délibération concerne un budget, cherche l'adoption dans les pièces reçues et relève les montants votés dans le budget ou son annexe. Cite les pages du tableau et celles qui établissent le vote. Laisse de côté les simples propositions et les montants de vote non vérifiables. Un crédit voté est une autorisation budgétaire, pas un paiement.
+- recapitulatif : relève les catégories et montants présentés dans le récapitulatif. Respecte ce que dit la colonne (ex. payé, mandaté, engagé) et ne suppose pas que le montant a été payé si elle ne le précise pas. Reprends seulement les agrégats présents dans les pièces, sans les recalculer ni les ajouter au total des opérations. Garde les postes homologues séparés si la période, le périmètre ou la nature du montant diffère.
+
+4. Choisis le constat pour la liste depenses. depenses_documentees si la liste contient une opération documentée. absence_explicitement_indiquee si une pièce ou la mairie affirme qu'aucuns frais n'ont été engagés ou remboursés dans le périmètre pertinent ; précise lequel. indetermine si aucune opération n'est vérifiable et qu'aucune absence n'est établie. Utilise une liste vide de dépenses pour les deux derniers constats. lignes_agregees peut être renseignée même si depenses est vide. Utilise null pour les champs inconnus et une liste vide si aucune période reçue, ligne agrégée ou source pertinente n'est identifiable. N'invente rien."""
 
 
 def objet(**champs):
@@ -70,6 +74,11 @@ DEPENSE = objet(
     motif_et_cadre=TEXTE, recu=BOOLEEN, mention_officielle=BOOLEEN,
     sources={"type": "array", "items": SOURCE_DEPENSE},
 )
+LIGNE_AGREGEE = objet(
+    type_ligne=choix("credit_vote", "recapitulatif"), libelle={"type": "string"},
+    code_budgetaire=TEXTE, date_ou_periode=TEXTE, montant=MONTANT, devise=TEXTE, libelle_montant=TEXTE,
+    sources={"type": "array", "items": SOURCE},
+)
 SCHEMA = objet(
     objet_demande=TEXTE, couverture_pdf=TEXTE,
     periode_demandee={"anyOf": [INTERVALLE, {"type": "null"}]},
@@ -78,6 +87,7 @@ SCHEMA = objet(
     sources_couverture={"type": "array", "items": SOURCE}, messages_sources=PAGES,
     constat=choix("depenses_documentees", "absence_explicitement_indiquee", "indetermine"),
     depenses={"type": "array", "items": DEPENSE},
+    lignes_agregees={"type": "array", "items": LIGNE_AGREGEE},
 )
 FORMAT = {"format": {"type": "json_schema", "name": "frais_municipaux", "strict": True, "schema": SCHEMA}}
 
@@ -113,15 +123,16 @@ def lire_pdf(pdf):
 def format_demande(identifiants):
     if not identifiants:
         return FORMAT
-    # Structured Outputs accepte 1 000 valeurs d'énumération, dont 18 sont déjà utilisées.
-    if len(identifiants) > 982:
-        raise DemandeTropVolumineuse("Trop de PDF pour le schéma de citations (982 au maximum).")
+    # Structured Outputs accepte 1 000 valeurs d'énumération, dont 20 sont déjà utilisées.
+    if len(identifiants) > 980:
+        raise DemandeTropVolumineuse("Trop de PDF pour le schéma de citations (980 au maximum).")
     format_sortie = deepcopy(FORMAT)
     schema = format_sortie["format"]["schema"]
     schema["$defs"] = {"identifiant_pdf": choix(*identifiants)}
     couverture = schema["properties"]["sources_couverture"]["items"]
     source_depense = schema["properties"]["depenses"]["items"]["properties"]["sources"]["items"]
-    for source in (couverture, source_depense):
+    source_agregee = schema["properties"]["lignes_agregees"]["items"]["properties"]["sources"]["items"]
+    for source in (couverture, source_depense, source_agregee):
         source["properties"]["pdf"] = {"$ref": "#/$defs/identifiant_pdf"}
     return format_sortie
 
@@ -181,20 +192,30 @@ def valider_resultat(resultat, pages_par_pdf, nb_messages):
     for intervalle in intervalles:
         debut = normaliser_borne(intervalle["debut"])
         fin = normaliser_borne(intervalle["fin"], fin=True)
-        if (debut is None and fin is None) or (debut and fin and debut > fin):
+        if debut is not None and fin is not None and debut > fin:
             raise ValueError(f"Intervalle invalide : {intervalle}.")
         intervalle.update(debut=debut, fin=fin)
     valider_sources(resultat["sources_couverture"])
     if any(type(n) is not int or not 1 <= n <= nb_messages for n in resultat["messages_sources"]):
         raise ValueError("Numéro de message source invalide.")
-    for ligne in resultat["depenses"]:
+    for ligne in resultat["lignes_agregees"]:
+        if not ligne["sources"]:
+            raise ValueError("Une ligne agrégée n'a aucune source PDF.")
+        valider_sources(ligne["sources"])
+    avertissements = []
+    for numero, ligne in enumerate(resultat["depenses"], 1):
         sources = ligne["sources"]
         if not sources:
             raise ValueError("Une dépense n'a aucune source PDF.")
         valider_sources(sources)
         preuves = {source["type_preuve"] for source in sources}
-        if any(ligne[champ] != (champ in preuves) for champ in ("recu", "mention_officielle")):
-            raise ValueError("Les indicateurs de preuve contredisent les sources PDF.")
+        for champ in ("recu", "mention_officielle"):
+            indique_par_sources = champ in preuves
+            if ligne[champ] != indique_par_sources:
+                avertissements.append(
+                    f"Dépense {numero} : {champ}={ligne[champ]}, mais les sources PDF indiquent {indique_par_sources}."
+                )
+    return avertissements
 
 
 def enregistrer_fichier(sortie, contenu):
@@ -357,8 +378,10 @@ def main():
     parser.add_argument("--model", default=MODELE_DEFAUT, help=f"Modèle API (défaut : {MODELE_DEFAUT})")
     parser.add_argument("--detail", choices=("high", "low"), default=DETAIL_DEFAUT, help="Qualité des images des pages")
     parser.add_argument("--limit", type=entier_positif, help="Nombre maximal de nouvelles requêtes MaDada à analyser")
-    parser.add_argument("--max-output-tokens", type=entier_positif, default=16_384, help="Plafond de sortie par demande")
+    parser.add_argument("--max-output-tokens", type=entier_positif, default=25_000, help="Plafond de sortie par demande")
     parser.add_argument("--force", action="store_true", help="Relancer même si une extraction existe")
+    parser.add_argument("--ignorer-mises-de-cote", "--ignorer-mis-de-cote", action="store_true",
+                        help="Sauter les demandes déjà mises de côté pour cette exécution")
     args = parser.parse_args()
     try:
         if args.suppr:
@@ -395,8 +418,9 @@ def main():
 
     signature = json.dumps([PROMPT, FORMAT, args.model, args.detail, args.max_output_tokens],
                            ensure_ascii=False).encode("utf-8")
-    variante = f"{args.model}_{args.detail}_avec_correspondance"
-    envoyes = succes = ignores = mises_de_cote = echecs = 0
+    variante = f"{args.model}_{args.detail}_avec_correspondance_budget"
+    envoyes = succes = ignores = mises_de_cote = mises_de_cote_ignorees = echecs = 0
+    interrompu = False
     cache_messages = {}
     with openai.OpenAI(timeout=240, max_retries=1) as client:
         for demande in demandes:
@@ -411,7 +435,13 @@ def main():
             dossier = dossier / variante / f"demande_{identifiant_demande}"
             sortie = dossier / "extraction.json"
             signalement = dossier / "mise_de_cote.json"
+            # L'ancienne version a pu laisser un marqueur nommé erreur.json.
+            signalements = (signalement, dossier / "erreur.json")
             try:
+                if args.ignorer_mises_de_cote and any(fichier.is_file() for fichier in signalements):
+                    mises_de_cote_ignorees += 1
+                    print(f"IGNORÉE {url} — déjà mise de côté.", flush=True)
+                    continue
                 documents = charger_pieces(pdfs)
                 messages, references = charger_messages(demande, cache_messages)
                 correspondance = json.dumps({"titre": demande["titre"], "messages": messages}, ensure_ascii=False)
@@ -427,7 +457,8 @@ def main():
                             copie = dossier / f"{identifiant}_{pdf.name}"
                             if not copie.is_file():
                                 enregistrer_fichier(copie, contenu)
-                    signalement.unlink(missing_ok=True)
+                    for fichier in signalements:
+                        fichier.unlink(missing_ok=True)
                     ignores += 1
                     continue
 
@@ -451,7 +482,7 @@ def main():
                     conseil = " Augmente --max-output-tokens puis relance." if raison == "max_output_tokens" else ""
                     raise ValueError(f"Extraction incomplète ou refusée ({raison}).{conseil}")
                 resultat = json.loads(reponse.output_text)
-                valider_resultat(resultat, pages_par_pdf, len(messages))
+                avertissements = valider_resultat(resultat, pages_par_pdf, len(messages))
                 usage = reponse.usage.model_dump(mode="json") if reponse.usage else None
                 inventaire = []
                 for identifiant, pdf, contenu in documents:
@@ -466,34 +497,37 @@ def main():
                     "correspondances": [str(source) for source in demande["sources"]],
                     "references_messages": references, "modele": reponse.model, "detail": args.detail,
                     "empreinte": empreinte, "usage": usage, "extraction": resultat,
+                    "avertissements": avertissements,
                 })
-                signalement.unlink(missing_ok=True)
+                for avertissement in avertissements:
+                    print(f"AVERTISSEMENT {url} — {avertissement}", file=sys.stderr)
+                for fichier in signalements:
+                    fichier.unlink(missing_ok=True)
                 succes += 1
-                print(f"  {len(resultat['depenses'])} dépense(s) | {sortie}")
+                print(f"  {len(resultat['depenses'])} dépense(s), {len(resultat['lignes_agregees'])} ligne(s) agrégée(s) | {sortie}")
             except (OSError, ValueError, RuntimeError, KeyError, TypeError, csv.Error, openai.APIError) as erreur:
-                code = getattr(erreur, "code", None)
-                if (isinstance(erreur, DemandeTropVolumineuse) or getattr(erreur, "status_code", None) == 413
-                        or code in {"context_length_exceeded", "request_too_large", "file_too_large"}):
-                    try:
-                        enregistrer_json(signalement, {
-                            "demande_url": url, "titre": demande["titre"], "raison": str(erreur),
-                            "pdfs": [str(pdf) for pdf in pdfs],
-                        })
-                    except OSError as ecriture:
-                        echecs += 1
-                        print(f"ERREUR : impossible d'enregistrer {signalement} — {ecriture}", file=sys.stderr)
+                try:
+                    enregistrer_json(signalement, {
+                        "demande_url": url, "titre": demande["titre"], "raison": str(erreur),
+                        "pdfs": [str(pdf) for pdf in pdfs],
+                    })
+                except OSError as ecriture:
+                    echecs += 1
+                    print(f"ERREUR {url} — {erreur}. Impossible d'enregistrer {signalement} : {ecriture}", file=sys.stderr)
+                else:
                     mises_de_cote += 1
                     print(f"MISE DE CÔTÉ {url} — {erreur}", file=sys.stderr)
-                else:
-                    echecs += 1
-                    print(f"ERREUR {url} — {erreur}", file=sys.stderr)
-                    if isinstance(erreur, (openai.AuthenticationError, openai.PermissionDeniedError, openai.RateLimitError)):
-                        break
-                    if code == "model_not_found":
-                        break
-    print(f"{succes} demande(s) extraite(s), {ignores} déjà traitée(s), "
-          f"{mises_de_cote} mise(s) de côté, {echecs} en erreur.")
-    return int(echecs > 0)
+                if (isinstance(erreur, (openai.AuthenticationError, openai.PermissionDeniedError, openai.RateLimitError))
+                        or getattr(erreur, "code", None) == "model_not_found"):
+                    interrompu = True
+                    print("Traitement interrompu par une erreur d'accès à l'API.", file=sys.stderr)
+                    break
+    bilan = (f"{succes} demande(s) extraite(s), {ignores} déjà traitée(s), "
+             f"{mises_de_cote} mise(s) de côté, {echecs} échec(s) d'enregistrement")
+    if args.ignorer_mises_de_cote:
+        bilan += f", {mises_de_cote_ignorees} déjà mise(s) de côté ignorée(s)"
+    print(bilan + ".")
+    return int(echecs > 0 or interrompu)
 
 
 if __name__ == "__main__":
