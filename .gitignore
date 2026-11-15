@@ -3,3 +3,5 @@ demandes/
 __pycache__/
 models/
 test/
+donnes_mairies/
+final/

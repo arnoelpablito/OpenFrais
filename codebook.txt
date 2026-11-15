@@ -1,0 +1,213 @@
+OPENFRAIS — CODEBOOK
+===================
+Version : schéma de b.py / b.ipynb (pipeline local GPT-6 Luna, novembre 2026).
+Stockage : data/final/openfrais.db et exports CSV de même nom que les tables.
+
+CONVENTIONS
+-----------
+- Une cellule vide signifie : information absente, non extraite ou non disponible.
+- Les identifiants et codes INSEE/SIREN/SIRET sont du TEXTE (ne pas retirer les zéros initiaux).
+- Les montants sont en euros lorsque le champ se termine par _eur ; ils proviennent
+  des documents et ne prouvent pas automatiquement un remboursement effectif.
+- Les dates sont au format AAAA-MM-JJ quand elles sont précises ; date_ou_periode
+  conserve aussi les mois, intervalles ou descriptions moins précises.
+- Les champs *json, periodes_recues et certaines listes sont des chaînes JSON.
+- Liens principaux : communes.commune_id → demandes.commune_id ;
+  demandes.demande_id → depenses/lignes_agregees/documents/preuves.demande_id ;
+  depenses.fournisseur_id → fournisseurs.fournisseur_id ;
+  communes.code_insee → maires_2026/insee_indicateurs/ofgl_finances.code_insee.
+- Ne pas additionner depenses.montant_eur et lignes_agregees.montant_eur :
+  les récapitulatifs et totaux peuvent reprendre les mêmes dépenses.
+
+1. communes.csv — Une ligne par commune présente dans le corpus
+----------------------------------------------------------------
+commune_id          Identifiant de commune ; code INSEE ou identifiant de repli.
+code_insee          Code officiel INSEE de la commune (texte, peut être absent).
+nom                 Nom de la commune.
+departement         Code du département.
+region              Code de région, si disponible.
+code_epci           Identifiant de l'intercommunalité, si disponible.
+siren_mairie         SIREN de la collectivité, si disponible.
+population          Population issue du Comparateur INSEE, si trouvée.
+population_annee    Année de la population retenue.
+revenu_median       Valeur de l'indicateur INSEE MED_SL, si disponible.
+taux_pauvrete       Valeur de l'indicateur INSEE PR_MD60, si disponible.
+superficie          Valeur de l'indicateur INSEE SUP, si disponible.
+codes_postaux       Codes postaux, si disponibles.
+statut_appariement  Méthode/résultat de rapprochement au référentiel communal.
+
+2. demandes.csv — Une ligne par fichier extraction.json / demande Madada
+------------------------------------------------------------------------
+demande_id            Identifiant interne : dossier communal + dossier de demande.
+commune_id            Clé vers communes.csv.
+code_insee            Code INSEE de la commune.
+dossier_commune       Nom du dossier de la commune dans data/madada/demandes/.
+ville_brute           Nom de commune extrait du nom du dossier.
+url_demande           Lien vers la demande Madada.
+titre                 Titre de la demande.
+statut                Constat d'extraction (ex. depenses_documentees).
+objet_demande         Résumé de l'objet demandé, produit par GPT.
+couverture_pdf        Commentaire GPT sur ce que couvrent réellement les PDF.
+periode_demandee      Période initialement demandée (JSON ou vide).
+periodes_recues       Périodes couvertes par les pièces reçues (JSON).
+periode_debut         Début de la couverture documentaire identifiée.
+periode_fin           Fin de la couverture documentaire identifiée.
+avertissements        Avertissements présents dans le JSON source.
+fichier_json          Chemin relatif vers extraction.json.
+fichier_correspondances Chemin relatif vers correspondances.csv, s'il existe.
+n_pdfs                Nombre de PDF référencés dans l'extraction.
+n_lignes_individuelles Nombre de dépenses individuelles extraites.
+n_lignes_agregees     Nombre de récapitulatifs / montants agrégés extraits.
+statut_appariement    Statut d'identification de la commune.
+
+3. depenses.csv — Une ligne par dépense individuelle extraite
+------------------------------------------------------------
+depense_id             Identifiant interne stable de la dépense.
+demande_id             Clé vers demandes.csv.
+commune_id             Clé vers communes.csv.
+code_insee             Code INSEE de la commune.
+date_depense           Date précise AAAA-MM-JJ, uniquement si déterminable.
+date_ou_periode        Date, mois ou intervalle tels qu'extraits du PDF.
+annee                  Année déduite de la date/période quand possible.
+categorie              Nature de dépense (repas, transport, autre, etc.).
+sous_categorie         Sous-catégorie éventuelle (non alimentée actuellement).
+libelle                Description textuelle de la dépense.
+montant_eur            Montant TTC relevé dans les pièces.
+montant_commune_eur    Part attribuée à la commune si explicitement renseignée.
+devise                 Devise déclarée (généralement EUR).
+qualification_montant  Mention officielle ou justificatif sans mention officielle.
+fournisseur            Nom du fournisseur figurant dans les documents.
+code_fournisseur       Identifiant du fournisseur tel qu'extrait.
+type_code_fournisseur  Type déclaré : SIREN, SIRET, autre, ou manquant.
+siret_extrait          SIRET conservé seulement si type SIRET et 14 chiffres.
+siren_extrait          SIREN conservé seulement si type SIREN et 9 chiffres.
+fournisseur_id         Clé vers fournisseurs.csv, lorsqu'identifiable.
+beneficiaire           Nom du bénéficiaire mentionné.
+fonction               Fonction du bénéficiaire (maire, adjoint, autre...).
+motif                  Motif et contexte de la dépense.
+recu                   Booléen : présence d'un reçu parmi les pièces.
+mention_officielle     Booléen : montant mentionné dans un document officiel.
+source_pdf             Noms des PDF cités, séparés par des points-virgules.
+pages_source           Références PDF1/PDF2... et pages correspondantes.
+fichier_pdf            Chemin relatif vers un PDF associé (le premier si plusieurs).
+preuves_json           Ensemble structuré des références justificatives (JSON).
+fichier_json           Chemin relatif vers l'extraction GPT source.
+
+4. lignes_agregees.csv — Une ligne par montant récapitulatif ou budgétaire
+------------------------------------------------------------------------
+agregat_id           Identifiant interne de la ligne agrégée.
+demande_id           Clé vers demandes.csv.
+commune_id           Clé vers communes.csv.
+code_insee           Code INSEE de la commune.
+libelle              Libellé du poste ou du total.
+nature_ligne         Type de ligne (recapitulatif, credit_vote, etc.).
+libelle_montant      Qualification du montant (ex. Total, SOMME A PAYER).
+code_budgetaire      Code comptable/budgétaire, s'il est indiqué.
+date_ou_periode      Date, mois ou période du récapitulatif.
+annee                Année identifiable.
+montant_eur          Montant extrait, en euros.
+devise               Devise déclarée.
+source_pdf           Noms des PDF cités.
+pages_source         Références PDF et pages.
+fichier_pdf          Chemin relatif vers un PDF associé.
+preuves_json         Sources structurées (JSON).
+fichier_json         Chemin relatif vers l'extraction GPT source.
+
+5. documents.csv — Une ligne par PDF référencé dans une demande
+--------------------------------------------------------------
+document_id          Identifiant interne du document.
+demande_id           Clé vers demandes.csv.
+commune_id           Clé vers communes.csv.
+code_insee           Code INSEE de la commune.
+pdf_id               Identifiant local dans l'extraction (PDF1, PDF2...).
+nom_pdf              Nom du fichier PDF.
+pages_pdf            Nombre de pages indiqué par l'extraction.
+fichier_pdf          Chemin relatif du PDF sur disque.
+present_localement   Booléen : fichier PDF présent à ce chemin.
+
+6. preuves.csv — Une ligne par référence de preuve pour une dépense / un total
+----------------------------------------------------------------------------
+preuve_id           Identifiant interne de la preuve.
+demande_id          Clé vers demandes.csv.
+commune_id          Clé vers communes.csv.
+code_insee          Code INSEE de la commune.
+ligne_id            Identifiant de la dépense ou ligne agrégée concernée.
+type_ligne          depense ou agregat.
+pdf_id              Identifiant PDF local dans la demande.
+nom_pdf             Nom du fichier justificatif.
+pages               Liste des numéros de pages cités (JSON dans le CSV).
+pages_source        Pages citées sous forme de texte.
+type_preuve         Nature de la preuve (recu, mention_officielle, autre...).
+fichier_pdf         Chemin relatif vers le justificatif.
+
+7. maires_2026.csv — Une ligne par maire apparié au RNE 2026
+----------------------------------------------------------
+code_insee          Code INSEE de la commune.
+nom                 Nom du maire.
+prenom              Prénom du maire.
+sexe                Code sexe indiqué dans le RNE.
+date_naissance      Date de naissance.
+code_csp            Code socioprofessionnel RNE.
+profession          Libellé de la catégorie socioprofessionnelle.
+debut_mandat        Début du mandat enregistré.
+debut_fonction       Début de la fonction enregistrée.
+source              Fichier source (RNE_2026.csv).
+millesime           Millésime du RNE (2026).
+Attention : photographie en 2026, pas nécessairement le maire en fonction
+à la date de chaque dépense antérieure.
+
+8. insee_indicateurs.csv — Une ligne par commune × indicateur × période
+------------------------------------------------------------------------
+code_insee          Code INSEE de la commune.
+code_indicateur     Code INSEE du Comparateur (ex. POP).
+libelle             Description de l'indicateur issue des métadonnées.
+annee               Année de référence.
+valeur              Valeur numérique de l'indicateur.
+unite               Unité déclarée dans le Comparateur, si présente.
+geo_ref             Référence géographique INSEE, si présente.
+Source locale : data/donnes_mairies/comparateur.csv.
+
+9. fournisseurs.csv — Une ligne par fournisseur rapproché localement
+-------------------------------------------------------------------
+fournisseur_id           Identifiant interne calculé par SIRET, SIREN ou nom.
+nom_extrait              Nom issu des justificatifs.
+siret_extrait            SIRET fourni dans le JSON et syntaxiquement valide.
+siren_extrait            SIREN fourni dans le JSON et syntaxiquement valide.
+code_fournisseur         Code brut extrait.
+type_code_fournisseur    Type du code tel que déclaré.
+siren_api                SIREN vérifié via API (vide en mode local).
+nom_officiel_api         Dénomination API (vide en mode local).
+naf_api                  Code NAF API (vide en mode local).
+appariement              Statut : identifiant extrait/non vérifié ou nom non vérifié.
+nb_depenses              Nombre de dépenses rattachées à ce fournisseur.
+montant_documente_eur    Somme des montants extraits rattachés ; pas forcément remboursés.
+date_creation_api        Date de création API (vide en mode local).
+etat_administratif_api   Statut administratif API (vide en mode local).
+Note : même enseigne et même société ne sont pas nécessairement équivalentes.
+
+10. ofgl_finances.csv — Une ligne par commune × année × agrégat financier
+-------------------------------------------------------------------------
+code_insee          Code INSEE de la commune.
+annee               Exercice financier.
+agregat             Intitulé de l'indicateur OFGL.
+montant_eur         Montant financier en euros.
+population_exercice Population utilisée pour cet exercice, si disponible.
+Table vide tant que l'enrichissement OFGL n'est pas activé.
+
+11. controles.csv — Une ligne par anomalie ou avertissement détecté
+------------------------------------------------------------------
+demande_id          Demande associée.
+type                Type d'alerte (json_illisible, montant_non_lisible,
+                    remboursement_non_etabli, commune_non_appariee, etc.).
+detail              Description de l'alerte.
+
+LIMITES IMPORTANTES
+-------------------
+- Les demandes Madada et les documents reçus ne constituent pas un recensement
+  exhaustif des dépenses des communes ; la couverture varie selon les réponses.
+- Un reçu isolé ne démontre pas qu'une dépense a été remboursée ou supportée
+  par la commune. Utiliser mention_officielle et les preuves avant de conclure.
+- Les montants récapitulatifs peuvent recouvrir les dépenses individuelles.
+- Les données extraites par GPT-6 Luna restent à valider sur un échantillon de PDF.
+- Sans API, les identifiants d'entreprises ne sont pas vérifiés et la table OFGL
+  reste vide. Plusieurs autres champs sont volontairement non renseignés.
