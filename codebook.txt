@@ -1,6 +1,6 @@
 OPENFRAIS — CODEBOOK
 ===================
-Version : schéma de b.py / b.ipynb (pipeline local GPT-6 Luna, novembre 2026).
+Version : schéma de construire_db.py (pipeline local GPT-6 Luna, novembre 2026).
 Stockage : data/final/openfrais.db et exports CSV de même nom que les tables.
 
 CONVENTIONS
