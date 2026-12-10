@@ -6,9 +6,6 @@ Depuis la racine du dépôt OpenFrais :
 
 Render :
     gunicorn website.main:server --bind 0.0.0.0:$PORT
-
-La base est utilisée en lecture seule.
-Les chemins sont relatifs à la racine du dépôt.
 """
 
 from contextlib import closing
@@ -23,7 +20,7 @@ import sqlite3
 import dash_ag_grid as dag
 import pandas as pd
 import plotly.graph_objects as go
-from dash import Dash, Input, Output, State, dcc, html
+from dash import Dash, Input, Output, State, ctx, dcc, html
 from dash.exceptions import PreventUpdate
 from flask import abort, jsonify, request, send_file
 
@@ -35,32 +32,22 @@ COLOR = "#17664f"
 DATA_ERRORS = (OSError, sqlite3.Error, pd.errors.DatabaseError)
 
 EXPENSE_COLUMNS = [
-    ("date_depense", "Date"),
-    ("date_ou_periode", "Date ou période"),
-    ("annee", "Année"),
-    ("categorie", "Catégorie"),
-    ("libelle", "Libellé"),
+    ("date_depense", "Date"), ("date_ou_periode", "Date ou période"),
+    ("annee", "Année"), ("categorie", "Catégorie"), ("libelle", "Libellé"),
     ("montant_eur", "Montant du justificatif (€)"),
     ("montant_commune_eur", "Montant commune renseigné (€)"),
-    ("fournisseur", "Fournisseur"),
-    ("beneficiaire", "Bénéficiaire"),
-    ("motif", "Motif"),
-    ("qualification_montant", "Qualification"),
-    ("source_pdf", "PDF cité"),
-    ("pages_source", "Pages citées")
+    ("fournisseur", "Fournisseur"), ("beneficiaire", "Bénéficiaire"),
+    ("motif", "Motif"), ("qualification_montant", "Qualification"),
+    ("source_pdf", "PDF cité"), ("pages_source", "Pages citées")
 ]
 
 INDICATOR_COLUMNS = [
-    ("libelle", "Indicateur"),
-    ("annee", "Année"),
-    ("valeur", "Valeur"),
-    ("unite", "Unité"),
-    ("code_indicateur", "Code")
+    ("libelle", "Indicateur"), ("annee", "Année"), ("valeur", "Valeur"),
+    ("unite", "Unité"), ("code_indicateur", "Code")
 ]
 
 SUPPLIER_COLUMNS = [
-    ("nom_extrait", "Nom extrait"),
-    ("siret_extrait", "SIRET extrait"),
+    ("nom_extrait", "Nom extrait"), ("siret_extrait", "SIRET extrait"),
     ("siren_extrait", "SIREN extrait"),
     ("nb_depenses", "Dépenses de la commune"),
     ("montant_documente_eur", "Montant documenté (€)"),
@@ -68,11 +55,8 @@ SUPPLIER_COLUMNS = [
 ]
 
 AGGREGATE_COLUMNS = [
-    ("annee", "Année"),
-    ("libelle", "Libellé"),
-    ("nature_ligne", "Nature"),
-    ("montant_eur", "Montant (€)"),
-    ("source_pdf", "PDF cité"),
+    ("annee", "Année"), ("libelle", "Libellé"), ("nature_ligne", "Nature"),
+    ("montant_eur", "Montant (€)"), ("source_pdf", "PDF cité"),
     ("pages_source", "Pages")
 ]
 
@@ -234,11 +218,8 @@ def grid(df, columns, grid_id=None, selectable=False):
         rowData=records(df),
         columnDefs=column_definitions(columns),
         defaultColDef={
-            "sortable": True,
-            "resizable": True,
-            "filter": False,
-            "minWidth": 145,
-            "flex": 1
+            "sortable": True, "resizable": True,
+            "filter": False, "minWidth": 145, "flex": 1
         },
         dashGridOptions=options,
         className="ag-theme-quartz data-grid",
@@ -450,12 +431,11 @@ def territory_view(city):
                 fact("Début de fonction", r.get("debut_fonction"))
             ], className="facts"),
             html.P(
-                "Le RNE 2026 décrit le mandat en 2026, pas nécessairement le maire "
-                "en poste à la date d'une dépense plus ancienne.",
+                "Le RNE 2026 décrit le mandat en 2026, pas nécessairement "
+                "le maire en poste à la date d'une dépense plus ancienne.",
                 className="section-note"
             )
         ])
-
     return html.Div([
         section("Profil de la commune", profile),
         section("Maire — RNE 2026", mayor)
@@ -466,7 +446,6 @@ def finances_view(code):
     df = query(
         "SELECT * FROM ofgl_finances WHERE code_insee = ? ORDER BY annee", (code,)
     ) if code else pd.DataFrame()
-
     if df.empty:
         return message("Aucune donnée OFGL disponible pour cette commune.")
 
@@ -474,7 +453,6 @@ def finances_view(code):
     pivot = df.pivot_table(
         index="annee", columns="agregat", values="montant_eur", aggfunc="first"
     ).sort_index()
-
     if pivot.empty:
         return message("Aucun montant OFGL renseigné pour cette commune.")
 
@@ -487,7 +465,6 @@ def finances_view(code):
             name=str(label)
         ))
     chart_style(fig)
-
     return [
         dcc.Graph(figure=fig, config={"displayModeBar": False, "responsive": True}),
         grid(df, [
@@ -507,7 +484,6 @@ def quality_view(city_id, df, demandes):
     official = df["qualification_montant"].isin([
         "mention_officielle", "remboursement_mentionne"
     ])
-
     return [
         html.Div([
             metric("Demandes documentées", integer(len(demandes))),
@@ -562,8 +538,7 @@ def serve_layout():
             "Base OpenFrais indisponible : %s. Lancer depuis la racine du dépôt.", DB_FILE
         )
         error = message(
-            "Les données sont temporairement indisponibles. "
-            "Merci de réessayer ultérieurement.",
+            "Les données sont temporairement indisponibles. Merci de réessayer ultérieurement.",
             "error"
         )
 
@@ -610,12 +585,23 @@ def serve_layout():
                         placeholder="Saisir le nom d'une commune…",
                         clearable=True,
                         searchable=True,
+                        persistence=True,
+                        persistence_type="memory",
                         className="city-dropdown",
                         disabled=not choices
                     ),
                     html.P(
-                        "Choisissez une commune parmi celles documentées dans la base.",
+                        "Sélectionnez une commune pour ouvrir sa fiche. "
+                        "Le bouton « Retour à l’accueil » permet de la fermer.",
                         className="search-hint"
+                    ),
+                    html.Button(
+                        "Retour à l’accueil",
+                        id="return-home",
+                        n_clicks=0,
+                        type="button",
+                        className="button button-secondary",
+                        style={"display": "none"}
                     )
                 ], className="search-card"),
                 error
@@ -643,11 +629,7 @@ def serve_layout():
             ], id="landing", hidden=False),
 
             html.Div(id="city-error"),
-            dcc.Loading(
-                html.Div(id="city-summary"),
-                type="circle",
-                color=COLOR
-            ),
+            dcc.Loading(html.Div(id="city-summary"), type="circle", color=COLOR),
 
             html.Div([
                 dcc.Tabs(
@@ -656,10 +638,8 @@ def serve_layout():
                     className="tabs",
                     children=[
                         dcc.Tab(
-                            label=label,
-                            value=value,
-                            className="tab",
-                            selected_className="tab-selected"
+                            label=label, value=value,
+                            className="tab", selected_className="tab-selected"
                         )
                         for value, label in [
                             ("expenses", "Dépenses"),
@@ -745,9 +725,7 @@ def serve_layout():
                     ], className="two-columns")
                 ], id="panel-expenses", className="tab-panel", hidden=False),
 
-                html.Div(
-                    id="panel-documents", className="tab-panel", hidden=True
-                ),
+                html.Div(id="panel-documents", className="tab-panel", hidden=True),
 
                 html.Div([
                     html.Div(id="territory-profile"),
@@ -789,14 +767,13 @@ def serve_layout():
                     html.Div(id="suppliers-content")
                 ], id="panel-suppliers", className="tab-panel", hidden=True),
 
-                html.Div(
-                    id="panel-quality", className="tab-panel", hidden=True
-                )
+                html.Div(id="panel-quality", className="tab-panel", hidden=True)
             ], id="city-content", hidden=True),
 
             dcc.Download(id="expenses-download"),
             dcc.Download(id="suppliers-download"),
-            dcc.Store(id="navigation-state")
+            dcc.Store(id="navigation-state"),
+            dcc.Store(id="active-city", data=None, storage_type="memory")
         ], className="page-shell"),
 
         html.Footer([
@@ -810,6 +787,32 @@ def serve_layout():
 
 
 app.layout = serve_layout
+
+
+@app.callback(
+    Output("active-city", "data"),
+    Input("city-search", "value"),
+    Input("return-home", "n_clicks"),
+    State("active-city", "data"),
+    prevent_initial_call=True
+)
+def select_city(city_id, home_clicks, current_city):
+    """Une recherche vidée ne supprime pas la commune déjà ouverte."""
+    if "return-home.n_clicks" in ctx.triggered_prop_ids:
+        return None
+
+    if city_id is None or city_id == "" or str(city_id) == current_city:
+        raise PreventUpdate
+
+    return str(city_id)
+
+
+app.clientside_callback(
+    "function(clicks) { return null; }",
+    Output("city-search", "value"),
+    Input("return-home", "n_clicks"),
+    prevent_initial_call=True
+)
 
 
 @app.callback(
@@ -829,12 +832,14 @@ app.layout = serve_layout
     Output("city-error", "children"),
     Output("export-suppliers", "disabled"),
     Output("hero-copy", "hidden"),
-    Input("city-search", "value")
+    Output("return-home", "style"),
+    Input("active-city", "data")
 )
 def update_city(city_id):
     initial = [
         [], True, False, [], [], [], [], "",
-        [], [], [], [], [], [], True, False
+        [], [], [], [], [], [], True, False,
+        {"display": "none"}
     ]
     if city_id is None:
         return initial
@@ -932,7 +937,8 @@ def update_city(city_id):
             finances_view(text(city["code_insee"], "")),
             [],
             provider_df.empty,
-            True
+            True,
+            {"display": "inline-flex"}
         ]
 
     except DATA_ERRORS:
@@ -977,7 +983,6 @@ app.clientside_callback(
                 } else {
                     window.scrollTo({top: 0, behavior: "smooth"});
                 }
-                window.dispatchEvent(new Event("resize"));
             });
         });
 
@@ -997,7 +1002,7 @@ app.clientside_callback(
     Output("category-chart", "figure"),
     Output("year-chart", "figure"),
     Output("export-expenses", "disabled"),
-    Input("city-search", "value"),
+    Input("active-city", "data"),
     Input("years", "value"),
     Input("categories", "value"),
     Input("keyword", "value")
@@ -1030,7 +1035,7 @@ def update_expenses(city_id, years, categories, keyword):
 @app.callback(
     Output("expense-detail", "children"),
     Input("expense-table", "selectedRows"),
-    Input("city-search", "value")
+    Input("active-city", "data")
 )
 def show_expense(selected, city_id):
     if not selected or city_id is None:
@@ -1106,7 +1111,7 @@ def show_expense(selected, city_id):
 @app.callback(
     Output("indicator-table", "rowData"),
     Output("indicator-status", "children"),
-    Input("city-search", "value"),
+    Input("active-city", "data"),
     Input("indicator-search", "value")
 )
 def update_indicators(city_id, keyword):
@@ -1151,7 +1156,7 @@ def csv_download(df, prefix, city_id):
 @app.callback(
     Output("expenses-download", "data"),
     Input("export-expenses", "n_clicks"),
-    State("city-search", "value"),
+    State("active-city", "data"),
     State("years", "value"),
     State("categories", "value"),
     State("keyword", "value"),
@@ -1170,7 +1175,7 @@ def export_expenses(clicks, city_id, years, categories, keyword):
 @app.callback(
     Output("suppliers-download", "data"),
     Input("export-suppliers", "n_clicks"),
-    State("city-search", "value"),
+    State("active-city", "data"),
     prevent_initial_call=True
 )
 def export_suppliers(clicks, city_id):
