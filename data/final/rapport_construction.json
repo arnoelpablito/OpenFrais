@@ -12,8 +12,19 @@
   "fournisseurs": 1037,
   "fichiers_json": 284,
   "base_sqlite": "openfrais.db",
-  "date_construction_utc": "2026-11-15T20:32:32.260172+00:00",
+  "date_construction_utc": "2026-12-10T18:52:56.667852+00:00",
   "api_utilisees": false,
   "source_insee": "comparateur.csv",
-  "rne_millesime": 2026
+  "rne_millesime": 2026,
+  "source_elections": [
+    "resultat_communes_2026_premiert_nuancepol.csv",
+    "resultat_communes_2026_secondt_nuancepol.csv"
+  ],
+  "elections_annee": 2026,
+  "elections_tours": [
+    1,
+    2
+  ],
+  "communes_avec_score_electoral": 269,
+  "communes_avec_nuance_politique": 220
 }
