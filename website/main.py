@@ -1,13 +1,10 @@
 """OpenFrais — interface Dash.
 
-Depuis la racine du dépôt OpenFrais :
+Lancer depuis la racine du dépôt :
     python website/main.py
 
 Render :
     gunicorn website.main:server --bind 0.0.0.0:$PORT
-
-La base est lue sans modification.
-Les chemins sont fixes et relatifs à la racine du dépôt.
 """
 
 from contextlib import closing
@@ -34,10 +31,12 @@ COLOR = "#17664f"
 DATA_ERRORS = (OSError, sqlite3.Error, pd.errors.DatabaseError)
 
 EXPENSE_COLUMNS = [
-    ("date_depense", "Date"), ("date_ou_periode", "Date ou période"), ("annee", "Année"),
-    ("categorie", "Catégorie"), ("libelle", "Libellé"), ("montant_eur", "Montant du justificatif (€)"),
-    ("montant_commune_eur", "Montant commune renseigné (€)"), ("fournisseur", "Fournisseur"),
-    ("beneficiaire", "Bénéficiaire"), ("motif", "Motif"), ("qualification_montant", "Qualification"),
+    ("date_depense", "Date"), ("date_ou_periode", "Date ou période"),
+    ("annee", "Année"), ("categorie", "Catégorie"), ("libelle", "Libellé"),
+    ("montant_eur", "Montant du justificatif (€)"),
+    ("montant_commune_eur", "Montant commune renseigné (€)"),
+    ("fournisseur", "Fournisseur"), ("beneficiaire", "Bénéficiaire"),
+    ("motif", "Motif"), ("qualification_montant", "Qualification"),
     ("source_pdf", "PDF cité"), ("pages_source", "Pages citées")
 ]
 INDICATOR_COLUMNS = [
@@ -45,9 +44,9 @@ INDICATOR_COLUMNS = [
     ("unite", "Unité"), ("code_indicateur", "Code")
 ]
 SUPPLIER_COLUMNS = [
-    ("nom_extrait", "Nom extrait"), ("siret_extrait", "SIRET extrait"), ("siren_extrait", "SIREN extrait"),
-    ("nb_depenses", "Dépenses de la commune"), ("montant_documente_eur", "Montant documenté (€)"),
-    ("appariement", "Identification")
+    ("nom_extrait", "Nom extrait"), ("siret_extrait", "SIRET extrait"),
+    ("siren_extrait", "SIREN extrait"), ("nb_depenses", "Dépenses de la commune"),
+    ("montant_documente_eur", "Montant documenté (€)"), ("appariement", "Identification")
 ]
 AGGREGATE_COLUMNS = [
     ("annee", "Année"), ("libelle", "Libellé"), ("nature_ligne", "Nature"),
@@ -230,11 +229,17 @@ def column_definitions(columns):
 
 def grid(df, columns, grid_id=None, selectable=False):
     options = {
-        "theme": "legacy", "pagination": True, "paginationPageSize": 20,
-        "paginationPageSizeSelector": [20, 50, 100], "animateRows": False,
+        "theme": "themeQuartz",
+        "pagination": True,
+        "paginationPageSize": 20,
+        "paginationPageSizeSelector": [20, 50, 100],
+        "animateRows": False,
         "localeText": {
-            "noRowsToShow": "Aucune ligne à afficher", "page": "Page",
-            "to": "à", "of": "sur", "pageSizeSelectorLabel": "Lignes par page :"
+            "noRowsToShow": "Aucune ligne à afficher",
+            "page": "Page",
+            "to": "à",
+            "of": "sur",
+            "pageSizeSelectorLabel": "Lignes par page :"
         }
     }
     props = {"id": grid_id} if grid_id else {}
@@ -243,13 +248,17 @@ def grid(df, columns, grid_id=None, selectable=False):
             "mode": "singleRow", "enableClickSelection": True, "checkboxes": False
         }
         props.update({"selectedRows": [], "getRowId": "params.data.depense_id"})
+
     return dag.AgGrid(
         rowData=records(df),
         columnDefs=column_definitions(columns),
-        defaultColDef={"sortable": True, "resizable": True, "filter": False, "minWidth": 145, "flex": 1},
+        defaultColDef={
+            "sortable": True, "resizable": True, "filter": False,
+            "minWidth": 145, "flex": 1
+        },
         dashGridOptions=options,
-        className="ag-theme-quartz data-grid",
-        style={"height": 475},
+        className="data-grid",
+        style={"height": 475, "width": "100%"},
         **props
     )
 
@@ -284,8 +293,8 @@ def section(title, content, subtitle=None):
 def empty_figure(label="Aucun montant renseigné pour cette sélection."):
     fig = go.Figure()
     fig.add_annotation(
-        text=label, x=0.5, y=0.5, xref="paper", yref="paper", showarrow=False,
-        font={"color": "#68746f", "size": 13}
+        text=label, x=0.5, y=0.5, xref="paper", yref="paper",
+        showarrow=False, font={"color": "#68746f", "size": 13}
     )
     fig.update_xaxes(visible=False)
     fig.update_yaxes(visible=False)
@@ -314,7 +323,8 @@ def expense_charts(df):
 
     categories = data.groupby("categorie")["montant_eur"].sum().sort_values().tail(12)
     category_fig = go.Figure(go.Bar(
-        x=categories.values, y=categories.index, orientation="h", marker_color=COLOR,
+        x=categories.values, y=categories.index, orientation="h",
+        marker_color=COLOR,
         hovertemplate="%{y}<br>%{x:,.2f} €<extra></extra>"
     ))
     category_fig.update_xaxes(title="Montants extraits (€)")
@@ -325,7 +335,8 @@ def expense_charts(df):
         year_fig = empty_figure("Dates insuffisamment renseignées.")
     else:
         year_fig = go.Figure(go.Bar(
-            x=annual.index.astype(str), y=annual.values, marker_color=COLOR,
+            x=annual.index.astype(str), y=annual.values,
+            marker_color=COLOR,
             hovertemplate="%{x}<br>%{y:,.2f} €<extra></extra>"
         ))
         year_fig.update_xaxes(type="category", title="Année")
@@ -499,7 +510,11 @@ def finances_view(code):
         ))
     chart_style(fig)
     return [
-        dcc.Graph(figure=fig, config={"displayModeBar": False, "responsive": True}),
+        dcc.Graph(
+            figure=fig, responsive=True,
+            style={"height": "330px", "width": "100%"},
+            config={"displayModeBar": False}
+        ),
         grid(df, [("annee", "Année"), ("agregat", "Agrégat"), ("montant_eur", "Montant (€)")])
     ]
 
@@ -540,6 +555,7 @@ def serve_layout():
                 (SELECT COUNT(*) FROM demandes) AS demandes,
                 (SELECT COUNT(*) FROM depenses) AS depenses
         """).iloc[0]
+
         choices = [
             {
                 "label": f"{text(r['nom'])} · {text(r['departement'], 'département inconnu')}",
@@ -690,14 +706,18 @@ def serve_layout():
                             "Montants par catégorie",
                             dcc.Graph(
                                 id="category-chart", figure=empty_figure(),
-                                config={"displayModeBar": False, "responsive": True}
+                                responsive=True,
+                                style={"height": "330px", "width": "100%"},
+                                config={"displayModeBar": False}
                             )
                         ),
                         section(
                             "Montants par année",
                             dcc.Graph(
                                 id="year-chart", figure=empty_figure(),
-                                config={"displayModeBar": False, "responsive": True}
+                                responsive=True,
+                                style={"height": "330px", "width": "100%"},
+                                config={"displayModeBar": False}
                             )
                         )
                     ], className="two-columns")
