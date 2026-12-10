@@ -1,8 +1,8 @@
 """OpenFrais : transforme les extractions GPT-6 Luna en CSV et base SQLite.
 
-Lancer depuis la racine OPENFRAIS avec : python base.py
+Lancer depuis la racine OPENFRAIS avec : python construire_db.py
 Aucun appel API : seules les données déjà présentes sur le disque sont utilisées.
-Le notebook base.ipynb contient exactement les mêmes étapes.
+Les CSV électoraux fournis contiennent les deux tours des municipales de 2026.
 """
 
 # %% 1. Chemins et paramètres
@@ -28,8 +28,12 @@ RNE_FILE = DONNEES_DIR / "RNE_2026.csv"
 COMMUNES_FILE = DONNEES_DIR / "v_commune_depuis_1943.csv"
 INSEE_METADATA_FILE = DONNEES_DIR / "comparateur_metadata.csv"
 INSEE_DATA_FILE = DONNEES_DIR / "comparateur.csv"
+ELECTIONS_T1_FILE = DONNEES_DIR / "resultat_communes_2026_premiert_nuancepol.csv"
+ELECTIONS_T2_FILE = DONNEES_DIR / "resultat_communes_2026_secondt_nuancepol.csv"
 OUTPUT_DIR = PROJECT_DIR / "data/final"
 JSON_PATTERN = "*/ocr_openai/gpt-6-luna_high_avec_correspondance_budget/demande_*/extraction.json"
+COLONNES_ELECTION = ["nuance_politique", "pourcentage_voix", "libelle_liste_election",
+                     "annee_election", "tour_election", "source_election", "statut_election"]
 
 
 def log(message):
@@ -37,14 +41,15 @@ def log(message):
 
 
 def preparer():
-    # On vérifie les trois sources indispensables, sans chercher dans d'autres dossiers.
-    for chemin in (DEMANDES_DIR, RNE_FILE, COMMUNES_FILE):
+    # On vérifie les sources indispensables, sans chercher dans d'autres dossiers.
+    for chemin in (DEMANDES_DIR, RNE_FILE, COMMUNES_FILE, ELECTIONS_T1_FILE, ELECTIONS_T2_FILE):
         if not chemin.exists():
             raise FileNotFoundError(f"Chemin attendu introuvable : {chemin}")
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
     log("Répertoire des extractions : " + str(DEMANDES_DIR))
     log("Fichiers externes : " + str(DONNEES_DIR))
     log("Comparateur INSEE : " + ("présent" if INSEE_DATA_FILE.is_file() else "absent"))
+    log("Résultats électoraux : " + ELECTIONS_T1_FILE.name + " et " + ELECTIONS_T2_FILE.name)
     log("Mode 100 % local : aucun appel à Sirene ou à l'OFGL")
 
 
@@ -157,7 +162,7 @@ def references(item, pdfs, dossier):
 # %% 3. Lecture des JSON GPT-6 Luna
 
 def lire_extractions():
-    log("1/6 — Lecture des extractions GPT-6 Luna")
+    log("1/7 — Lecture des extractions GPT-6 Luna")
     sources = sorted(DEMANDES_DIR.glob(JSON_PATTERN))
     log(f"   {len(sources)} fichiers dans {len({p.relative_to(DEMANDES_DIR).parts[0] for p in sources})} dossiers communaux")
     if not sources:
@@ -278,7 +283,7 @@ def lire_extractions():
 # %% 4. Communes et élus (sources locales)
 
 def enrichir_communes(tables):
-    log("2/6 — Appariement des communes et des maires RNE 2026")
+    log("2/7 — Appariement des communes et des maires RNE 2026")
     demandes = tables["demandes"]
     historique = pd.read_csv(COMMUNES_FILE, dtype=str, keep_default_na=False)
     attendues = {"TYPECOM", "COM", "LIBELLE", "DATE_FIN"}
@@ -346,20 +351,115 @@ def ajouter_controle(tables, demande_id, type_alerte, detail):
     tables["controles"] = pd.concat([tables["controles"], nouveau], ignore_index=True)
 
 
-# %% 5. Comparateur de territoires INSEE (CSV local)
+# %% 5. Résultats électoraux (CSV local)
+
+def enrichir_elections(tables):
+    """Importe le score sur les exprimés et la nuance de la liste majoritaire.
+
+    Le second tour remplace le premier lorsqu'une commune figure dans les
+    deux fichiers. Les identités sont comparées au RNE lorsqu'elles existent ;
+    sinon le lien avec le maire reste une déduction signalée par le statut.
+    Aucune liste n'est retenue si les sièges ne désignent pas une majorité
+    absolue ; on ne se rabat pas sur un premier tour non décisif.
+    """
+    log("3/7 — Résultats électoraux 2026 (premier et second tours)")
+    codes = set(tables["communes"].code_insee.dropna())
+    par_code = {}
+    for tour, fichier in ((1, ELECTIONS_T1_FILE), (2, ELECTIONS_T2_FILE)):
+        resultats = pd.read_csv(fichier, sep=";", encoding="utf-8-sig", dtype=str, keep_default_na=False)
+        indices = sorted(int(m.group(1)) for col in resultats.columns if (m := re.fullmatch(r"Sièges au CM (\d+)", col)))
+        attendues = {"Code commune"}
+        for i in indices:
+            attendues.update({f"Voix {i}", f"% Voix/exprimés {i}", f"Nuance liste {i}", f"Libellé de liste {i}"})
+        if not indices or not attendues.issubset(resultats.columns):
+            raise ValueError(f"Structure du CSV électoral incorrecte ({fichier.name}) : " + str(attendues - set(resultats.columns)))
+        resultats["code_insee"] = resultats["Code commune"].map(code_insee)
+        resultats = resultats[resultats.code_insee.isin(codes)].copy()
+        doublons = resultats.loc[resultats.code_insee.duplicated(keep=False), "code_insee"].unique()
+        if len(doublons):
+            raise ValueError(f"Plusieurs lignes pour une même commune au tour {tour} : " + ", ".join(doublons))
+        for row in resultats.to_dict("records"):
+            par_code[row["code_insee"]] = (row, tour, fichier.name, indices)
+
+    maires = tables["maires_2026"].set_index("code_insee").to_dict("index")
+    lignes = []
+    for code in sorted(codes):
+        election = {"code_insee": code, **dict.fromkeys(COLONNES_ELECTION), "statut_election": "commune_absente_du_csv"}
+        resultat = par_code.get(code)
+        if resultat is None:
+            lignes.append(election)
+            continue
+
+        row, tour, source, indices = resultat
+        election.update({"annee_election": 2026, "tour_election": tour, "source_election": source})
+        candidatures = []
+        for i in indices:
+            if not any(texte(row.get(f"{champ} {i}")) for champ in ("Numéro de panneau", "Libellé de liste", "Voix")):
+                continue
+            sieges = montant(row.get(f"Sièges au CM {i}"))
+            candidatures.append({"indice": i, "sieges": sieges})
+
+        if not candidatures or any(c["sieges"] is None or c["sieges"] < 0 or not c["sieges"].is_integer() for c in candidatures):
+            election["statut_election"] = "sieges_non_renseignes"
+        else:
+            total_sieges = sum(c["sieges"] for c in candidatures)
+            majoritaires = [c for c in candidatures if c["sieges"] > total_sieges / 2]
+            if total_sieges == 0:
+                election["statut_election"] = "resultat_decisif_absent"
+            elif len(majoritaires) != 1:
+                election["statut_election"] = "majorite_non_identifiee"
+            else:
+                i = majoritaires[0]["indice"]
+                score = montant((texte(row.get(f"% Voix/exprimés {i}")) or "").replace("%", ""))
+                election.update({"nuance_politique": texte(row.get(f"Nuance liste {i}")),
+                    "pourcentage_voix": score if score is not None and 0 <= score <= 100 else None,
+                    "libelle_liste_election": texte(row.get(f"Libellé de liste {i}")),
+                    "statut_election": "liste_majoritaire_sans_identite"})
+                maire = maires.get(code, {})
+                nom, prenom = texte(row.get(f"Nom candidat {i}")), texte(row.get(f"Prénom candidat {i}"))
+                if nom and prenom and maire:
+                    meme_personne = normaliser(nom) == normaliser(maire.get("nom")) and normaliser(prenom) == normaliser(maire.get("prenom"))
+                    election["statut_election"] = "maire_identifie" if meme_personne else "liste_majoritaire_maire_different"
+        lignes.append(election)
+
+    elections = pd.DataFrame(lignes, columns=["code_insee"] + COLONNES_ELECTION).set_index("code_insee")
+    for nom in ("communes", "maires_2026"):
+        table = tables[nom]
+        for champ in COLONNES_ELECTION:
+            table[champ] = table.code_insee.map(elections[champ])
+        table["statut_election"] = table.statut_election.fillna("commune_non_identifiee")
+
+        # Si une identité différente est renseignée, ne pas attribuer sa liste au maire RNE.
+        if nom == "maires_2026":
+            differents = table.statut_election.eq("liste_majoritaire_maire_different")
+            table.loc[differents, ["nuance_politique", "pourcentage_voix", "libelle_liste_election"]] = None
+
+        table["pourcentage_voix"] = pd.to_numeric(table["pourcentage_voix"], errors="coerce").astype(float)
+        for champ in ("annee_election", "tour_election"):
+            table[champ] = pd.to_numeric(table[champ], errors="coerce").astype("Int64")
+
+    communes = tables["communes"]
+    log(f"   {communes.pourcentage_voix.notna().sum()}/{len(communes)} scores, {communes.nuance_politique.notna().sum()}/{len(communes)} nuances de liste")
+    log("   Les statuts sans identité désignent la liste majoritaire ; l'appartenance personnelle du maire n'est pas vérifiée")
+    return tables
+
+
+# %% 6. Comparateur de territoires INSEE (CSV local)
 
 def enrichir_insee(tables):
-    log("3/6 — Comparateur INSEE (CSV local)")
+    log("4/7 — Comparateur INSEE (CSV local)")
     colonnes = ["code_insee", "code_indicateur", "libelle", "annee", "valeur", "unite", "geo_ref"]
     if not INSEE_DATA_FILE.is_file():
         log("   comparateur.csv absent : aucun indicateur importé")
         tables["insee_indicateurs"] = pd.DataFrame(columns=colonnes)
         return tables
+
     labels = {}
     if INSEE_METADATA_FILE.is_file():
         meta = pd.read_csv(INSEE_METADATA_FILE, sep=";", dtype=str, keep_default_na=False)
         if {"COD_VAR", "COD_MOD", "LIB_MOD"}.issubset(meta):
             labels = meta[meta.COD_VAR == "TAB_MEASURE"].drop_duplicates("COD_MOD").set_index("COD_MOD")["LIB_MOD"].to_dict()
+
     champs = pd.read_csv(INSEE_DATA_FILE, sep=";", encoding="utf-8-sig", nrows=0).columns.tolist()
     requis = {"GEO", "TAB_MEASURE", "OBS_VALUE", "TIME_PERIOD"}
     if not requis.issubset(champs):
@@ -373,10 +473,12 @@ def enrichir_insee(tables):
         if "GEO_OBJECT" in bloc: selection &= bloc.GEO_OBJECT.eq("COM")
         if selection.any(): morceaux.append(bloc.loc[selection].copy())
         if i % 10 == 0: log(f"   {i * 150000:,} observations parcourues")
+
     if not morceaux:
         log("   Aucun indicateur pour les communes du corpus")
         tables["insee_indicateurs"] = pd.DataFrame(columns=colonnes)
         return tables
+
     resultat = pd.concat(morceaux, ignore_index=True)
     resultat["annee"] = pd.to_numeric(resultat.TIME_PERIOD.str.extract(r"(\d{4})")[0], errors="coerce")
     resultat["valeur"] = pd.to_numeric(resultat.OBS_VALUE.str.replace(",", ".", regex=False), errors="coerce")
@@ -403,10 +505,10 @@ def enrichir_insee(tables):
     return tables
 
 
-# %% 6. Fournisseurs (aucune vérification API à ce stade)
+# %% 7. Fournisseurs (aucune vérification API à ce stade)
 
 def enrichir_fournisseurs(tables):
-    log("4/6 — Fournisseurs extraits des documents (sans API)")
+    log("5/7 — Fournisseurs extraits des documents (sans API)")
     depenses = tables["depenses"]
     colonnes = ["fournisseur_id", "nom_extrait", "siret_extrait", "siren_extrait", "code_fournisseur",
                 "type_code_fournisseur", "siren_api", "nom_officiel_api", "naf_api", "appariement",
@@ -437,7 +539,7 @@ def enrichir_fournisseurs(tables):
     return tables
 
 
-# %% 7. Export CSV et SQLite
+# %% 8. Export CSV et SQLite
 
 def publier_sqlite(temporaire, destination):
     """SQLite reste utilisable : si Windows verrouille le fichier, on garde une copie datée."""
@@ -457,15 +559,15 @@ def publier_sqlite(temporaire, destination):
 
 
 def exporter(tables, nb_json):
-    log("6/6 — Enregistrement des CSV et de la base SQLite")
+    log("7/7 — Enregistrement des CSV et de la base SQLite")
     formats = {
-        "communes": ["commune_id", "code_insee", "nom", "departement", "region", "code_epci", "siren_mairie", "population", "population_annee", "revenu_median", "taux_pauvrete", "superficie", "codes_postaux", "statut_appariement"],
+        "communes": ["commune_id", "code_insee", "nom", "departement", "region", "code_epci", "siren_mairie", "population", "population_annee", "revenu_median", "taux_pauvrete", "superficie", "codes_postaux", "statut_appariement"] + COLONNES_ELECTION,
         "demandes": ["demande_id", "commune_id", "code_insee", "dossier_commune", "ville_brute", "url_demande", "titre", "statut", "objet_demande", "couverture_pdf", "periode_demandee", "periodes_recues", "periode_debut", "periode_fin", "avertissements", "fichier_json", "fichier_correspondances", "n_pdfs", "n_lignes_individuelles", "n_lignes_agregees", "statut_appariement"],
         "depenses": ["depense_id", "demande_id", "commune_id", "code_insee", "date_depense", "date_ou_periode", "annee", "categorie", "sous_categorie", "libelle", "montant_eur", "montant_commune_eur", "devise", "qualification_montant", "fournisseur", "code_fournisseur", "type_code_fournisseur", "siret_extrait", "siren_extrait", "fournisseur_id", "beneficiaire", "fonction", "motif", "recu", "mention_officielle", "source_pdf", "pages_source", "fichier_pdf", "preuves_json", "fichier_json"],
         "lignes_agregees": ["agregat_id", "demande_id", "commune_id", "code_insee", "libelle", "nature_ligne", "libelle_montant", "code_budgetaire", "date_ou_periode", "annee", "montant_eur", "devise", "source_pdf", "pages_source", "fichier_pdf", "preuves_json", "fichier_json"],
         "documents": ["document_id", "demande_id", "commune_id", "code_insee", "pdf_id", "nom_pdf", "pages_pdf", "fichier_pdf", "present_localement"],
         "preuves": ["preuve_id", "demande_id", "commune_id", "code_insee", "ligne_id", "type_ligne", "pdf_id", "nom_pdf", "pages", "pages_source", "type_preuve", "fichier_pdf"],
-        "maires_2026": ["code_insee", "nom", "prenom", "sexe", "date_naissance", "code_csp", "profession", "debut_mandat", "debut_fonction", "source", "millesime"],
+        "maires_2026": ["code_insee", "nom", "prenom", "sexe", "date_naissance", "code_csp", "profession", "debut_mandat", "debut_fonction", "source", "millesime"] + COLONNES_ELECTION,
         "insee_indicateurs": ["code_insee", "code_indicateur", "libelle", "annee", "valeur", "unite", "geo_ref"],
         "ofgl_finances": ["code_insee", "annee", "agregat", "montant_eur", "population_exercice"],
         "fournisseurs": ["fournisseur_id", "nom_extrait", "siret_extrait", "siren_extrait", "code_fournisseur", "type_code_fournisseur", "siren_api", "nom_officiel_api", "naf_api", "appariement", "nb_depenses", "montant_documente_eur", "date_creation_api", "etat_administratif_api"],
@@ -496,17 +598,21 @@ def exporter(tables, nb_json):
                                  ("insee_indicateurs", "code_insee"), ("fournisseurs", "fournisseur_id")):
                 connexion.execute(f"CREATE INDEX ix_{nom}_{colonne} ON {nom} ({colonne})")
     base = publier_sqlite(temporaire, OUTPUT_DIR / "openfrais.db")
+
     resume = {nom: len(table) for nom, table in tables.items()}
     resume.update({"fichiers_json": nb_json, "base_sqlite": base.name,
                    "date_construction_utc": datetime.now(timezone.utc).isoformat(),
                    "api_utilisees": False, "source_insee": INSEE_DATA_FILE.name,
-                   "rne_millesime": 2026})
+                   "rne_millesime": 2026, "source_elections": [ELECTIONS_T1_FILE.name, ELECTIONS_T2_FILE.name],
+                   "elections_annee": 2026, "elections_tours": [1, 2],
+                   "communes_avec_score_electoral": int(tables["communes"].pourcentage_voix.notna().sum()),
+                   "communes_avec_nuance_politique": int(tables["communes"].nuance_politique.notna().sum())})
     (OUTPUT_DIR / "rapport_construction.json").write_text(json.dumps(resume, ensure_ascii=False, indent=2), encoding="utf-8")
     return resume
 
 
 def bilan(tables):
-    log("5/6 — Contrôles de complétude")
+    log("6/7 — Contrôles de complétude")
     df = tables["depenses"]
     if not df.empty:
         for champ in ("montant_eur", "date_ou_periode", "fournisseur", "beneficiaire", "source_pdf"):
@@ -523,16 +629,17 @@ def main():
     preparer()
     tables, nb_json = lire_extractions()
     tables = enrichir_communes(tables)
+    tables = enrichir_elections(tables)
     tables = enrichir_insee(tables)
     tables["ofgl_finances"] = pd.DataFrame(columns=["code_insee", "annee", "agregat", "montant_eur", "population_exercice"])
     tables = enrichir_fournisseurs(tables)
-    bilan(tables)  # On vérifie les données essentielles AVANT de remplacer SQLite.
+    bilan(tables)
     resume = exporter(tables, nb_json)
     log("Terminé : " + str(OUTPUT_DIR / resume["base_sqlite"]))
     log("Résumé : " + json.dumps(resume, ensure_ascii=False))
     return tables
 
 
-# %% 8. Exécution
+# %% 9. Exécution
 if __name__ == "__main__":
     main()
