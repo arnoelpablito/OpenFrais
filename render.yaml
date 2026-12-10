@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: openfrais
+    runtime: python
+    plan: free
+    buildCommand: pip install -r website/requirements.txt
+    startCommand: gunicorn website.main:server --bind 0.0.0.0:$PORT
+    healthCheckPath: /healthz
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.16
