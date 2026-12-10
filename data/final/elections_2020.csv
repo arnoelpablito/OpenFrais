@@ -1,0 +1,285 @@
+﻿commune_id,code_insee,annee_election,tour_election,type_scrutin,nom_tete_liste,prenom_tete_liste,nuance_politique,pourcentage_voix,libelle_liste_election,source_election,statut_election
+62014,62014,2020,1,liste,DISSAUX,Jean-Claude,LDVG,69.14,Aire autrement +,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+85003,85003,2020,1,liste,ROY,Franck,LDVD,100.0,"Aizenay, ville durable et solidaire",resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+45004,45004,2020,1,liste,DUPATY,Gérard,LDVD,76.13,AMILLY CONFIANCE,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+95014,95014,2020,1,liste,FARGEOT,Daniel,LNC,64.55,POUR ANDILLY !,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+35003,35003,2020,1,individuel,,,,,,resultat_communes_2020_premiert_nuancepol_moins.xlsx,scrutin_individuel_maire_non_identifie
+sans_code:1 - Arcs,,2020,,,,,,,,,commune_non_identifiee
+95018,95018,2020,2,liste,MOTHRON,Georges,LUD,45.36,VIVRE ARGENTEUIL,resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+95019,95019,2020,1,liste,DOLL,Pascal,LDVD,72.43,REUSSIR ARNOUVILLE,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+sans_code:1 - Arpaillargues-et-Aureilhac,,2020,,,,,,,,,commune_non_identifiee
+25031,25031,2020,1,liste,BOURQUIN,Martial,LUG,55.33,AIMER AUDINCOURT,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+89025,89025,2020,2,liste,CAULLET,Jean-Yves,LDVG,55.08,AMBITION CITOYENNE ET SOLIDAIRE POUR AVALLON,resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+50025,50025,2020,2,liste,NICOLAS,David,LDVC,58.99,AIMONS AVRANCHES SAINT-MARTIN,resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+49015,49015,2020,2,liste,HOUSSIN-SALVETAT,Caroline,LDIV,36.47,AVRILLE AVENIR,resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+37015,37015,2020,1,liste,ALARY,Janick,LNC,70.59,Vivre Azay-sur-Cher et agir pour demain,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+30028,30028,2020,2,liste,CHAPELET,Jean-Yves,LDVC,47.38,BAGNOLS 2020 - CONTINUONS ENSEMBLE,resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+97103,97103,2020,1,liste,POLIFONTE,Hélène,LDVG,57.31,L'ALLIANCE DEMOCRATIQUE,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+34022,34022,2020,1,liste,MEISSONNIER,Jean-Luc,LDVD,100.0,BAILLARGUES NATURELLEMENT,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+53016,53016,2020,1,liste,MORICE,Marie-Cécile,LNC,100.0,Oser et agir pour demain,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+97602,97602,2020,2,liste,FAHARDINE,Ahamada,LSOC,53.74,UWAMINIFOU YAO MALEZI,resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+66016,66016,2020,1,liste,SOLÉ,Jean-Michel,LDVD,64.81,CAP 2026,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+54051,54051,2020,1,liste,RIGGI,Marie-Christine,LNC,51.65,AVANCER ENSEMBLE,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+49018,49018,2020,1,liste,CHALOPIN,Philippe,LDIV,100.0,BATIR ENSEMBLE L'AVENIR,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+14047,14047,2020,1,liste,GOMONT,Patrick,LDVD,63.9,"UN TEMPS POUR ELLE, UN TEMPS POUR VOUS",resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+21054,21054,2020,2,liste,SUGUENOT,Alain,LDVD,56.51,Alain Suguenot 2020 - Naturellement BEAUNE,resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+69179,69179,2020,1,liste,GOUGNE,Yves,LDVC,100.0,BEAUVALLON POUR L'AVENIR,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+27056,27056,2020,2,liste,VAGNER,Marie-Lyne,LDIV,40.2,SOLUTIONS D'AVENIR,resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+57067,57067,2020,1,liste,PERRIN,Jean-Luc,LNC,60.24,"Bertrange, Unis Vers L'Avenir",resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+44013,44013,2020,1,liste,CAUCHIE,Sylvie,LNC,100.0,BESNE ENSEMBLE,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+35024,35024,2020,1,liste,BESSERVE,Laurence,LSOC,66.01,BETTON ENSEMBLE,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+67045,67045,2020,1,liste,LUTZ,Claude,LNC,100.0,BIEN VIVRE ENSEMBLE À BISCHOFFSHEIM,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+67046,67046,2020,1,liste,NETZER,Jean-Lucien,LDVC,84.23,UNIS POUR BISCHWILLER,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+44015,44015,2020,2,liste,BUF,Jean-Michel,LDVC,41.85,BLAIN AVEC VOUS,resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+33058,33058,2020,2,liste,BALDÈS,Denis,LDVG,54.38,BLAYE AVANCE !,resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+92009,92009,2020,1,liste,REVILLON,Yves,LUD,56.08,BOIS-COLOMBES ENSEMBLE,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+76114,76114,2020,2,liste,DORE,Christophe,LDIV,50.58,BOLBEC ENSEMBLE CONTINUONS,resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+91086,91086,2020,2,liste,HARTZ,Jean,LDIV,38.02,BONDOUFLE L'ENJEU,resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+19028,19028,2020,1,liste,ZIOLO,Eric,LNC,100.0,Une équipe à votre écoute,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+24053,24053,2020,1,liste,AUZOU,Jacques,LDVG,61.06,ENSEMBLE POUR BOULAZAC ISLE MANOIRE,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+62160,62160,2020,1,liste,CUVILLIER,Frédéric,LUG,66.82,Boulogne passion avec Frédéric Cuvillier,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+57106,57106,2020,1,liste,CHABANE,Armel,LUC,70.72,Bouzonville au coeur,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+79049,79049,2020,1,liste,MENARD,Emmanuelle,LDIV,76.53,BRESSUIRE ET VOUS,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+91106,91106,2020,1,liste,RODRIGUES,Alberto,LNC,53.46,BREUX-JOUY NOTRE COEUR DE VIE,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+49050,49050,2020,1,liste,SOURISSEAU,Sylvie,LDIV,100.0,CAP SUR 2026 POUR UN TERRITOIRE DYNAMIQUE,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+35047,35047,2020,1,liste,SALMON,Philippe,LDVG,54.89,Bruz humaine audacieuse et écologique,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+94015,94015,2020,2,liste,ASLANGUL,Charles,LDVD,51.72,ENSEMBLE POUR BRY,resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+91122,91122,2020,1,liste,VIGIER,Jean-François,LDIV,54.19,Jean-François Vigier pour Réussir Bures,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+34057,34057,2020,2,liste,LAFFORGUE,Frédéric,LDVC,52.05,POUR REUNIR POUR REUSSIR FREDERIC LAFFORGUE,resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+82033,82033,2020,2,liste,BESIERS,Jean-Philippe,LDVC,51.91,Pour Castel Tout Simplement,resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+59139,59139,2020,1,liste,BRICOUT,Frédéric,LDVD,64.48,ENSEMBLE POUR CAUDRY,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+33119,33119,2020,1,liste,EGRON,Jean-François,LUG,52.19,ENSEMBLE FAISONS BATTRE LE COEUR DE CENON,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+68063,68063,2020,1,liste,SORDI,Michel,LDVD,70.62,"CERNAY, VIVRE BIEN",resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+01071,01071,2020,1,liste,BOUVIER,Christophe,LDVD,53.42,CESSY AGIR ENSEMBLE,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+33122,33122,2020,1,liste,DUCOUT,Pierre,LDVG,74.3,Liste d'Union et de Progrès pour Cestas,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+78138,78138,2020,1,liste,ARENOU,Catherine,LDVD,63.25,"AVEC VOUS, UNE AMBITION POUR CHANTELOUP",resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+85051,85051,2020,1,liste,MOINET,Isabelle,LDVD,69.67,Chantonnay CAP 2026,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+03060,03060,2020,1,individuel,,,,,,resultat_communes_2020_premiert_nuancepol_moins.xlsx,scrutin_individuel_maire_non_identifie
+38085,38085,2020,1,liste,DEZEMPTE,Gérard,LDVD,64.0,CONTINUONS ENSEMBLE A PROGRESSER POUR CHARVIEU-CHAVAGNEUX AVEC GERARD DEZEMPTE,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+91161,91161,2020,1,liste,REZGUI,Rafika,LSOC,55.12,RÉUSSIR ENSEMBLE CHILLY-MAZARIN,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+37063,37063,2020,2,liste,DUPUIS,Brigitte,LLR,56.87,S'engager pour agir à Château-Renault,resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+02168,02168,2020,1,liste,EUGÈNE,Sébastien,LDVC,69.44,POUR CHATEAU THIERRY ! LIBERONS NOS ENERGIES POSITIVES,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+13026,13026,2020,1,liste,MOUREN,Roland,LDVD,50.63,"ENSEMBLE, CONTINUONS POUR CHATEAUNEUF LA MEDE",resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+92019,92019,2020,1,liste,SIFFREDI,Georges,LUD,65.37,"AVEC GEORGES SIFFREDI, BIEN VIVRE NOTRE VILLE",resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+34079,34079,2020,2,liste,BESSIERE,Gérard,LDVC,35.69,ALLEZ CLERMONT L'HERAULT !,resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+03080,03080,2020,1,individuel,,,,,,resultat_communes_2020_premiert_nuancepol_moins.xlsx,scrutin_individuel_maire_non_identifie
+59153,59153,2020,2,liste,LELONG,Grégory,LUDI,44.44,"CONDE 2020, ENSEMBLE CONTINUONS VERS UN BEL AVENIR",resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+69273,69273,2020,1,liste,VIOLLET,Alain,LDVG,54.27,VIVONS CORBAS 2020-2026,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+95176,95176,2020,1,liste,BOEDEC,Yannick,LDVD,74.4,UN AVENIR EN CONFIANCE,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+58086,58086,2020,2,liste,GILLONNIER,Daniel,LDIV,44.08,DE VOUS A NOUS,resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+sans_code:1 - Croix,,2020,,,,,,,,,commune_non_identifiee
+38140,38140,2020,2,liste,LORIMIER,Philippe,LDVC,52.37,Crolles ensemble,resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+29042,29042,2020,2,liste,BERTHELOT,Patrick,LDVC,35.34,CROZON ENSEMBLE,resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+33140,33140,2020,1,liste,GACHET,Pierre,LDVG,57.32,Ensemble Creon l'avenir,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+83049,83049,2020,2,liste,MOUTTET,Bernard,LDVC,35.46,REUSSISSONS CUERS,resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+31136,31136,2020,1,liste,SOLOMIAC,Colette,LNC,100.0,"Cépet, Citoyenne et Audacieuse",resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+14220,14220,2020,1,liste,AUGIER,Philippe,LDVC,75.94,DEAUVILLE AVEC PASSION,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+01143,01143,2020,1,liste,SCATTOLIN,Vincent,LDVD,65.04,"Divonne-les-Bains, Naturellement",resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+29046,29046,2020,2,liste,POITEVIN,Jocelyne,LDIV,57.19,DOUARNENEZ AU COEUR,resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+83050,83050,2020,1,liste,STRAMBIO,Richard,LDVC,53.54,DRAGUIGNAN AU COEUR,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+95219,95219,2020,1,liste,HAQUIN,Xavier,LDVD,67.2,"Ensemble, renforçons nos liens",resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+33162,33162,2020,1,liste,BOST,Christine,LDVG,65.97,EYSINES DURABLEMENT,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+51242,51242,2020,2,liste,FENAT,Denis,LVEC,53.5,Fagnières Demain Toujours Ensemble,resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+01160,01160,2020,2,liste,RAPHOZ,Daniel,LDVD,50.4,Ferney-Voltaire Valeurs Communes,resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+78233,78233,2020,1,liste,LOISEL,Patrick,LNC,62.06,VIVRE AU VILLAGE,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+14271,14271,2020,1,liste,LECERF,Marc,LDVG,100.0,J'AIME FLEURY,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+85092,85092,2020,2,liste,HOCBON,Ludovic,LDVD,44.13,100% Fontenay,resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+38172,38172,2020,1,liste,PAPADOPULO,Jean,LNC,53.77,ENSEMBLE POUR FOUR,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+76259,76259,2020,2,liste,POUSSIER-WINSBACK,Marie-Agnès,LDVD,51.52,L'IMPORTANT C'EST FECAMP,resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+69277,69277,2020,1,liste,VALÉRO,Daniel,LDVD,69.37,GENAS C'EST VOUS,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+90052,90052,2020,1,liste,CODDET,Christian,LNC,64.29,Bien vivre à Giromagny,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+33192,33192,2020,1,liste,LABARDIN,Michel,LDVD,72.41,AIMER GRADIGNAN ET LA VIE QUI VA AVEC,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+50218,50218,2020,2,liste,MÉNARD,Gilles,LDVG,50.03,"ENSEMBLE POUR GRANVILLE, Ecologique et Solidaire",resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+77215,77215,2020,1,liste,GARCIA ROBIN,Jean-Paul,LDVC,100.0,UNION GRETZOISE,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+91286,91286,2020,1,liste,RIO,Philippe,LCOM,50.34,POUR GRIGNY AVEC VOUS,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+68112,68112,2020,2,liste,KLEITZ,Francis,LDVC,48.38,"GUEBWILLER, POURSUIVONS ENSEMBLE",resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+56078,56078,2020,2,liste,DANIEL,Joël,LDVC,42.56,Guidel au Coeur,resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+29069,29069,2020,1,liste,OGOR,Pierre,LDVD,52.32,CONTINUONS GUILERS AUTREMENT,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+33199,33199,2020,1,liste,DES ESGAULX,Marie-Hélène,LDVD,57.1,ENSEMBLE POUR GUJAN-MESTRAS,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+44069,44069,2020,2,liste,CRIAUD,Nicolas,LDVD,47.14,ENSEMBLE GUÉRANDE AVANCE AVEC NICOLAS CRIAUD,resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+88196,88196,2020,2,liste,SPEISSMANN,Stessy,LDVG,47.06,GERARDMER UNE VILLE POUR TOUS,resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+59279,59279,2020,2,liste,DESTAILLEUR,Jean-Christophe,LDVC,47.17,"L'UNION, MON PARTI C'EST HALLUIN",resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+59286,59286,2020,1,liste,BEHARELLE,Pierre,LDVD,67.89,Agissons ensemble pour Haubourdin,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+57323,57323,2020,1,liste,BALCERZAK,Roland,LDVD,100.0,Roland Balcerzak - une passion pour Hettange-Grande Soetrich,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+22081,22081,2020,1,liste,COSSON,Mickaël,LDIV,76.06,LA PRESQU'ILE AU COEUR DE NOTRE ACTION,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+71235,71235,2020,1,liste,DEYNOUX,Dominique,LNC,100.0,CONTINUONS ENSEMBLE POUR HURIGNY,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+54270,54270,2020,1,liste,RIGHI,Laurent,LDVG,100.0,ENSEMBLE POUR L'AVENIR DE NOTRE COMMUNE,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+14341,14341,2020,2,liste,PATARD-LEGENDRE,Michel,LDVD,59.87,IFS POUR TOUS - POURSUIVONS LE CHANGEMENT,resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+36088,36088,2020,1,liste,LAIGNEL,André,LSOC,74.6,"Issoudun pour tous, tous pour Issoudun",resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+89206,89206,2020,1,liste,SORET,Nicolas,LDVG,55.07,L'UNION DE LA GAUCHE,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+91326,91326,2020,2,liste,BENSARSA REDA,Lamia,LDVD,53.67,JUVISY NOUS UNIT,resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+68166,68166,2020,1,liste,RICHE,Laurent,LDVG,64.7,"kingersheim, une ville qui rassemble",resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+17190,17190,2020,1,liste,ALGAY,Jean-Luc,LNC,60.38,L'Action se poursuit,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+38193,38193,2020,2,liste,MARION,Cyril,LDVC,55.73,AGISSONS POUR L'ISLE D'ABEAU,resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+84054,84054,2020,1,liste,GONZALVEZ,Pierre,LDVD,53.41,L'ISLE ENSEMBLE,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+31561,31561,2020,1,liste,PÉRÉ,Marc,LDVG,75.29,L'Union Avance,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+97404,97404,2020,2,liste,LACOUTURE,Jean-Claude,LDVD,50.01,LISTE D'ACTION MUNICIPALE POUR L'ETANG-SALE,resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+sans_code:1 - La Bernardière,,2020,,,,,,,,,commune_non_identifiee
+44035,44035,2020,1,liste,ROUSSEL,Fabrice,LUG,55.69,La Chapelle Ensemble,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+58059,58059,2020,2,liste,VALÈS,Henri,LDVG,100.0,"La Charité, une passion commune",resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+13028,13028,2020,2,liste,BORE,Patrick,LLR,46.19,CAP SUR L'AVENIR,resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+06044,06044,2020,1,liste,MION,Jean-Bernard,LLR,71.14,LA COLLE ENSEMBLE,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+72132,72132,2020,1,liste,REVEAU,Didier,LDVC,100.0,FIERS D'ETRE FERTOIS,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+05059,05059,2020,1,individuel,,,,,,resultat_communes_2020_premiert_nuancepol_moins.xlsx,scrutin_individuel_maire_non_identifie
+77210,77210,2020,1,liste,LEDOUX,Emmanuel,LNC,76.07,"LA GRANDE PAROISSE, TERRE DE VIE",resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+17300,17300,2020,2,liste,FOUNTAINE,Jean-François,LDVG,41.97,TOUS ROCHELAIS !,resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+33529,33529,2020,2,liste,DAVET,Patrick,LLR,44.19,UNIS POUR AGIR AVEC VOUS,resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+29105,29105,2020,2,liste,CLAISSE,Laurence,LDVD,52.24,"LANDIVISIAU, AVEC VOUS ET POUR VOUS",resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+22113,22113,2020,1,liste,LE BIHAN,Paul,LUG,52.28,"LANNION, ECOLOGISTE et SOLIDAIRE",resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+02408,02408,2020,1,liste,DELHAYE,Eric,LDVD,61.55,FAISONS COEUR ENSEMBLE,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+84064,84064,2020,2,liste,FLAUGERE,Hervé,LDIV,44.89,"LAPALUD, DYNAMISME ET AMBITION",resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+39279,39279,2020,1,individuel,,,,,,resultat_communes_2020_premiert_nuancepol_moins.xlsx,scrutin_individuel_maire_non_identifie
+73081,73081,2020,2,individuel,,,,,,resultat_communes_2020_secondt_nuancepol_moins.xlsx,scrutin_individuel_maire_non_identifie
+44120,44120,2020,2,liste,BRILLAUD DE LAUJARDIÈRE,François,LDVC,42.43,"LE PELLERIN, NOTRE LIEN",resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+84092,84092,2020,1,liste,HEBRARD,Joris,LRN,57.21,LE PONTET GAGNANT,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+35240,35240,2020,2,liste,BOULOUX,Mickaël,LDVG,51.33,LE RHEU DEMAIN,resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+03306,03306,2020,1,liste,AGUIAR,Bernard,LNC,79.11,LE VERNET NATURELLEMENT,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+59340,59340,2020,2,liste,RYCKEBUSCH,Olivier,LDVC,47.85,Une Dynamique pour Leffrinckoucke,resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+97401,97401,2020,2,liste,FERRERE,Eric,LDVD,58.52,"Les Avirons avec Eric Ferrere, AVANÇONS !",resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+33240,33240,2020,1,liste,GUIRAUD,Bernard,LDIV,54.36,pour que Lesparre vive avec son temps,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+77251,77251,2020,1,liste,BISSON,Michel,LSOC,100.0,LIEUSAINT 2020-2026,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+80481,80481,2020,1,individuel,,,,,,resultat_communes_2020_premiert_nuancepol_moins.xlsx,scrutin_individuel_maire_non_identifie
+94044,94044,2020,1,liste,LECOUFLE,Françoise,LLR,65.5,Limeil-Brévannes avance avec vous,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+37132,37132,2020,1,liste,ANGENAULT,Marc,LDVD,65.37,LOCHES  2030,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+77258,77258,2020,1,liste,YUSTE,Andre,LSOC,68.63,CHOISIR LOGNES,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+49307,49307,2020,1,liste,PRONO,Jean-Charles,LDVC,56.04,UN PROJET POUR LOIRE-AUTHION,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+64348,64348,2020,1,liste,PATRIARCHE,Nicolas,LLR,61.64,LONS POUR TOUS,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+86137,86137,2020,1,liste,DAZAS,Joël,LDVD,76.63,"LOUDUN, NOTRE ENGAGEMENT",resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+27375,27375,2020,1,liste,PRIOLLAUD,François-Xavier,LDVC,52.19,LOUVIERS AU COEUR,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+28218,28218,2020,2,liste,GAUTHIER,Florent,LDVC,50.97,Pour l'avenir de Lucé,resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+54328,54328,2020,1,liste,BOILEAU,Pierre,LDVD,77.32,LUDRES AVENIR,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+18133,18133,2020,1,liste,JOLY,Sylvain,LNC,61.97,COLLECTIF POUR UN AUTRE AVENIR,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+86139,86139,2020,1,liste,LEDEUX,Jean-Louis,LNC,55.9,Des Mélusins pour les Mélusins,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+sans_code:1 - Lyon - 2e arrondissement,,2020,,,,,,,,,commune_non_identifiee
+sans_code:1 - Lyon - 7e arrondissement,,2020,,,,,,,,,commune_non_identifiee
+sans_code:1 - Mairie de Capesterre-Belle-Eau,,2020,,,,,,,,,commune_non_identifiee
+sans_code:1 - Mairie de Fontenay-aux-Roses,,2020,,,,,,,,,commune_non_identifiee
+sans_code:1 - Mairie de Levallois-Perret,,2020,,,,,,,,,commune_non_identifiee
+sans_code:1 - Mairie de Lomme,,2020,,,,,,,,,commune_non_identifiee
+sans_code:1 - Mairie de Mazamet,,2020,,,,,,,,,commune_non_identifiee
+sans_code:1 - Mairie de Valserhône,,2020,,,,,,,,,commune_non_identifiee
+sans_code:1 - Mairie de Wattrelos,,2020,,,,,,,,,commune_non_identifiee
+sans_code:1 - Mairie déléguée - Oucques-la-Nouvelle,,2020,,,,,,,,,commune_non_identifiee
+78372,78372,2020,1,liste,PERROT,Jean-Yves,LDVD,52.41,CHOISIR MARLY ENSEMBLE,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+59386,59386,2020,1,liste,LEGRAND,Dominique,LDVD,72.45,LE LIEN MARQUETTOIS,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+13056,13056,2020,1,liste,CHARROUX,Gaby,LCOM,60.93,Ensemble Toujours Plus Loin,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+53147,53147,2020,2,liste,LE SCORNET,Jean-Pierre,LDVG,50.44,Agir pour Mayenne avec vous,resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+84072,84072,2020,2,liste,BONNET,Louis,LDVD,37.99,ENSEMBLE POUR MAZAN,resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+77288,77288,2020,2,liste,VOGEL,Louis,LDVC,50.6,MELUN POUR VOUS,resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+59400,59400,2020,2,liste,DUYCK,Joël,LDVD,42.48,Liste d'Action Démocratique et  Sociale,resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+62573,62573,2020,2,liste,ALLOÏ,Frédéric,LDVG,43.94,GROUPE LARGE UNION EXPERIENCE ET RENOUVEAU,resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+89257,89257,2020,1,liste,BOUCHER,François,LLR,51.0,AVENIR DE MIGENNES,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+33284,33284,2020,1,liste,PAIN,Cédric,LDVG,68.34,TOTALEMENT MIOS,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+01249,01249,2020,2,liste,GAITET,Jean-Pierre,LDVD,50.73,"Miribel pour tous, Miribel à tous",resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+67300,67300,2020,1,liste,FURST,Laurent,LDVD,60.45,"MOLSHEIM, L'AVENIR AVEC VOUS",resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+14437,14437,2020,1,liste,BURGAT,Hélène,LDVG,56.97,MONDEVILLE UNIE,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+44100,44100,2020,1,liste,COUTEAU,Benoît,LNC,100.0,Ensemble Pour Monnières,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+76451,76451,2020,2,liste,FLAVIGNY,Catherine,LUD,49.98,AIMER TOUJOURS ET ENCORE MONT SAINT AIGNAN,resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+54382,54382,2020,1,liste,DE CARLI,Serge,LDVG,65.02,MONT-SAINT-MARTIN RASSEMBLEE,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+74189,74189,2020,1,liste,CAUL-FUTY,Frédéric,LNC,57.53,LE MONT Ensemble !,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+60414,60414,2020,1,liste,BOSINO,Jean-Pierre,LCOM,55.33,Citoyen.ne.s rassemblé.e.s pour Montataire,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+24288,24288,2020,1,individuel,,,,,,resultat_communes_2020_premiert_nuancepol_moins.xlsx,scrutin_individuel_maire_non_identifie
+42147,42147,2020,1,liste,BAZILE,Christophe,LDVD,75.73,REUSSIR L'AVENIR ENSEMBLE,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+78418,78418,2020,1,liste,BRISTOL,Nicole,LDVD,53.61,Mon Parti C'est MONTESSON,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+78423,78423,2020,1,liste,MERCKAERT,Lorrain,LDVD,62.7,MONTIGNY ENSEMBLE,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+49214,49214,2020,1,liste,COCHET,Benoît,LDIV,79.63,ÉNERGIES CITOYENNES,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+77316,77316,2020,2,liste,ZAKEOSSIAN,Dikran,LDVG,50.11,L'AVENIR MAINTENANT ! - PLUS LOIN  ENSEMBLE !,resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+34178,34178,2020,1,liste,HAGER,Sylvain,LNC,100.0,MURVIEL VOTRE AVENIR NOTRE ENGAGEMENT,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+34157,34157,2020,2,liste,FRICOU,Henry,LDIV,48.13,ENSEMBLE VERS 2026,resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+11262,11262,2020,2,liste,MOULY,Didier,LDVD,43.57,NOUVEAU NARBONNE 2020,resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+41158,41158,2020,1,liste,MARTY ROYER,Magali,LNC,57.89,NAVEIL AVEC VOUS BÂTISSONS L'AVENIR,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+74200,74200,2020,1,liste,VIOLLAND,Anne-Cécile,LNC,69.68,"NEUVECELLE, CULTIVONS L'ESSENTIEL",resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+58194,58194,2020,1,liste,THURIOT,Denis,LDIV,51.23,NEVERS A VENIR,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+sans_code:1 - Noeux-les-Mines,,2020,,,,,,,,,commune_non_identifiee
+60463,60463,2020,2,liste,DARDENNE,Jean-François,LREM,49.48,NOGENT NATURELLEMENT !,resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+27441,27441,2020,1,individuel,,,,,,resultat_communes_2020_premiert_nuancepol_moins.xlsx,scrutin_individuel_maire_non_identifie
+67348,67348,2020,1,liste,FISCHER,Bernard,LDVD,62.71,OBERNAI AVEC COEUR ET PASSION,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+83090,83090,2020,1,liste,BENEVENTI,Robert,LDVD,84.66,OLLIOULES POUR TOUS 2020,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+63263,63263,2020,1,liste,MORVAN,Jean-Marc,LNC,52.25,ORCINES A'venir,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+94054,94054,2020,2,liste,JANODET,Christine,LDVG,51.13,ORLY POUR TOUS,resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+44114,44114,2020,2,liste,GUITTON,Jean-Sébastien,LDVG,41.75,LA TRANSITION POSITIVE,resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+62643,62643,2020,1,liste,CHOCHOIS,Sébastien,LSOC,76.75,"Outreau, le choix de l'avenir",resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+33312,33312,2020,1,liste,DE FRANÇOIS,Béatrice,LDVG,51.38,Vivons Parempuyre,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+32307,32307,2020,1,liste,BLAY,Jean-Michel,LNC,100.0,ENSEMBLE POUR PAVIE,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+68256,68256,2020,2,liste,HILLMEYER,Francis,LDVD,50.25,AVEC LE COEUR ET LA RAISON,resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+29160,29160,2020,1,liste,CREAC'HCADEC,Marie-Annick,LDVD,56.24,AGISSONS ENSEMBLE POUR PLABENNEC,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+78490,78490,2020,2,liste,KOLLMANNSBERGER,Joséphine,LDVD,44.0,PLAISIR AVANCE,resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+22174,22174,2020,1,individuel,,,,,,resultat_communes_2020_premiert_nuancepol_moins.xlsx,scrutin_individuel_maire_non_identifie
+78498,78498,2020,1,liste,OLIVE,Karl,LDVD,75.6,#KO2020,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+77373,77373,2020,1,liste,BORD,Gilles,LDVG,60.43,"PONTAULT-COMBAULT ! POUR VOUS, POUR TOUS",resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+56178,56178,2020,2,liste,LE STRAT,Christine,LDIV,56.59,PONTIVY AVANT TOUT,resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+2A247,2A247,2020,2,liste,ANGELINI,Jean-Christophe,LREG,54.85,Pà Portivechju,resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+71356,71356,2020,1,individuel,,,,,,resultat_communes_2020_premiert_nuancepol_moins.xlsx,scrutin_individuel_maire_non_identifie
+07186,07186,2020,1,liste,VALLA,Michel,LDVD,51.87,PRIVAS AU COEUR DE L'ACTION,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+77379,77379,2020,1,liste,LAVENKA,Olivier,LLR,66.58,AIMONS PROVINS,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+74218,74218,2020,1,liste,GRANDCHAMP,Jacques,LDVD,56.67,UNIS POUR PUBLIER-AMPHION,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+92062,92062,2020,1,liste,CECCALDI-RAYNAUD,Joëlle,LUD,65.03,UNION POUR PUTEAUX,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+59484,59484,2020,1,liste,GRINER,Pierre,LDIV,59.34,QUIEVRECHAIN AVEC PASSION ET AMBITION,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+31446,31446,2020,2,liste,LUBAC,Christophe,LDVG,35.53,Ramonville Pour Tous,resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+74220,74220,2020,2,liste,PETEX-LEVET,Christelle,LDVC,40.2,VivRE et + encore,resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+44143,44143,2020,2,liste,NEAU,Hervé,LDVG,60.62,REZE CITOYENNE,resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+68271,68271,2020,2,liste,RICHARD,Loïc,LDVC,41.17,AGIR AUJOURD'HUI,resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+40243,40243,2020,1,liste,CIVEL,Laurent,LNC,100.0,AMBITION 2020,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+05119,05119,2020,2,individuel,,,,,,resultat_communes_2020_secondt_nuancepol_moins.xlsx,scrutin_individuel_maire_non_identifie
+68278,68278,2020,1,liste,HAYE,Ludovic,LDVC,100.0,RIXHEIM VIVRE ENSEMBLE 2020,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+12202,12202,2020,2,liste,TEYSSEDRE,Christian,LDVC,55.17,NOTRE PARTI C'EST RODEZ,resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+10323,10323,2020,1,liste,VUILLEMIN,Eric,LDVD,57.42,Romilly la force d'y croire,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+35247,35247,2020,1,liste,FAMBON,Christophe,LNC,100.0,NOUVEAUX HORIZONS POUR ROZ SUR COUESNON,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+59526,59526,2020,1,liste,BOCQUET,Alain,LCOM,50.96,ENSEMBLE SAINT-AMAND AU COEUR ! POURSUIVONS LE CHANGEMENT AVEC ALAIN BOCQUET,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+44154,44154,2020,2,liste,MOREZ,Yannick,LDVC,33.34,CONTINUONS D'AGIR POUR SAINT-BREVIN,resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+92064,92064,2020,1,liste,BERDOATI,Eric,LUD,56.69,MON PARTI C'EST SAINT-CLOUD,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+37214,37214,2020,1,liste,BRIAND,Philippe,LLR,71.87,saint Cyr notre coeur notre force,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+45274,45274,2020,1,liste,LUBET,Marie-Philippe,LDVD,69.44,SAINT DENIS EN VAL NATURE & VOUS,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+88413,88413,2020,1,liste,VALENCE,David,LUC,71.77,Plus forts pour Saint-Dié avec David Valence,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+30255,30255,2020,1,liste,DURAND-COUTELLE,Jean-François,LNC,61.18,CONSTRUISONS SAINT-GENIES AUTREMENT,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+17337,17337,2020,1,liste,RABELLE,Dominique,LDVD,50.18,ALLEZ-SAINT GEORGES,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+03236,03236,2020,1,liste,CUISSET,Elisabeth,LDVD,64.89,Saint-Germain la ville qu'on aime,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+85226,85226,2020,2,liste,VIEL,Kathia,LDVG,52.29,SAINT HILAIRE PASSIONNEMENT,resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+31488,31488,2020,1,liste,ESPIC,Bruno,LUG,71.24,"SAINT-JEAN, MA VILLE",resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+17347,17347,2020,1,liste,MESNARD,Françoise,LSOC,57.21,ANGERIENS ET FIERS D'AGIR,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+45284,45284,2020,1,liste,SLIMANI,Vanessa,LDVG,54.6,ST JEAN DE BRAYE AUDACIEUSE ET SOLIDAIRE,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+74240,74240,2020,2,individuel,,,,,,resultat_communes_2020_secondt_nuancepol_moins.xlsx,scrutin_individuel_maire_non_identifie
+74241,74241,2020,1,liste,CHAMBON,Stéphane,LNC,60.45,UN NOUVEAU SOUFFLE POUR SAINT-JEOIRE,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+87154,87154,2020,1,liste,ALLARD,Pierre,LUG,61.17,Saint-Junien 2020 2026 Préparer l'avenir avec vous pour vous,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+74244,74244,2020,1,individuel,,,,,,resultat_communes_2020_premiert_nuancepol_moins.xlsx,scrutin_individuel_maire_non_identifie
+97311,97311,2020,1,liste,CHARLES,Sophie,LDIV,52.23,SAINT-LAURENT POUR TOUS,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+33433,33433,2020,2,liste,FAVRE,Emmanuelle,LDIV,37.16,Saint Loubès Ensemble,resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+50502,50502,2020,2,liste,LEJEUNE,Emmanuelle,LDIV,43.56,POUR SAINT-LÔ,resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+35288,35288,2020,2,liste,LURTON,Gilles,LDVD,70.7,Saint-Malo Notre lien,resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+94068,94068,2020,2,liste,BERRIOS,Sylvain,LUD,53.25,SAINT-MAUR AU COEUR DE NOS CHOIX,resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+62765,62765,2020,1,liste,DECOSTER,François,LDVC,65.78,Continuons ensemble,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+31506,31506,2020,1,liste,FAURE,Dominique,LDVC,54.51,Avec Vous Pour Saint-Orens,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+91573,91573,2020,2,liste,VEROTS,Dominique,LDIV,45.71,ENSEMBLE POUR SAINT PIERRE,resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+02691,02691,2020,1,liste,MACAREZ,Frédérique,LDVD,65.67,"Frédérique MACAREZ, avec vous, pour Saint-Quentin",resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+44190,44190,2020,1,liste,TURQUOIS,Laurent,LDVC,55.11,Saint-Sébastien-sur-Loire,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+03264,03264,2020,1,liste,KUCHNA,Joseph,LNC,67.77,SAINT-YORRE ENCORE PLUS FORT,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+44158,44158,2020,1,liste,NICOLEAU,Rémy,LDVC,62.87,VIVRE SAINT ETIENNE,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+44172,44172,2020,2,liste,DESCLOZIERS,Anthony,LDVG,53.19,ENSEMBLE POUR SAINTE LUCE,resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+97228,97228,2020,1,liste,AZEROT,Bruno Nestor,LDVC,68.69,NOU TOUJOU SAV SA NOU PA LE,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+67432,67432,2020,2,individuel,,,,,,resultat_communes_2020_secondt_nuancepol_moins.xlsx,scrutin_individuel_maire_non_identifie
+54493,54493,2020,1,liste,ZOLFO,Adrien,LNC,100.0,SAULNES ENSEMBLE,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+67437,67437,2020,1,liste,LEYENBERGER,Stéphane,LDVD,64.79,"Saverne, plus loin",resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+49331,49331,2020,1,liste,COQUEREAU,Geneviève,LDIV,70.91,ENSEMBLE POUR SEGRE-EN-ANJOU-BLEU,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+60612,60612,2020,2,liste,LOISELEUR,Pascale,LDVD,54.61,CONTINUONS ENSEMBLE,resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+13106,13106,2020,1,liste,MOLINO,André,LCOM,80.54,ENSEMBLE POUR SEPTEMES,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+34300,34300,2020,1,liste,THOMAS,Christophe,LDVD,60.95,SERVIAN NATURELLEMENT,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+38486,38486,2020,1,liste,HUGELE,Fabrice,LDVG,51.5,SEYSSINS 2020,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+04209,04209,2020,1,liste,SPAGNOU,Daniel,LDVD,57.02,GÉNÉRATIONSISTERON,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+83129,83129,2020,2,liste,VIALATTE,Jean Sébastien,LDVD,50.88,NOTRE PROJET ... VOTRE AVENIR,resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+14061,14061,2020,1,liste,DECLOMESNIL,Alain,LDIV,100.0,VIVRE ENSEMBLE A SOULEUVRE EN BOCAGE,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+72340,72340,2020,1,liste,CHOLLET,David,LNC,100.0,"Souligné,Notre Village, une Dynamique, un Cadre de Vie pour Tous",resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+94071,94071,2020,1,liste,CIUNTU,Marie-Carole,LDVD,52.72,Pour l'amour de sucy,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+57663,57663,2020,1,liste,ABATE,Patrick,LUG,100.0,TALANGE DIALOGUE ACTION,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+33522,33522,2020,1,liste,SALLABERRY,Emmanuel,LDVC,53.05,"Talence, Ensemble",resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+04218,04218,2020,2,individuel,,,,,,resultat_communes_2020_secondt_nuancepol_moins.xlsx,scrutin_individuel_maire_non_identifie
+66210,66210,2020,1,liste,OLIVE,René,LDVG,74.51,T.H.U.I.R. UN TEMPS D'AVANCE. LISTE RENE OLIVE,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+74280,74280,2020,2,liste,BIBOLLET,Pierre,LDVD,52.74,UN AVENIR POUR TOUS À THÔNES,resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+77468,77468,2020,1,liste,LE LAY-FELZINE,Guillaume,LUG,81.9,UN NOUVEL ENGAGEMENT POUR TORCY,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+40317,40317,2020,1,liste,DAULOUÈDE,Jean Claude,LNC,100.0,TOSSE AVENIR,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+24557,24557,2020,1,liste,COLBAC,Francis,LDVG,56.01,LISTE D'UNION DEMOCRATIQUE,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+77479,77479,2020,2,liste,JARDIN,Edmonde,LDVC,34.62,AGIR ENSEMBLE POUR VAIRES,resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+14726,14726,2020,1,liste,BROGNIART,Frédéric,LDIV,51.19,"VALDALLIERE : 14 VILLAGES, UN AVENIR COMMUN",resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+26362,26362,2020,1,liste,DARAGON,Nicolas,LDVD,59.45,Si bien ensemble,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+89428,89428,2020,1,individuel,,,,,,resultat_communes_2020_premiert_nuancepol_moins.xlsx,scrutin_individuel_maire_non_identifie
+56260,56260,2020,1,liste,ROBO,David,LDVD,50.92,VANNES C'EST VOUS,resultat_communes_2020_premiert_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020
+58303,58303,2020,2,liste,SICOT,Olivier,LDVG,48.53,VARENNES VAUZELLES SOLIDAIRE ET ECOLOGIQUE,resultat_communes_2020_secondt_nuancepol_plus.xlsx,liste_majoritaire_sans_identite_maire_2020

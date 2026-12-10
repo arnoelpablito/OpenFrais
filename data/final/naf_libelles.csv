@@ -1,0 +1,1481 @@
+﻿nomenclature,code_naf,libelle_naf,source
+NAFRev2,0111Z,"Culture de céréales (à l'exception du riz), de légumineuses et de graines oléagineuses",Correspondances_NAF.xlsx
+NAFRev2,0112Z,Culture du riz,Correspondances_NAF.xlsx
+NAFRev2,0113Z,"Culture de légumes, de melons, de racines et de tubercules",Correspondances_NAF.xlsx
+NAFRev2,0114Z,Culture de la canne à sucre,Correspondances_NAF.xlsx
+NAFRev2,0115Z,Culture du tabac,Correspondances_NAF.xlsx
+NAFRev2,0116Z,Culture de plantes à fibres,Correspondances_NAF.xlsx
+NAFRev2,0119Z,Autres cultures non permanentes,Correspondances_NAF.xlsx
+NAFRev2,0121Z,Culture de la vigne,Correspondances_NAF.xlsx
+NAFRev2,0122Z,Culture de fruits tropicaux et subtropicaux,Correspondances_NAF.xlsx
+NAFRev2,0123Z,Culture d'agrumes,Correspondances_NAF.xlsx
+NAFRev2,0124Z,Culture de fruits à pépins et à noyau,Correspondances_NAF.xlsx
+NAFRev2,0125Z,Culture d'autres fruits d'arbres ou d'arbustes et de fruits à coque,Correspondances_NAF.xlsx
+NAFRev2,0126Z,Culture de fruits oléagineux,Correspondances_NAF.xlsx
+NAFRev2,0127Z,Culture de plantes à boissons,Correspondances_NAF.xlsx
+NAFRev2,0128Z,"Culture de plantes à épices, aromatiques, médicinales et pharmaceutiques",Correspondances_NAF.xlsx
+NAFRev2,0129Z,Autres cultures permanentes,Correspondances_NAF.xlsx
+NAFRev2,0130Z,Reproduction de plantes,Correspondances_NAF.xlsx
+NAFRev2,0141Z,Élevage de vaches laitières,Correspondances_NAF.xlsx
+NAFRev2,0142Z,Élevage d'autres bovins et de buffles,Correspondances_NAF.xlsx
+NAFRev2,0143Z,Élevage de chevaux et d'autres équidés,Correspondances_NAF.xlsx
+NAFRev2,0144Z,Élevage de chameaux et d'autres camélidés,Correspondances_NAF.xlsx
+NAFRev2,0145Z,Élevage d'ovins et de caprins,Correspondances_NAF.xlsx
+NAFRev2,0146Z,Élevage de porcins,Correspondances_NAF.xlsx
+NAFRev2,0147Z,Élevage de volailles,Correspondances_NAF.xlsx
+NAFRev2,0149Z,Élevage d'autres animaux,Correspondances_NAF.xlsx
+NAFRev2,0150Z,Culture et élevage associés,Correspondances_NAF.xlsx
+NAFRev2,0161Z,Activités de soutien aux cultures,Correspondances_NAF.xlsx
+NAFRev2,0162Z,Activités de soutien à la production animale,Correspondances_NAF.xlsx
+NAFRev2,0163Z,Traitement primaire des récoltes,Correspondances_NAF.xlsx
+NAFRev2,0164Z,Traitement des semences,Correspondances_NAF.xlsx
+NAFRev2,0170Z,"Chasse, piégeage et services annexes",Correspondances_NAF.xlsx
+NAFRev2,0210Z,Sylviculture et autres activités forestières,Correspondances_NAF.xlsx
+NAFRev2,0220Z,Exploitation forestière,Correspondances_NAF.xlsx
+NAFRev2,0230Z,Récolte de produits forestiers non ligneux poussant à l'état sauvage,Correspondances_NAF.xlsx
+NAFRev2,0240Z,Services de soutien à l'exploitation forestière,Correspondances_NAF.xlsx
+NAFRev2,0311Z,Pêche en mer,Correspondances_NAF.xlsx
+NAFRev2,0312Z,Pêche en eau douce,Correspondances_NAF.xlsx
+NAFRev2,0321Z,Aquaculture en mer,Correspondances_NAF.xlsx
+NAFRev2,0322Z,Aquaculture en eau douce,Correspondances_NAF.xlsx
+NAFRev2,0510Z,Extraction de houille,Correspondances_NAF.xlsx
+NAFRev2,0520Z,Extraction de lignite,Correspondances_NAF.xlsx
+NAFRev2,0610Z,Extraction de pétrole brut,Correspondances_NAF.xlsx
+NAFRev2,0620Z,Extraction de gaz naturel,Correspondances_NAF.xlsx
+NAFRev2,0710Z,Extraction de minerais de fer,Correspondances_NAF.xlsx
+NAFRev2,0721Z,Extraction de minerais d'uranium et de thorium,Correspondances_NAF.xlsx
+NAFRev2,0729Z,Extraction d'autres minerais de métaux non ferreux,Correspondances_NAF.xlsx
+NAFRev2,0811Z,"Extraction de pierres ornementales et de construction, de calcaire industriel, de gypse, de craie et d'ardoise",Correspondances_NAF.xlsx
+NAFRev2,0812Z,"Exploitation de gravières et sablières, extraction d’argiles et de kaolin",Correspondances_NAF.xlsx
+NAFRev2,0891Z,Extraction des minéraux chimiques et d'engrais minéraux,Correspondances_NAF.xlsx
+NAFRev2,0892Z,Extraction de tourbe,Correspondances_NAF.xlsx
+NAFRev2,0893Z,Production de sel,Correspondances_NAF.xlsx
+NAFRev2,0899Z,Autres activités extractives n.c.a.,Correspondances_NAF.xlsx
+NAFRev2,0910Z,Activités de soutien à l'extraction d'hydrocarbures,Correspondances_NAF.xlsx
+NAFRev2,0990Z,Activités de soutien aux autres industries extractives,Correspondances_NAF.xlsx
+NAFRev2,1011Z,Transformation et conservation de la viande de boucherie,Correspondances_NAF.xlsx
+NAFRev2,1012Z,Transformation et conservation de la viande de volaille,Correspondances_NAF.xlsx
+NAFRev2,1013A,Préparation industrielle de produits à base de viande,Correspondances_NAF.xlsx
+NAFRev2,1013B,Charcuterie,Correspondances_NAF.xlsx
+NAFRev2,1020Z,"Transformation et conservation de poisson, de crustacés et de mollusques",Correspondances_NAF.xlsx
+NAFRev2,1031Z,Transformation et conservation de pommes de terre,Correspondances_NAF.xlsx
+NAFRev2,1032Z,Préparation de jus de fruits et légumes,Correspondances_NAF.xlsx
+NAFRev2,1039A,Autre transformation et conservation de légumes,Correspondances_NAF.xlsx
+NAFRev2,1039B,Transformation et conservation de fruits,Correspondances_NAF.xlsx
+NAFRev2,1041A,Fabrication d'huiles et graisses brutes,Correspondances_NAF.xlsx
+NAFRev2,1041B,Fabrication d'huiles et graisses raffinées,Correspondances_NAF.xlsx
+NAFRev2,1042Z,Fabrication de margarine et graisses comestibles similaires,Correspondances_NAF.xlsx
+NAFRev2,1051A,Fabrication de lait liquide et de produits frais,Correspondances_NAF.xlsx
+NAFRev2,1051B,Fabrication de beurre,Correspondances_NAF.xlsx
+NAFRev2,1051C,Fabrication de fromage,Correspondances_NAF.xlsx
+NAFRev2,1051D,Fabrication d'autres produits laitiers,Correspondances_NAF.xlsx
+NAFRev2,1052Z,Fabrication de glaces et sorbets,Correspondances_NAF.xlsx
+NAFRev2,1061A,Meunerie,Correspondances_NAF.xlsx
+NAFRev2,1061B,Autres activités du travail des grains,Correspondances_NAF.xlsx
+NAFRev2,1062Z,Fabrication de produits amylacés,Correspondances_NAF.xlsx
+NAFRev2,1071A,Fabrication industrielle de pain et de pâtisserie fraîche,Correspondances_NAF.xlsx
+NAFRev2,1071B,Cuisson de produits de boulangerie,Correspondances_NAF.xlsx
+NAFRev2,1071C,Boulangerie et boulangerie-pâtisserie,Correspondances_NAF.xlsx
+NAFRev2,1071D,Pâtisserie,Correspondances_NAF.xlsx
+NAFRev2,1072Z,"Fabrication de biscuits, biscottes et pâtisseries de conservation",Correspondances_NAF.xlsx
+NAFRev2,1073Z,Fabrication de pâtes alimentaires,Correspondances_NAF.xlsx
+NAFRev2,1081Z,Fabrication de sucre,Correspondances_NAF.xlsx
+NAFRev2,1082Z,"Fabrication de cacao, chocolat et de produits de confiserie",Correspondances_NAF.xlsx
+NAFRev2,1083Z,Transformation du thé et du café,Correspondances_NAF.xlsx
+NAFRev2,1084Z,Fabrication de condiments et assaisonnements,Correspondances_NAF.xlsx
+NAFRev2,1085Z,Fabrication de plats préparés,Correspondances_NAF.xlsx
+NAFRev2,1086Z,Fabrication d'aliments homogénéisés et diététiques,Correspondances_NAF.xlsx
+NAFRev2,1089Z,Fabrication d'autres produits alimentaires n.c.a.,Correspondances_NAF.xlsx
+NAFRev2,1091Z,Fabrication d'aliments pour animaux de ferme,Correspondances_NAF.xlsx
+NAFRev2,1092Z,Fabrication d'aliments pour animaux de compagnie,Correspondances_NAF.xlsx
+NAFRev2,1101Z,Production de boissons alcooliques distillées,Correspondances_NAF.xlsx
+NAFRev2,1102A,Fabrication de vins effervescents,Correspondances_NAF.xlsx
+NAFRev2,1102B,Vinification,Correspondances_NAF.xlsx
+NAFRev2,1103Z,Fabrication de cidre et de vins de fruits,Correspondances_NAF.xlsx
+NAFRev2,1104Z,Production d'autres boissons fermentées non distillées,Correspondances_NAF.xlsx
+NAFRev2,1105Z,Fabrication de bière,Correspondances_NAF.xlsx
+NAFRev2,1106Z,Fabrication de malt,Correspondances_NAF.xlsx
+NAFRev2,1107A,Industrie des eaux de table,Correspondances_NAF.xlsx
+NAFRev2,1107B,Production de boissons rafraîchissantes,Correspondances_NAF.xlsx
+NAFRev2,1200Z,Fabrication de produits à base de tabac,Correspondances_NAF.xlsx
+NAFRev2,1310Z,Préparation de fibres textiles et filature,Correspondances_NAF.xlsx
+NAFRev2,1320Z,Tissage,Correspondances_NAF.xlsx
+NAFRev2,1330Z,Ennoblissement textile,Correspondances_NAF.xlsx
+NAFRev2,1391Z,Fabrication d'étoffes à mailles,Correspondances_NAF.xlsx
+NAFRev2,1392Z,"Fabrication d'articles textiles, sauf habillement",Correspondances_NAF.xlsx
+NAFRev2,1393Z,Fabrication de tapis et moquettes,Correspondances_NAF.xlsx
+NAFRev2,1394Z,"Fabrication de ficelles, cordes et filets",Correspondances_NAF.xlsx
+NAFRev2,1395Z,"Fabrication de non-tissés, sauf habillement",Correspondances_NAF.xlsx
+NAFRev2,1396Z,Fabrication d'autres textiles techniques et industriels,Correspondances_NAF.xlsx
+NAFRev2,1399Z,Fabrication d'autres textiles n.c.a.,Correspondances_NAF.xlsx
+NAFRev2,1411Z,Fabrication de vêtements en cuir,Correspondances_NAF.xlsx
+NAFRev2,1412Z,Fabrication de vêtements de travail,Correspondances_NAF.xlsx
+NAFRev2,1413Z,Fabrication de vêtements de dessus,Correspondances_NAF.xlsx
+NAFRev2,1414Z,Fabrication de vêtements de dessous,Correspondances_NAF.xlsx
+NAFRev2,1419Z,Fabrication d'autres vêtements et accessoires,Correspondances_NAF.xlsx
+NAFRev2,1420Z,Fabrication d'articles en fourrure,Correspondances_NAF.xlsx
+NAFRev2,1431Z,Fabrication d'articles chaussants à mailles,Correspondances_NAF.xlsx
+NAFRev2,1439Z,Fabrication d'autres articles à mailles,Correspondances_NAF.xlsx
+NAFRev2,1511Z,Apprêt et tannage des cuirs ; préparation et teinture des fourrures,Correspondances_NAF.xlsx
+NAFRev2,1512Z,"Fabrication d'articles de voyage, de maroquinerie et de sellerie",Correspondances_NAF.xlsx
+NAFRev2,1520Z,Fabrication de chaussures,Correspondances_NAF.xlsx
+NAFRev2,1610A,"Sciage et rabotage du bois, hors imprégnation",Correspondances_NAF.xlsx
+NAFRev2,1610B,Imprégnation du bois,Correspondances_NAF.xlsx
+NAFRev2,1621Z,Fabrication de placage et de panneaux de bois,Correspondances_NAF.xlsx
+NAFRev2,1622Z,Fabrication de parquets assemblés,Correspondances_NAF.xlsx
+NAFRev2,1623Z,Fabrication de charpentes et d'autres menuiseries,Correspondances_NAF.xlsx
+NAFRev2,1624Z,Fabrication d'emballages en bois,Correspondances_NAF.xlsx
+NAFRev2,1629Z,"Fabrication d'objets divers en bois ; fabrication d'objets en liège, vannerie et sparterie",Correspondances_NAF.xlsx
+NAFRev2,1711Z,Fabrication de pâte à papier,Correspondances_NAF.xlsx
+NAFRev2,1712Z,Fabrication de papier et de carton,Correspondances_NAF.xlsx
+NAFRev2,1721A,Fabrication de carton ondulé,Correspondances_NAF.xlsx
+NAFRev2,1721B,Fabrication de cartonnages,Correspondances_NAF.xlsx
+NAFRev2,1721C,Fabrication d'emballages en papier,Correspondances_NAF.xlsx
+NAFRev2,1722Z,Fabrication d'articles en papier à usage sanitaire ou domestique,Correspondances_NAF.xlsx
+NAFRev2,1723Z,Fabrication d'articles de papeterie,Correspondances_NAF.xlsx
+NAFRev2,1724Z,Fabrication de papiers peints,Correspondances_NAF.xlsx
+NAFRev2,1729Z,Fabrication d'autres articles en papier ou en carton,Correspondances_NAF.xlsx
+NAFRev2,1811Z,Imprimerie de journaux,Correspondances_NAF.xlsx
+NAFRev2,1812Z,Autre imprimerie (labeur),Correspondances_NAF.xlsx
+NAFRev2,1813Z,Activités de pré-presse,Correspondances_NAF.xlsx
+NAFRev2,1814Z,Reliure et activités connexes,Correspondances_NAF.xlsx
+NAFRev2,1820Z,Reproduction d'enregistrements,Correspondances_NAF.xlsx
+NAFRev2,1910Z,Cokéfaction,Correspondances_NAF.xlsx
+NAFRev2,1920Z,Raffinage du pétrole,Correspondances_NAF.xlsx
+NAFRev2,2011Z,Fabrication de gaz industriels,Correspondances_NAF.xlsx
+NAFRev2,2012Z,Fabrication de colorants et de pigments,Correspondances_NAF.xlsx
+NAFRev2,2013A,Enrichissement et  retraitement de matières nucléaires,Correspondances_NAF.xlsx
+NAFRev2,2013B,Fabrication d'autres produits chimiques inorganiques de base n.c.a.,Correspondances_NAF.xlsx
+NAFRev2,2014Z,Fabrication d'autres produits chimiques organiques de base,Correspondances_NAF.xlsx
+NAFRev2,2015Z,Fabrication de produits azotés et d'engrais,Correspondances_NAF.xlsx
+NAFRev2,2016Z,Fabrication de matières plastiques de base,Correspondances_NAF.xlsx
+NAFRev2,2017Z,Fabrication de caoutchouc synthétique,Correspondances_NAF.xlsx
+NAFRev2,2020Z,Fabrication de pesticides et d’autres produits agrochimiques,Correspondances_NAF.xlsx
+NAFRev2,2030Z,"Fabrication de peintures, vernis, encres et mastics",Correspondances_NAF.xlsx
+NAFRev2,2041Z,"Fabrication de savons, détergents et produits d'entretien",Correspondances_NAF.xlsx
+NAFRev2,2042Z,Fabrication de parfums et de produits pour la toilette,Correspondances_NAF.xlsx
+NAFRev2,2051Z,Fabrication de produits explosifs,Correspondances_NAF.xlsx
+NAFRev2,2052Z,Fabrication de colles,Correspondances_NAF.xlsx
+NAFRev2,2053Z,Fabrication d'huiles essentielles,Correspondances_NAF.xlsx
+NAFRev2,2059Z,Fabrication d'autres produits chimiques n.c.a.,Correspondances_NAF.xlsx
+NAFRev2,2060Z,Fabrication de fibres artificielles ou synthétiques,Correspondances_NAF.xlsx
+NAFRev2,2110Z,Fabrication de produits pharmaceutiques de base,Correspondances_NAF.xlsx
+NAFRev2,2120Z,Fabrication de préparations pharmaceutiques,Correspondances_NAF.xlsx
+NAFRev2,2211Z,Fabrication et rechapage de pneumatiques,Correspondances_NAF.xlsx
+NAFRev2,2219Z,Fabrication d'autres articles en caoutchouc,Correspondances_NAF.xlsx
+NAFRev2,2221Z,"Fabrication de plaques, feuilles, tubes et profilés en matières plastiques",Correspondances_NAF.xlsx
+NAFRev2,2222Z,Fabrication d'emballages en matières plastiques,Correspondances_NAF.xlsx
+NAFRev2,2223Z,Fabrication d'éléments en matières plastiques pour la construction,Correspondances_NAF.xlsx
+NAFRev2,2229A,Fabrication de pièces techniques à base de matières plastiques,Correspondances_NAF.xlsx
+NAFRev2,2229B,Fabrication de produits de consommation courante en matières plastiques,Correspondances_NAF.xlsx
+NAFRev2,2311Z,Fabrication de verre plat,Correspondances_NAF.xlsx
+NAFRev2,2312Z,Façonnage et transformation du verre plat,Correspondances_NAF.xlsx
+NAFRev2,2313Z,Fabrication de verre creux,Correspondances_NAF.xlsx
+NAFRev2,2314Z,Fabrication de fibres de verre,Correspondances_NAF.xlsx
+NAFRev2,2319Z,"Fabrication et façonnage d'autres articles en verre, y compris verre technique",Correspondances_NAF.xlsx
+NAFRev2,2320Z,Fabrication de produits réfractaires,Correspondances_NAF.xlsx
+NAFRev2,2331Z,Fabrication de carreaux en céramique,Correspondances_NAF.xlsx
+NAFRev2,2332Z,"Fabrication de briques, tuiles et produits de construction, en terre cuite",Correspondances_NAF.xlsx
+NAFRev2,2341Z,Fabrication d'articles céramiques à usage domestique ou ornemental,Correspondances_NAF.xlsx
+NAFRev2,2342Z,Fabrication d'appareils sanitaires en céramique,Correspondances_NAF.xlsx
+NAFRev2,2343Z,Fabrication d'isolateurs et pièces isolantes en céramique,Correspondances_NAF.xlsx
+NAFRev2,2344Z,Fabrication d'autres produits céramiques à usage technique,Correspondances_NAF.xlsx
+NAFRev2,2349Z,Fabrication d'autres produits céramiques,Correspondances_NAF.xlsx
+NAFRev2,2351Z,Fabrication de ciment,Correspondances_NAF.xlsx
+NAFRev2,2352Z,Fabrication de chaux et plâtre,Correspondances_NAF.xlsx
+NAFRev2,2361Z,Fabrication d'éléments en béton pour la construction,Correspondances_NAF.xlsx
+NAFRev2,2362Z,Fabrication d'éléments en plâtre pour la construction,Correspondances_NAF.xlsx
+NAFRev2,2363Z,Fabrication de béton prêt à l'emploi,Correspondances_NAF.xlsx
+NAFRev2,2364Z,Fabrication de mortiers et bétons secs,Correspondances_NAF.xlsx
+NAFRev2,2365Z,Fabrication d'ouvrages en fibre-ciment,Correspondances_NAF.xlsx
+NAFRev2,2369Z,"Fabrication d'autres ouvrages en béton, en ciment ou en plâtre",Correspondances_NAF.xlsx
+NAFRev2,2370Z,"Taille, façonnage et finissage de pierres",Correspondances_NAF.xlsx
+NAFRev2,2391Z,Fabrication de produits abrasifs,Correspondances_NAF.xlsx
+NAFRev2,2399Z,Fabrication d'autres produits minéraux non métalliques n.c.a.,Correspondances_NAF.xlsx
+NAFRev2,2410Z,Sidérurgie,Correspondances_NAF.xlsx
+NAFRev2,2420Z,"Fabrication de tubes, tuyaux, profilés creux et accessoires correspondants en acier",Correspondances_NAF.xlsx
+NAFRev2,2431Z,Étirage à froid de barres,Correspondances_NAF.xlsx
+NAFRev2,2432Z,Laminage à froid de feuillards,Correspondances_NAF.xlsx
+NAFRev2,2433Z,Profilage à froid par formage ou pliage,Correspondances_NAF.xlsx
+NAFRev2,2434Z,Tréfilage à froid,Correspondances_NAF.xlsx
+NAFRev2,2441Z,Production de métaux précieux,Correspondances_NAF.xlsx
+NAFRev2,2442Z,Métallurgie de l'aluminium,Correspondances_NAF.xlsx
+NAFRev2,2443Z,"Métallurgie du plomb, du zinc ou de l'étain",Correspondances_NAF.xlsx
+NAFRev2,2444Z,Métallurgie du cuivre,Correspondances_NAF.xlsx
+NAFRev2,2445Z,Métallurgie des autres métaux non ferreux,Correspondances_NAF.xlsx
+NAFRev2,2446Z,Élaboration et transformation de matières nucléaires,Correspondances_NAF.xlsx
+NAFRev2,2451Z,Fonderie de fonte,Correspondances_NAF.xlsx
+NAFRev2,2452Z,Fonderie d'acier,Correspondances_NAF.xlsx
+NAFRev2,2453Z,Fonderie de métaux légers,Correspondances_NAF.xlsx
+NAFRev2,2454Z,Fonderie d'autres métaux non ferreux,Correspondances_NAF.xlsx
+NAFRev2,2511Z,Fabrication de structures métalliques et de parties de structures,Correspondances_NAF.xlsx
+NAFRev2,2512Z,Fabrication de portes et fenêtres en métal,Correspondances_NAF.xlsx
+NAFRev2,2521Z,Fabrication de radiateurs et de chaudières pour le chauffage central,Correspondances_NAF.xlsx
+NAFRev2,2529Z,"Fabrication d'autres réservoirs, citernes et conteneurs métalliques",Correspondances_NAF.xlsx
+NAFRev2,2530Z,"Fabrication de générateurs de vapeur, à l'exception des chaudières pour le chauffage central",Correspondances_NAF.xlsx
+NAFRev2,2540Z,Fabrication d'armes et de munitions,Correspondances_NAF.xlsx
+NAFRev2,2550A,"Forge, estampage, matriçage ; métallurgie des poudres",Correspondances_NAF.xlsx
+NAFRev2,2550B,"Découpage, emboutissage",Correspondances_NAF.xlsx
+NAFRev2,2561Z,Traitement et revêtement des métaux,Correspondances_NAF.xlsx
+NAFRev2,2562A,Décolletage,Correspondances_NAF.xlsx
+NAFRev2,2562B,Mécanique industrielle,Correspondances_NAF.xlsx
+NAFRev2,2571Z,Fabrication de coutellerie,Correspondances_NAF.xlsx
+NAFRev2,2572Z,Fabrication de serrures et de ferrures,Correspondances_NAF.xlsx
+NAFRev2,2573A,Fabrication de moules et modèles,Correspondances_NAF.xlsx
+NAFRev2,2573B,Fabrication d'autres outillages,Correspondances_NAF.xlsx
+NAFRev2,2591Z,Fabrication de fûts et emballages métalliques similaires,Correspondances_NAF.xlsx
+NAFRev2,2592Z,Fabrication d'emballages métalliques légers,Correspondances_NAF.xlsx
+NAFRev2,2593Z,"Fabrication d'articles en fils métalliques, de chaînes et de ressorts",Correspondances_NAF.xlsx
+NAFRev2,2594Z,Fabrication de vis et de boulons,Correspondances_NAF.xlsx
+NAFRev2,2599A,Fabrication d'articles métalliques ménagers,Correspondances_NAF.xlsx
+NAFRev2,2599B,Fabrication d'autres articles métalliques,Correspondances_NAF.xlsx
+NAFRev2,2611Z,Fabrication de composants électroniques,Correspondances_NAF.xlsx
+NAFRev2,2612Z,Fabrication de cartes électroniques assemblées,Correspondances_NAF.xlsx
+NAFRev2,2620Z,Fabrication d'ordinateurs et d'équipements périphériques,Correspondances_NAF.xlsx
+NAFRev2,2630Z,Fabrication d'équipements de communication,Correspondances_NAF.xlsx
+NAFRev2,2640Z,Fabrication de produits électroniques grand public,Correspondances_NAF.xlsx
+NAFRev2,2651A,Fabrication d'équipements d'aide à la navigation,Correspondances_NAF.xlsx
+NAFRev2,2651B,Fabrication d'instrumentation scientifique et technique,Correspondances_NAF.xlsx
+NAFRev2,2652Z,Horlogerie,Correspondances_NAF.xlsx
+NAFRev2,2660Z,"Fabrication d'équipements d'irradiation médicale, d'équipements électromédicaux et électrothérapeutiques",Correspondances_NAF.xlsx
+NAFRev2,2670Z,Fabrication de matériels optique et photographique,Correspondances_NAF.xlsx
+NAFRev2,2680Z,Fabrication de supports magnétiques et optiques,Correspondances_NAF.xlsx
+NAFRev2,2711Z,"Fabrication de moteurs, génératrices et transformateurs électriques",Correspondances_NAF.xlsx
+NAFRev2,2712Z,Fabrication de matériel de distribution et de commande électrique,Correspondances_NAF.xlsx
+NAFRev2,2720Z,Fabrication de piles et d'accumulateurs électriques,Correspondances_NAF.xlsx
+NAFRev2,2731Z,Fabrication de câbles de fibres optiques,Correspondances_NAF.xlsx
+NAFRev2,2732Z,Fabrication d'autres fils et câbles électroniques ou électriques,Correspondances_NAF.xlsx
+NAFRev2,2733Z,Fabrication de matériel d'installation électrique,Correspondances_NAF.xlsx
+NAFRev2,2740Z,Fabrication d'appareils d'éclairage électrique,Correspondances_NAF.xlsx
+NAFRev2,2751Z,Fabrication d'appareils électroménagers,Correspondances_NAF.xlsx
+NAFRev2,2752Z,Fabrication d'appareils ménagers non électriques,Correspondances_NAF.xlsx
+NAFRev2,2790Z,Fabrication d'autres matériels électriques,Correspondances_NAF.xlsx
+NAFRev2,2811Z,"Fabrication de moteurs et turbines, à l'exception des moteurs d’avions et de véhicules",Correspondances_NAF.xlsx
+NAFRev2,2812Z,Fabrication d'équipements hydrauliques et pneumatiques,Correspondances_NAF.xlsx
+NAFRev2,2813Z,Fabrication d'autres pompes et compresseurs,Correspondances_NAF.xlsx
+NAFRev2,2814Z,Fabrication d'autres articles de robinetterie,Correspondances_NAF.xlsx
+NAFRev2,2815Z,Fabrication d'engrenages et d'organes mécaniques de transmission,Correspondances_NAF.xlsx
+NAFRev2,2821Z,Fabrication de fours et brûleurs,Correspondances_NAF.xlsx
+NAFRev2,2822Z,Fabrication de matériel de levage et de manutention,Correspondances_NAF.xlsx
+NAFRev2,2823Z,Fabrication de machines et d'équipements de bureau (à l'exception des ordinateurs et équipements périphériques),Correspondances_NAF.xlsx
+NAFRev2,2824Z,Fabrication d'outillage portatif à moteur incorporé,Correspondances_NAF.xlsx
+NAFRev2,2825Z,Fabrication d'équipements aérauliques et frigorifiques industriels,Correspondances_NAF.xlsx
+NAFRev2,2829A,"Fabrication d'équipements d'emballage, de conditionnement et de pesage",Correspondances_NAF.xlsx
+NAFRev2,2829B,Fabrication d'autres machines d'usage général,Correspondances_NAF.xlsx
+NAFRev2,2830Z,Fabrication de machines agricoles et forestières,Correspondances_NAF.xlsx
+NAFRev2,2841Z,Fabrication de machines-outils pour le travail des métaux,Correspondances_NAF.xlsx
+NAFRev2,2849Z,Fabrication d'autres machines-outils,Correspondances_NAF.xlsx
+NAFRev2,2891Z,Fabrication de machines pour la métallurgie,Correspondances_NAF.xlsx
+NAFRev2,2892Z,Fabrication de machines pour l'extraction ou la construction,Correspondances_NAF.xlsx
+NAFRev2,2893Z,Fabrication de machines pour l'industrie agro-alimentaire,Correspondances_NAF.xlsx
+NAFRev2,2894Z,Fabrication de machines pour les industries textiles,Correspondances_NAF.xlsx
+NAFRev2,2895Z,Fabrication de machines pour les industries du papier et du carton,Correspondances_NAF.xlsx
+NAFRev2,2896Z,Fabrication de machines pour le travail du caoutchouc ou des plastiques,Correspondances_NAF.xlsx
+NAFRev2,2899A,Fabrication de machines d'imprimerie,Correspondances_NAF.xlsx
+NAFRev2,2899B,Fabrication d'autres machines spécialisées,Correspondances_NAF.xlsx
+NAFRev2,2910Z,Construction de véhicules automobiles,Correspondances_NAF.xlsx
+NAFRev2,2920Z,Fabrication de carrosseries et remorques,Correspondances_NAF.xlsx
+NAFRev2,2931Z,Fabrication d'équipements électriques et électroniques automobiles,Correspondances_NAF.xlsx
+NAFRev2,2932Z,Fabrication d'autres équipements automobiles,Correspondances_NAF.xlsx
+NAFRev2,3011Z,Construction de navires et de structures flottantes,Correspondances_NAF.xlsx
+NAFRev2,3012Z,Construction de bateaux de plaisance,Correspondances_NAF.xlsx
+NAFRev2,3020Z,Construction de locomotives et d'autre matériel ferroviaire roulant,Correspondances_NAF.xlsx
+NAFRev2,3030Z,Construction aéronautique et spatiale,Correspondances_NAF.xlsx
+NAFRev2,3040Z,Construction de véhicules militaires de combat,Correspondances_NAF.xlsx
+NAFRev2,3091Z,Fabrication de motocycles,Correspondances_NAF.xlsx
+NAFRev2,3092Z,Fabrication de bicyclettes et de véhicules pour invalides,Correspondances_NAF.xlsx
+NAFRev2,3099Z,Fabrication d’autres équipements de transport n.c.a.,Correspondances_NAF.xlsx
+NAFRev2,3101Z,Fabrication de meubles de bureau et de magasin,Correspondances_NAF.xlsx
+NAFRev2,3102Z,Fabrication de meubles de cuisine,Correspondances_NAF.xlsx
+NAFRev2,3103Z,Fabrication de matelas,Correspondances_NAF.xlsx
+NAFRev2,3109A,Fabrication de sièges d'ameublement d'intérieur,Correspondances_NAF.xlsx
+NAFRev2,3109B,Fabrication d’autres meubles et industries connexes de l’ameublement,Correspondances_NAF.xlsx
+NAFRev2,3211Z,Frappe de monnaie,Correspondances_NAF.xlsx
+NAFRev2,3212Z,Fabrication d’articles de joaillerie et bijouterie,Correspondances_NAF.xlsx
+NAFRev2,3213Z,Fabrication d’articles de bijouterie fantaisie et articles similaires,Correspondances_NAF.xlsx
+NAFRev2,3220Z,Fabrication d'instruments de musique,Correspondances_NAF.xlsx
+NAFRev2,3230Z,Fabrication d'articles de sport,Correspondances_NAF.xlsx
+NAFRev2,3240Z,Fabrication de jeux et jouets,Correspondances_NAF.xlsx
+NAFRev2,3250A,Fabrication de matériel médico-chirurgical et dentaire,Correspondances_NAF.xlsx
+NAFRev2,3250B,Fabrication de lunettes,Correspondances_NAF.xlsx
+NAFRev2,3291Z,Fabrication d’articles de brosserie,Correspondances_NAF.xlsx
+NAFRev2,3299Z,Autres activités manufacturières n.c.a.,Correspondances_NAF.xlsx
+NAFRev2,3311Z,Réparation d'ouvrages en métaux,Correspondances_NAF.xlsx
+NAFRev2,3312Z,Réparation de machines et équipements mécaniques,Correspondances_NAF.xlsx
+NAFRev2,3313Z,Réparation de matériels électroniques et optiques,Correspondances_NAF.xlsx
+NAFRev2,3314Z,Réparation d'équipements électriques,Correspondances_NAF.xlsx
+NAFRev2,3315Z,Réparation et maintenance navale,Correspondances_NAF.xlsx
+NAFRev2,3316Z,Réparation et maintenance d'aéronefs et d'engins spatiaux,Correspondances_NAF.xlsx
+NAFRev2,3317Z,Réparation et maintenance d'autres équipements de transport,Correspondances_NAF.xlsx
+NAFRev2,3319Z,Réparation d'autres équipements,Correspondances_NAF.xlsx
+NAFRev2,3320A,"Installation de structures métalliques, chaudronnées et de tuyauterie",Correspondances_NAF.xlsx
+NAFRev2,3320B,Installation de machines et équipements mécaniques,Correspondances_NAF.xlsx
+NAFRev2,3320C,Conception d'ensemble et assemblage sur site industriel d'équipements de contrôle des processus industriels,Correspondances_NAF.xlsx
+NAFRev2,3320D,"Installation d'équipements électriques, de matériels électroniques et optiques ou d'autres matériels",Correspondances_NAF.xlsx
+NAFRev2,3511Z,Production d'électricité,Correspondances_NAF.xlsx
+NAFRev2,3512Z,Transport d'électricité,Correspondances_NAF.xlsx
+NAFRev2,3513Z,Distribution d'électricité,Correspondances_NAF.xlsx
+NAFRev2,3514Z,Commerce d'électricité,Correspondances_NAF.xlsx
+NAFRev2,3521Z,Production de combustibles gazeux,Correspondances_NAF.xlsx
+NAFRev2,3522Z,Distribution de combustibles gazeux par conduites,Correspondances_NAF.xlsx
+NAFRev2,3523Z,Commerce de combustibles gazeux par conduites,Correspondances_NAF.xlsx
+NAFRev2,3530Z,Production et distribution de vapeur et d'air conditionné,Correspondances_NAF.xlsx
+NAFRev2,3600Z,"Captage, traitement et distribution d'eau",Correspondances_NAF.xlsx
+NAFRev2,3700Z,Collecte et traitement des eaux usées,Correspondances_NAF.xlsx
+NAFRev2,3811Z,Collecte des déchets non dangereux,Correspondances_NAF.xlsx
+NAFRev2,3812Z,Collecte des déchets dangereux,Correspondances_NAF.xlsx
+NAFRev2,3821Z,Traitement et élimination des déchets non dangereux,Correspondances_NAF.xlsx
+NAFRev2,3822Z,Traitement et élimination des déchets dangereux,Correspondances_NAF.xlsx
+NAFRev2,3831Z,Démantèlement d'épaves,Correspondances_NAF.xlsx
+NAFRev2,3832Z,Récupération de déchets triés,Correspondances_NAF.xlsx
+NAFRev2,3900Z,Dépollution et autres services de gestion des déchets,Correspondances_NAF.xlsx
+NAFRev2,4110A,Promotion immobilière de logements,Correspondances_NAF.xlsx
+NAFRev2,4110B,Promotion immobilière de bureaux,Correspondances_NAF.xlsx
+NAFRev2,4110C,Promotion immobilière d'autres bâtiments,Correspondances_NAF.xlsx
+NAFRev2,4110D,Supports juridiques de programmes,Correspondances_NAF.xlsx
+NAFRev2,4120A,Construction de maisons individuelles,Correspondances_NAF.xlsx
+NAFRev2,4120B,Construction d'autres bâtiments,Correspondances_NAF.xlsx
+NAFRev2,4211Z,Construction de routes et autoroutes,Correspondances_NAF.xlsx
+NAFRev2,4212Z,Construction de voies ferrées de surface et souterraines,Correspondances_NAF.xlsx
+NAFRev2,4213A,Construction d'ouvrages d'art,Correspondances_NAF.xlsx
+NAFRev2,4213B,Construction et entretien de tunnels,Correspondances_NAF.xlsx
+NAFRev2,4221Z,Construction de réseaux pour fluides,Correspondances_NAF.xlsx
+NAFRev2,4222Z,Construction de réseaux électriques et de télécommunications,Correspondances_NAF.xlsx
+NAFRev2,4291Z,Construction d'ouvrages maritimes et fluviaux,Correspondances_NAF.xlsx
+NAFRev2,4299Z,Construction d'autres ouvrages de génie civil n.c.a.,Correspondances_NAF.xlsx
+NAFRev2,4311Z,Travaux de démolition,Correspondances_NAF.xlsx
+NAFRev2,4312A,Travaux de terrassement courants et travaux préparatoires,Correspondances_NAF.xlsx
+NAFRev2,4312B,Travaux de terrassement spécialisés ou de grande masse,Correspondances_NAF.xlsx
+NAFRev2,4313Z,Forages et sondages,Correspondances_NAF.xlsx
+NAFRev2,4321A,Travaux d'installation électrique dans tous locaux,Correspondances_NAF.xlsx
+NAFRev2,4321B,Travaux d'installation électrique sur la voie publique,Correspondances_NAF.xlsx
+NAFRev2,4322A,Travaux d'installation d'eau et de gaz en tous locaux,Correspondances_NAF.xlsx
+NAFRev2,4322B,Travaux d'installation d'équipements thermiques et de climatisation,Correspondances_NAF.xlsx
+NAFRev2,4329A,Travaux d'isolation,Correspondances_NAF.xlsx
+NAFRev2,4329B,Autres travaux d'installation n.c.a.,Correspondances_NAF.xlsx
+NAFRev2,4331Z,Travaux de plâtrerie,Correspondances_NAF.xlsx
+NAFRev2,4332A,Travaux de menuiserie bois et PVC,Correspondances_NAF.xlsx
+NAFRev2,4332B,Travaux de menuiserie métallique et serrurerie,Correspondances_NAF.xlsx
+NAFRev2,4332C,Agencement de lieux de vente,Correspondances_NAF.xlsx
+NAFRev2,4333Z,Travaux de revêtement des sols et des murs,Correspondances_NAF.xlsx
+NAFRev2,4334Z,Travaux de peinture et vitrerie,Correspondances_NAF.xlsx
+NAFRev2,4339Z,Autres travaux de finition,Correspondances_NAF.xlsx
+NAFRev2,4391A,Travaux de charpente,Correspondances_NAF.xlsx
+NAFRev2,4391B,Travaux de couverture par éléments,Correspondances_NAF.xlsx
+NAFRev2,4399A,Travaux d'étanchéification,Correspondances_NAF.xlsx
+NAFRev2,4399B,Travaux de montage de structures métalliques,Correspondances_NAF.xlsx
+NAFRev2,4399C,Travaux de maçonnerie générale et gros œuvre de bâtiment,Correspondances_NAF.xlsx
+NAFRev2,4399D,Autres travaux spécialisés de construction,Correspondances_NAF.xlsx
+NAFRev2,4399E,Location avec opérateur de matériel de construction,Correspondances_NAF.xlsx
+NAFRev2,4511Z,Commerce de voitures et de véhicules automobiles légers,Correspondances_NAF.xlsx
+NAFRev2,4519Z,Commerce d'autres véhicules automobiles,Correspondances_NAF.xlsx
+NAFRev2,4520A,Entretien et réparation de véhicules automobiles légers,Correspondances_NAF.xlsx
+NAFRev2,4520B,Entretien et réparation d'autres véhicules automobiles,Correspondances_NAF.xlsx
+NAFRev2,4531Z,Commerce de gros d'équipements automobiles,Correspondances_NAF.xlsx
+NAFRev2,4532Z,Commerce de détail d'équipements automobiles,Correspondances_NAF.xlsx
+NAFRev2,4540Z,Commerce et réparation de motocycles,Correspondances_NAF.xlsx
+NAFRev2,4611Z,"Intermédiaires du commerce en matières premières agricoles, animaux vivants, matières premières textiles et produits semi-finis",Correspondances_NAF.xlsx
+NAFRev2,4612A,Centrales d'achat de carburant,Correspondances_NAF.xlsx
+NAFRev2,4612B,"Autres intermédiaires du commerce en combustibles, métaux, minéraux et produits chimiques",Correspondances_NAF.xlsx
+NAFRev2,4613Z,Intermédiaires du commerce en bois et matériaux de construction,Correspondances_NAF.xlsx
+NAFRev2,4614Z,"Intermédiaires du commerce en machines, équipements industriels, navires et avions",Correspondances_NAF.xlsx
+NAFRev2,4615Z,"Intermédiaires du commerce en meubles, articles de ménage et quincaillerie",Correspondances_NAF.xlsx
+NAFRev2,4616Z,"Intermédiaires du commerce en textiles, habillement, fourrures, chaussures et articles en cuir",Correspondances_NAF.xlsx
+NAFRev2,4617A,Centrales d'achat alimentaires,Correspondances_NAF.xlsx
+NAFRev2,4617B,"Autres intermédiaires du commerce en denrées, boissons et tabac",Correspondances_NAF.xlsx
+NAFRev2,4618Z,Intermédiaires spécialisés dans le commerce d'autres produits spécifiques,Correspondances_NAF.xlsx
+NAFRev2,4619A,Centrales d'achat non alimentaires,Correspondances_NAF.xlsx
+NAFRev2,4619B,Autres intermédiaires du commerce en produits divers,Correspondances_NAF.xlsx
+NAFRev2,4621Z,"Commerce de gros (commerce interentreprises) de céréales, de tabac non manufacturé, de semences et d'aliments pour le bétail",Correspondances_NAF.xlsx
+NAFRev2,4622Z,Commerce de gros (commerce interentreprises) de fleurs et plantes,Correspondances_NAF.xlsx
+NAFRev2,4623Z,Commerce de gros (commerce interentreprises) d'animaux vivants,Correspondances_NAF.xlsx
+NAFRev2,4624Z,Commerce de gros (commerce interentreprises) de cuirs et peaux,Correspondances_NAF.xlsx
+NAFRev2,4631Z,Commerce de gros (commerce interentreprises) de fruits et légumes,Correspondances_NAF.xlsx
+NAFRev2,4632A,Commerce de gros (commerce interentreprises) de viandes de boucherie,Correspondances_NAF.xlsx
+NAFRev2,4632B,Commerce de gros (commerce interentreprises) de produits à base de viande,Correspondances_NAF.xlsx
+NAFRev2,4632C,Commerce de gros (commerce interentreprises) de volailles et gibier,Correspondances_NAF.xlsx
+NAFRev2,4633Z,"Commerce de gros (commerce interentreprises) de produits laitiers, œufs, huiles et matières grasses comestibles",Correspondances_NAF.xlsx
+NAFRev2,4634Z,Commerce de gros (commerce interentreprises) de boissons,Correspondances_NAF.xlsx
+NAFRev2,4635Z,Commerce de gros (commerce interentreprises) de produits à base de tabac,Correspondances_NAF.xlsx
+NAFRev2,4636Z,"Commerce de gros (commerce interentreprises) de sucre, chocolat et confiserie",Correspondances_NAF.xlsx
+NAFRev2,4637Z,"Commerce de gros (commerce interentreprises) de café, thé, cacao et épices",Correspondances_NAF.xlsx
+NAFRev2,4638A,"Commerce de gros (commerce interentreprises) de poissons, crustacés et mollusques",Correspondances_NAF.xlsx
+NAFRev2,4638B,Commerce de gros (commerce interentreprises) alimentaire spécialisé divers,Correspondances_NAF.xlsx
+NAFRev2,4639A,Commerce de gros (commerce interentreprises) de produits surgelés,Correspondances_NAF.xlsx
+NAFRev2,4639B,Commerce de gros (commerce interentreprises) alimentaire non spécialisé,Correspondances_NAF.xlsx
+NAFRev2,4641Z,Commerce de gros (commerce interentreprises) de textiles,Correspondances_NAF.xlsx
+NAFRev2,4642Z,Commerce de gros (commerce interentreprises) d'habillement et de chaussures,Correspondances_NAF.xlsx
+NAFRev2,4643Z,Commerce de gros (commerce interentreprises) d'appareils électroménagers,Correspondances_NAF.xlsx
+NAFRev2,4644Z,"Commerce de gros (commerce interentreprises) de vaisselle, verrerie et produits d'entretien",Correspondances_NAF.xlsx
+NAFRev2,4645Z,Commerce de gros (commerce interentreprises) de parfumerie et de produits de beauté,Correspondances_NAF.xlsx
+NAFRev2,4646Z,Commerce de gros (commerce interentreprises) de produits pharmaceutiques,Correspondances_NAF.xlsx
+NAFRev2,4647Z,"Commerce de gros (commerce interentreprises) de meubles, de tapis et d'appareils d'éclairage",Correspondances_NAF.xlsx
+NAFRev2,4648Z,Commerce de gros (commerce interentreprises) d'articles d'horlogerie et de bijouterie,Correspondances_NAF.xlsx
+NAFRev2,4649Z,Commerce de gros (commerce interentreprises) d'autres biens domestiques,Correspondances_NAF.xlsx
+NAFRev2,4651Z,"Commerce de gros (commerce interentreprises) d'ordinateurs, d'équipements informatiques périphériques et de logiciels",Correspondances_NAF.xlsx
+NAFRev2,4652Z,Commerce de gros (commerce interentreprises) de composants et d'équipements électroniques et de télécommunication,Correspondances_NAF.xlsx
+NAFRev2,4661Z,Commerce de gros (commerce interentreprises) de matériel agricole,Correspondances_NAF.xlsx
+NAFRev2,4662Z,Commerce de gros (commerce interentreprises) de machines-outils,Correspondances_NAF.xlsx
+NAFRev2,4663Z,"Commerce de gros (commerce interentreprises) de machines pour l'extraction, la construction et le génie civil",Correspondances_NAF.xlsx
+NAFRev2,4664Z,Commerce de gros (commerce interentreprises) de machines pour l'industrie textile et l'habillement,Correspondances_NAF.xlsx
+NAFRev2,4665Z,Commerce de gros (commerce interentreprises) de mobilier de bureau,Correspondances_NAF.xlsx
+NAFRev2,4666Z,Commerce de gros (commerce interentreprises) d'autres machines et équipements de bureau,Correspondances_NAF.xlsx
+NAFRev2,4669A,Commerce de gros (commerce interentreprises) de matériel électrique,Correspondances_NAF.xlsx
+NAFRev2,4669B,Commerce de gros (commerce interentreprises) de fournitures et équipements industriels divers,Correspondances_NAF.xlsx
+NAFRev2,4669C,Commerce de gros (commerce interentreprises) de fournitures et équipements divers pour le commerce et les services,Correspondances_NAF.xlsx
+NAFRev2,4671Z,Commerce de gros (commerce interentreprises) de combustibles et de produits annexes,Correspondances_NAF.xlsx
+NAFRev2,4672Z,Commerce de gros (commerce interentreprises) de minerais et métaux,Correspondances_NAF.xlsx
+NAFRev2,4673A,Commerce de gros (commerce interentreprises) de bois et de matériaux de construction,Correspondances_NAF.xlsx
+NAFRev2,4673B,Commerce de gros (commerce interentreprises) d'appareils sanitaires et de produits de décoration,Correspondances_NAF.xlsx
+NAFRev2,4674A,Commerce de gros (commerce interentreprises) de quincaillerie,Correspondances_NAF.xlsx
+NAFRev2,4674B,Commerce de gros (commerce interentreprises) de fournitures pour la plomberie et le chauffage,Correspondances_NAF.xlsx
+NAFRev2,4675Z,Commerce de gros (commerce interentreprises) de produits chimiques,Correspondances_NAF.xlsx
+NAFRev2,4676Z,Commerce de gros (commerce interentreprises) d'autres produits intermédiaires,Correspondances_NAF.xlsx
+NAFRev2,4677Z,Commerce de gros (commerce interentreprises) de déchets et débris,Correspondances_NAF.xlsx
+NAFRev2,4690Z,Commerce de gros (commerce interentreprises) non spécialisé,Correspondances_NAF.xlsx
+NAFRev2,4711A,Commerce de détail de produits surgelés,Correspondances_NAF.xlsx
+NAFRev2,4711B,Commerce d'alimentation générale,Correspondances_NAF.xlsx
+NAFRev2,4711C,Supérettes,Correspondances_NAF.xlsx
+NAFRev2,4711D,Supermarchés,Correspondances_NAF.xlsx
+NAFRev2,4711E,Magasins multi-commerces,Correspondances_NAF.xlsx
+NAFRev2,4711F,Hypermarchés,Correspondances_NAF.xlsx
+NAFRev2,4719A,Grands magasins,Correspondances_NAF.xlsx
+NAFRev2,4719B,Autres commerces de détail en magasin non spécialisé,Correspondances_NAF.xlsx
+NAFRev2,4721Z,Commerce de détail de fruits et légumes en magasin spécialisé,Correspondances_NAF.xlsx
+NAFRev2,4722Z,Commerce de détail de viandes et de produits à base de viande en magasin spécialisé,Correspondances_NAF.xlsx
+NAFRev2,4723Z,"Commerce de détail de poissons, crustacés et mollusques en magasin spécialisé",Correspondances_NAF.xlsx
+NAFRev2,4724Z,"Commerce de détail de pain, pâtisserie et confiserie en magasin spécialisé",Correspondances_NAF.xlsx
+NAFRev2,4725Z,Commerce de détail de boissons en magasin spécialisé,Correspondances_NAF.xlsx
+NAFRev2,4726Z,Commerce de détail de produits à base de tabac en magasin spécialisé,Correspondances_NAF.xlsx
+NAFRev2,4729Z,Autres commerces de détail alimentaires en magasin spécialisé,Correspondances_NAF.xlsx
+NAFRev2,4730Z,Commerce de détail de carburants en magasin spécialisé,Correspondances_NAF.xlsx
+NAFRev2,4741Z,"Commerce de détail d'ordinateurs, d'unités périphériques et de logiciels en magasin spécialisé",Correspondances_NAF.xlsx
+NAFRev2,4742Z,Commerce de détail de matériels de télécommunication en magasin spécialisé,Correspondances_NAF.xlsx
+NAFRev2,4743Z,Commerce de détail de matériels audio et vidéo en magasin spécialisé,Correspondances_NAF.xlsx
+NAFRev2,4751Z,Commerce de détail de textiles en magasin spécialisé,Correspondances_NAF.xlsx
+NAFRev2,4752A,"Commerce de détail de quincaillerie, peintures et verres en petites surfaces (moins de 400 m2)",Correspondances_NAF.xlsx
+NAFRev2,4752B,"Commerce de détail de quincaillerie, peintures et verres en grandes surfaces (400 m2et plus)",Correspondances_NAF.xlsx
+NAFRev2,4753Z,"Commerce de détail de tapis, moquettes et revêtements de murs et de sols en magasin spécialisé",Correspondances_NAF.xlsx
+NAFRev2,4754Z,Commerce de détail d'appareils électroménagers en magasin spécialisé,Correspondances_NAF.xlsx
+NAFRev2,4759A,Commerce de détail de meubles,Correspondances_NAF.xlsx
+NAFRev2,4759B,Commerce de détail d'autres équipements du foyer,Correspondances_NAF.xlsx
+NAFRev2,4761Z,Commerce de détail de livres en magasin spécialisé,Correspondances_NAF.xlsx
+NAFRev2,4762Z,Commerce de détail de journaux et papeterie en magasin spécialisé,Correspondances_NAF.xlsx
+NAFRev2,4763Z,Commerce de détail d'enregistrements musicaux et vidéo en magasin spécialisé,Correspondances_NAF.xlsx
+NAFRev2,4764Z,Commerce de détail d'articles de sport en magasin spécialisé,Correspondances_NAF.xlsx
+NAFRev2,4765Z,Commerce de détail de jeux et jouets en magasin spécialisé,Correspondances_NAF.xlsx
+NAFRev2,4771Z,Commerce de détail d'habillement en magasin spécialisé,Correspondances_NAF.xlsx
+NAFRev2,4772A,Commerce de détail de la chaussure,Correspondances_NAF.xlsx
+NAFRev2,4772B,Commerce de détail de maroquinerie et d'articles de voyage,Correspondances_NAF.xlsx
+NAFRev2,4773Z,Commerce de détail de produits pharmaceutiques en magasin spécialisé,Correspondances_NAF.xlsx
+NAFRev2,4774Z,Commerce de détail d'articles médicaux et orthopédiques en magasin spécialisé,Correspondances_NAF.xlsx
+NAFRev2,4775Z,Commerce de détail de parfumerie et de produits de beauté en magasin spécialisé,Correspondances_NAF.xlsx
+NAFRev2,4776Z,"Commerce de détail de fleurs, plantes, graines, engrais, animaux de compagnie et aliments pour ces animaux en magasin spécialisé",Correspondances_NAF.xlsx
+NAFRev2,4777Z,Commerce de détail d'articles d'horlogerie et de bijouterie en magasin spécialisé,Correspondances_NAF.xlsx
+NAFRev2,4778A,Commerces de détail d'optique,Correspondances_NAF.xlsx
+NAFRev2,4778B,Commerces de détail de charbons et combustibles,Correspondances_NAF.xlsx
+NAFRev2,4778C,Autres commerces de détail spécialisés divers,Correspondances_NAF.xlsx
+NAFRev2,4779Z,Commerce de détail de biens d'occasion en magasin,Correspondances_NAF.xlsx
+NAFRev2,4781Z,Commerce de détail alimentaire sur éventaires et marchés,Correspondances_NAF.xlsx
+NAFRev2,4782Z,"Commerce de détail de textiles, d'habillement et de chaussures sur éventaires et marchés",Correspondances_NAF.xlsx
+NAFRev2,4789Z,Autres commerces de détail sur éventaires et marchés,Correspondances_NAF.xlsx
+NAFRev2,4791A,Vente à distance sur catalogue général,Correspondances_NAF.xlsx
+NAFRev2,4791B,Vente à distance sur catalogue spécialisé,Correspondances_NAF.xlsx
+NAFRev2,4799A,Vente à domicile,Correspondances_NAF.xlsx
+NAFRev2,4799B,"Vente par automates et autres commerces de détail hors magasin, éventaires ou marchés n.c.a.",Correspondances_NAF.xlsx
+NAFRev2,4910Z,Transport ferroviaire interurbain de voyageurs,Correspondances_NAF.xlsx
+NAFRev2,4920Z,Transports ferroviaires de fret,Correspondances_NAF.xlsx
+NAFRev2,4931Z,Transports urbains et suburbains de voyageurs,Correspondances_NAF.xlsx
+NAFRev2,4932Z,Transports de voyageurs par taxis,Correspondances_NAF.xlsx
+NAFRev2,4939A,Transports routiers réguliers de voyageurs,Correspondances_NAF.xlsx
+NAFRev2,4939B,Autres transports routiers de voyageurs,Correspondances_NAF.xlsx
+NAFRev2,4939C,Téléphériques et remontées mécaniques,Correspondances_NAF.xlsx
+NAFRev2,4941A,Transports routiers de fret interurbains,Correspondances_NAF.xlsx
+NAFRev2,4941B,Transports routiers de fret de proximité,Correspondances_NAF.xlsx
+NAFRev2,4941C,Location de camions avec chauffeur,Correspondances_NAF.xlsx
+NAFRev2,4942Z,Services de déménagement,Correspondances_NAF.xlsx
+NAFRev2,4950Z,Transports par conduites,Correspondances_NAF.xlsx
+NAFRev2,5010Z,Transports maritimes et côtiers de passagers,Correspondances_NAF.xlsx
+NAFRev2,5020Z,Transports maritimes et côtiers de fret,Correspondances_NAF.xlsx
+NAFRev2,5030Z,Transports fluviaux de passagers,Correspondances_NAF.xlsx
+NAFRev2,5040Z,Transports fluviaux de fret,Correspondances_NAF.xlsx
+NAFRev2,5110Z,Transports aériens de passagers,Correspondances_NAF.xlsx
+NAFRev2,5121Z,Transports aériens de fret,Correspondances_NAF.xlsx
+NAFRev2,5122Z,Transports spatiaux,Correspondances_NAF.xlsx
+NAFRev2,5210A,Entreposage et stockage frigorifique,Correspondances_NAF.xlsx
+NAFRev2,5210B,Entreposage et stockage non frigorifique,Correspondances_NAF.xlsx
+NAFRev2,5221Z,Services auxiliaires des transports terrestres,Correspondances_NAF.xlsx
+NAFRev2,5222Z,Services auxiliaires des transports par eau,Correspondances_NAF.xlsx
+NAFRev2,5223Z,Services auxiliaires des transports aériens,Correspondances_NAF.xlsx
+NAFRev2,5224A,Manutention portuaire,Correspondances_NAF.xlsx
+NAFRev2,5224B,Manutention non portuaire,Correspondances_NAF.xlsx
+NAFRev2,5229A,"Messagerie, fret express",Correspondances_NAF.xlsx
+NAFRev2,5229B,Affrètement et organisation des transports,Correspondances_NAF.xlsx
+NAFRev2,5310Z,Activités de poste dans le cadre d'une obligation de service universel,Correspondances_NAF.xlsx
+NAFRev2,5320Z,Autres activités de poste et de courrier,Correspondances_NAF.xlsx
+NAFRev2,5510Z,Hôtels et hébergement similaire,Correspondances_NAF.xlsx
+NAFRev2,5520Z,Hébergement touristique et autre hébergement de courte durée,Correspondances_NAF.xlsx
+NAFRev2,5530Z,Terrains de camping et parcs pour caravanes ou véhicules de loisirs,Correspondances_NAF.xlsx
+NAFRev2,5590Z,Autres hébergements,Correspondances_NAF.xlsx
+NAFRev2,5610A,Restauration traditionnelle,Correspondances_NAF.xlsx
+NAFRev2,5610B,Cafétérias et autres libres-services,Correspondances_NAF.xlsx
+NAFRev2,5610C,Restauration de type rapide,Correspondances_NAF.xlsx
+NAFRev2,5621Z,Services des traiteurs,Correspondances_NAF.xlsx
+NAFRev2,5629A,Restauration collective sous contrat,Correspondances_NAF.xlsx
+NAFRev2,5629B,Autres services de restauration n.c.a.,Correspondances_NAF.xlsx
+NAFRev2,5630Z,Débits de boissons,Correspondances_NAF.xlsx
+NAFRev2,5811Z,Édition de livres,Correspondances_NAF.xlsx
+NAFRev2,5812Z,Édition de répertoires et de fichiers d'adresses,Correspondances_NAF.xlsx
+NAFRev2,5813Z,Édition de journaux,Correspondances_NAF.xlsx
+NAFRev2,5814Z,Édition de revues et périodiques,Correspondances_NAF.xlsx
+NAFRev2,5819Z,Autres activités d'édition,Correspondances_NAF.xlsx
+NAFRev2,5821Z,Édition de jeux électroniques,Correspondances_NAF.xlsx
+NAFRev2,5829A,Édition de logiciels système et de réseau,Correspondances_NAF.xlsx
+NAFRev2,5829B,Edition de logiciels outils de développement et de langages,Correspondances_NAF.xlsx
+NAFRev2,5829C,Edition de logiciels applicatifs,Correspondances_NAF.xlsx
+NAFRev2,5911A,Production de films et de programmes pour la télévision,Correspondances_NAF.xlsx
+NAFRev2,5911B,Production de films institutionnels et publicitaires,Correspondances_NAF.xlsx
+NAFRev2,5911C,Production de films pour le cinéma,Correspondances_NAF.xlsx
+NAFRev2,5912Z,"Post-production de films cinématographiques, de vidéo et de programmes de télévision",Correspondances_NAF.xlsx
+NAFRev2,5913A,Distribution de films cinématographiques,Correspondances_NAF.xlsx
+NAFRev2,5913B,Edition et distribution vidéo,Correspondances_NAF.xlsx
+NAFRev2,5914Z,Projection de films cinématographiques,Correspondances_NAF.xlsx
+NAFRev2,5920Z,Enregistrement sonore et édition musicale,Correspondances_NAF.xlsx
+NAFRev2,6010Z,Édition et diffusion de programmes radio,Correspondances_NAF.xlsx
+NAFRev2,6020A,Edition de chaînes généralistes,Correspondances_NAF.xlsx
+NAFRev2,6020B,Edition de chaînes thématiques,Correspondances_NAF.xlsx
+NAFRev2,6110Z,Télécommunications filaires,Correspondances_NAF.xlsx
+NAFRev2,6120Z,Télécommunications sans fil,Correspondances_NAF.xlsx
+NAFRev2,6130Z,Télécommunications par satellite,Correspondances_NAF.xlsx
+NAFRev2,6190Z,Autres activités de télécommunication,Correspondances_NAF.xlsx
+NAFRev2,6201Z,Programmation informatique,Correspondances_NAF.xlsx
+NAFRev2,6202A,Conseil en systèmes et logiciels informatiques,Correspondances_NAF.xlsx
+NAFRev2,6202B,Tierce maintenance de systèmes et d’applications informatiques,Correspondances_NAF.xlsx
+NAFRev2,6203Z,Gestion d'installations informatiques,Correspondances_NAF.xlsx
+NAFRev2,6209Z,Autres activités informatiques,Correspondances_NAF.xlsx
+NAFRev2,6311Z,"Traitement de données, hébergement et activités connexes",Correspondances_NAF.xlsx
+NAFRev2,6312Z,Portails Internet,Correspondances_NAF.xlsx
+NAFRev2,6391Z,Activités des agences de presse,Correspondances_NAF.xlsx
+NAFRev2,6399Z,Autres services d'information n.c.a.,Correspondances_NAF.xlsx
+NAFRev2,6411Z,Activités de banque centrale,Correspondances_NAF.xlsx
+NAFRev2,6419Z,Autres intermédiations monétaires,Correspondances_NAF.xlsx
+NAFRev2,6420Z,Activités des sociétés holding,Correspondances_NAF.xlsx
+NAFRev2,6430Z,Fonds de placement et entités financières similaires,Correspondances_NAF.xlsx
+NAFRev2,6491Z,Crédit-bail,Correspondances_NAF.xlsx
+NAFRev2,6492Z,Autre distribution de crédit,Correspondances_NAF.xlsx
+NAFRev2,6499Z,"Autres activités des services financiers, hors assurance et caisses de retraite, n.c.a.",Correspondances_NAF.xlsx
+NAFRev2,6511Z,Assurance vie,Correspondances_NAF.xlsx
+NAFRev2,6512Z,Autres assurances,Correspondances_NAF.xlsx
+NAFRev2,6520Z,Réassurance,Correspondances_NAF.xlsx
+NAFRev2,6530Z,Caisses de retraite,Correspondances_NAF.xlsx
+NAFRev2,6611Z,Administration de marchés financiers,Correspondances_NAF.xlsx
+NAFRev2,6612Z,Courtage de valeurs mobilières et de marchandises,Correspondances_NAF.xlsx
+NAFRev2,6619A,Supports juridiques de gestion de patrimoine mobilier,Correspondances_NAF.xlsx
+NAFRev2,6619B,"Autres activités auxiliaires de services financiers, hors assurance et caisses de retraite, n.c.a.",Correspondances_NAF.xlsx
+NAFRev2,6621Z,Évaluation des risques et dommages,Correspondances_NAF.xlsx
+NAFRev2,6622Z,Activités des agents et courtiers d'assurances,Correspondances_NAF.xlsx
+NAFRev2,6629Z,Autres activités auxiliaires d'assurance et de caisses de retraite,Correspondances_NAF.xlsx
+NAFRev2,6630Z,Gestion de fonds,Correspondances_NAF.xlsx
+NAFRev2,6810Z,Activités des marchands de biens immobiliers,Correspondances_NAF.xlsx
+NAFRev2,6820A,Location de logements,Correspondances_NAF.xlsx
+NAFRev2,6820B,Location de terrains et d'autres biens immobiliers,Correspondances_NAF.xlsx
+NAFRev2,6831Z,Agences immobilières,Correspondances_NAF.xlsx
+NAFRev2,6832A,Administration d'immeubles et autres biens immobiliers,Correspondances_NAF.xlsx
+NAFRev2,6832B,Supports juridiques de gestion de patrimoine immobilier,Correspondances_NAF.xlsx
+NAFRev2,6910Z,Activités juridiques,Correspondances_NAF.xlsx
+NAFRev2,6920Z,Activités comptables,Correspondances_NAF.xlsx
+NAFRev2,7010Z,Activités des sièges sociaux,Correspondances_NAF.xlsx
+NAFRev2,7021Z,Conseil en relations publiques et communication,Correspondances_NAF.xlsx
+NAFRev2,7022Z,Conseil pour les affaires et autres conseils de gestion,Correspondances_NAF.xlsx
+NAFRev2,7111Z,Activités d'architecture,Correspondances_NAF.xlsx
+NAFRev2,7112A,Activité des géomètres,Correspondances_NAF.xlsx
+NAFRev2,7112B,"Ingénierie, études techniques",Correspondances_NAF.xlsx
+NAFRev2,7120A,Contrôle technique automobile,Correspondances_NAF.xlsx
+NAFRev2,7120B,"Analyses, essais et inspections techniques",Correspondances_NAF.xlsx
+NAFRev2,7211Z,Recherche-développement en biotechnologie,Correspondances_NAF.xlsx
+NAFRev2,7219Z,Recherche-développement en autres sciences physiques et naturelles,Correspondances_NAF.xlsx
+NAFRev2,7220Z,Recherche-développement en sciences humaines et sociales,Correspondances_NAF.xlsx
+NAFRev2,7311Z,Activités des agences de publicité,Correspondances_NAF.xlsx
+NAFRev2,7312Z,Régie publicitaire de médias,Correspondances_NAF.xlsx
+NAFRev2,7320Z,Études de marché et sondages,Correspondances_NAF.xlsx
+NAFRev2,7410Z,Activités spécialisées de design,Correspondances_NAF.xlsx
+NAFRev2,7420Z,Activités photographiques,Correspondances_NAF.xlsx
+NAFRev2,7430Z,Traduction et interprétation,Correspondances_NAF.xlsx
+NAFRev2,7490A,Activité des économistes de la construction,Correspondances_NAF.xlsx
+NAFRev2,7490B,"Activités spécialisées, scientifiques et techniques diverses",Correspondances_NAF.xlsx
+NAFRev2,7500Z,Activités vétérinaires,Correspondances_NAF.xlsx
+NAFRev2,7711A,Location de courte durée de voitures et de véhicules automobiles légers,Correspondances_NAF.xlsx
+NAFRev2,7711B,Location de longue durée de voitures et de véhicules automobiles légers,Correspondances_NAF.xlsx
+NAFRev2,7712Z,Location et location-bail de camions,Correspondances_NAF.xlsx
+NAFRev2,7721Z,Location et location-bail d'articles de loisirs et de sport,Correspondances_NAF.xlsx
+NAFRev2,7722Z,Location de vidéocassettes et disques vidéo,Correspondances_NAF.xlsx
+NAFRev2,7729Z,Location et location-bail d'autres biens personnels et domestiques,Correspondances_NAF.xlsx
+NAFRev2,7731Z,Location et location-bail de machines et équipements agricoles,Correspondances_NAF.xlsx
+NAFRev2,7732Z,Location et location-bail de machines et équipements pour la construction,Correspondances_NAF.xlsx
+NAFRev2,7733Z,Location et location-bail de machines de bureau et de matériel informatique,Correspondances_NAF.xlsx
+NAFRev2,7734Z,Location et location-bail de matériels de transport par eau,Correspondances_NAF.xlsx
+NAFRev2,7735Z,Location et location-bail de matériels de transport aérien,Correspondances_NAF.xlsx
+NAFRev2,7739Z,"Location et location-bail d'autres machines, équipements et biens matériels n.c.a.",Correspondances_NAF.xlsx
+NAFRev2,7740Z,"Location-bail de propriété intellectuelle et de produits similaires, à l'exception des œuvres soumises à copyright",Correspondances_NAF.xlsx
+NAFRev2,7810Z,Activités des agences de placement de main-d'œuvre,Correspondances_NAF.xlsx
+NAFRev2,7820Z,Activités des agences de travail temporaire,Correspondances_NAF.xlsx
+NAFRev2,7830Z,Autre mise à disposition de ressources humaines,Correspondances_NAF.xlsx
+NAFRev2,7911Z,Activités des agences de voyage,Correspondances_NAF.xlsx
+NAFRev2,7912Z,Activités des voyagistes,Correspondances_NAF.xlsx
+NAFRev2,7990Z,Autres services de réservation et activités connexes,Correspondances_NAF.xlsx
+NAFRev2,8010Z,Activités de sécurité privée,Correspondances_NAF.xlsx
+NAFRev2,8020Z,Activités liées aux systèmes de sécurité,Correspondances_NAF.xlsx
+NAFRev2,8030Z,Activités d'enquête,Correspondances_NAF.xlsx
+NAFRev2,8110Z,Activités combinées de soutien lié aux bâtiments,Correspondances_NAF.xlsx
+NAFRev2,8121Z,Nettoyage courant des bâtiments,Correspondances_NAF.xlsx
+NAFRev2,8122Z,Autres activités de nettoyage des bâtiments et nettoyage industriel,Correspondances_NAF.xlsx
+NAFRev2,8129A,"Désinfection, désinsectisation, dératisation",Correspondances_NAF.xlsx
+NAFRev2,8129B,Autres activités de nettoyage n.c.a.,Correspondances_NAF.xlsx
+NAFRev2,8130Z,Services d'aménagement paysager,Correspondances_NAF.xlsx
+NAFRev2,8211Z,Services administratifs combinés de bureau,Correspondances_NAF.xlsx
+NAFRev2,8219Z,"Photocopie, préparation de documents et autres activités spécialisées de soutien de bureau",Correspondances_NAF.xlsx
+NAFRev2,8220Z,Activités de centres d'appels,Correspondances_NAF.xlsx
+NAFRev2,8230Z,"Organisation de foires, salons professionnels et congrès",Correspondances_NAF.xlsx
+NAFRev2,8291Z,Activités des agences de recouvrement de factures et des sociétés d'information financière sur la clientèle,Correspondances_NAF.xlsx
+NAFRev2,8292Z,Activités de conditionnement,Correspondances_NAF.xlsx
+NAFRev2,8299Z,Autres activités de soutien aux entreprises n.c.a.,Correspondances_NAF.xlsx
+NAFRev2,8411Z,Administration publique générale,Correspondances_NAF.xlsx
+NAFRev2,8412Z,"Administration publique (tutelle) de la santé, de la formation, de la culture et des services sociaux, autre que sécurité sociale",Correspondances_NAF.xlsx
+NAFRev2,8413Z,Administration publique (tutelle) des activités économiques,Correspondances_NAF.xlsx
+NAFRev2,8421Z,Affaires étrangères,Correspondances_NAF.xlsx
+NAFRev2,8422Z,Défense,Correspondances_NAF.xlsx
+NAFRev2,8423Z,Justice,Correspondances_NAF.xlsx
+NAFRev2,8424Z,Activités d’ordre public et de sécurité,Correspondances_NAF.xlsx
+NAFRev2,8425Z,Services du feu et de secours,Correspondances_NAF.xlsx
+NAFRev2,8430A,Activités générales de sécurité sociale,Correspondances_NAF.xlsx
+NAFRev2,8430B,Gestion des retraites complémentaires,Correspondances_NAF.xlsx
+NAFRev2,8430C,Distribution sociale de revenus,Correspondances_NAF.xlsx
+NAFRev2,8510Z,Enseignement pré-primaire,Correspondances_NAF.xlsx
+NAFRev2,8520Z,Enseignement primaire,Correspondances_NAF.xlsx
+NAFRev2,8531Z,Enseignement secondaire général,Correspondances_NAF.xlsx
+NAFRev2,8532Z,Enseignement secondaire technique ou professionnel,Correspondances_NAF.xlsx
+NAFRev2,8541Z,Enseignement post-secondaire non supérieur,Correspondances_NAF.xlsx
+NAFRev2,8542Z,Enseignement supérieur,Correspondances_NAF.xlsx
+NAFRev2,8551Z,Enseignement de disciplines sportives et d'activités de loisirs,Correspondances_NAF.xlsx
+NAFRev2,8552Z,Enseignement culturel,Correspondances_NAF.xlsx
+NAFRev2,8553Z,Enseignement de la conduite,Correspondances_NAF.xlsx
+NAFRev2,8559A,Formation continue d'adultes,Correspondances_NAF.xlsx
+NAFRev2,8559B,Autres enseignements,Correspondances_NAF.xlsx
+NAFRev2,8560Z,Activités de soutien à l'enseignement,Correspondances_NAF.xlsx
+NAFRev2,8610Z,Activités hospitalières,Correspondances_NAF.xlsx
+NAFRev2,8621Z,Activité des médecins généralistes,Correspondances_NAF.xlsx
+NAFRev2,8622A,Activités de radiodiagnostic et de radiothérapie,Correspondances_NAF.xlsx
+NAFRev2,8622B,Activités chirurgicales,Correspondances_NAF.xlsx
+NAFRev2,8622C,Autres activités des médecins spécialistes,Correspondances_NAF.xlsx
+NAFRev2,8623Z,Pratique dentaire,Correspondances_NAF.xlsx
+NAFRev2,8690A,Ambulances,Correspondances_NAF.xlsx
+NAFRev2,8690B,Laboratoires d'analyses médicales,Correspondances_NAF.xlsx
+NAFRev2,8690C,Centres de collecte et banques d'organes,Correspondances_NAF.xlsx
+NAFRev2,8690D,Activités des infirmiers et des sages-femmes,Correspondances_NAF.xlsx
+NAFRev2,8690E,"Activités des professionnels de la rééducation, de l’appareillage et des pédicures-podologues",Correspondances_NAF.xlsx
+NAFRev2,8690F,Activités de santé humaine non classées ailleurs,Correspondances_NAF.xlsx
+NAFRev2,8710A,Hébergement médicalisé pour personnes âgées,Correspondances_NAF.xlsx
+NAFRev2,8710B,Hébergement médicalisé pour enfants handicapés,Correspondances_NAF.xlsx
+NAFRev2,8710C,Hébergement médicalisé pour adultes handicapés et autre hébergement médicalisé,Correspondances_NAF.xlsx
+NAFRev2,8720A,Hébergement social pour handicapés mentaux et malades mentaux,Correspondances_NAF.xlsx
+NAFRev2,8720B,Hébergement social pour toxicomanes,Correspondances_NAF.xlsx
+NAFRev2,8730A,Hébergement social pour personnes âgées,Correspondances_NAF.xlsx
+NAFRev2,8730B,Hébergement social pour handicapés  physiques,Correspondances_NAF.xlsx
+NAFRev2,8790A,Hébergement social pour enfants en difficultés,Correspondances_NAF.xlsx
+NAFRev2,8790B,Hébergement social pour adultes et familles en difficultés et autre hébergement social,Correspondances_NAF.xlsx
+NAFRev2,8810A,Aide à domicile,Correspondances_NAF.xlsx
+NAFRev2,8810B,Accueil ou accompagnement sans hébergement d’adultes handicapés ou de  personnes âgées,Correspondances_NAF.xlsx
+NAFRev2,8810C,Aide par le travail,Correspondances_NAF.xlsx
+NAFRev2,8891A,Accueil de jeunes enfants,Correspondances_NAF.xlsx
+NAFRev2,8891B,Accueil ou accompagnement sans hébergement d’enfants handicapés,Correspondances_NAF.xlsx
+NAFRev2,8899A,"Autre accueil ou accompagnement sans hébergement d’enfants
+ et d’adolescents",Correspondances_NAF.xlsx
+NAFRev2,8899B,Action sociale sans hébergement n.c.a.,Correspondances_NAF.xlsx
+NAFRev2,9001Z,Arts du spectacle vivant,Correspondances_NAF.xlsx
+NAFRev2,9002Z,Activités de soutien au spectacle vivant,Correspondances_NAF.xlsx
+NAFRev2,9003A,Création artistique relevant des arts plastiques,Correspondances_NAF.xlsx
+NAFRev2,9003B,Autre création artistique,Correspondances_NAF.xlsx
+NAFRev2,9004Z,Gestion de salles de spectacles,Correspondances_NAF.xlsx
+NAFRev2,9101Z,Gestion des bibliothèques et des archives,Correspondances_NAF.xlsx
+NAFRev2,9102Z,Gestion des musées,Correspondances_NAF.xlsx
+NAFRev2,9103Z,Gestion des sites et monuments historiques et des attractions touristiques similaires,Correspondances_NAF.xlsx
+NAFRev2,9104Z,Gestion des jardins botaniques et zoologiques et des réserves naturelles,Correspondances_NAF.xlsx
+NAFRev2,9200Z,Organisation de jeux de hasard et d'argent,Correspondances_NAF.xlsx
+NAFRev2,9311Z,Gestion d'installations sportives,Correspondances_NAF.xlsx
+NAFRev2,9312Z,Activités de clubs de sports,Correspondances_NAF.xlsx
+NAFRev2,9313Z,Activités des centres de culture physique,Correspondances_NAF.xlsx
+NAFRev2,9319Z,Autres activités liées au sport,Correspondances_NAF.xlsx
+NAFRev2,9321Z,Activités des parcs d'attractions et parcs à thèmes,Correspondances_NAF.xlsx
+NAFRev2,9329Z,Autres activités récréatives et de loisirs,Correspondances_NAF.xlsx
+NAFRev2,9411Z,Activités des organisations patronales et consulaires,Correspondances_NAF.xlsx
+NAFRev2,9412Z,Activités des organisations professionnelles,Correspondances_NAF.xlsx
+NAFRev2,9420Z,Activités des syndicats de salariés,Correspondances_NAF.xlsx
+NAFRev2,9491Z,Activités des organisations religieuses,Correspondances_NAF.xlsx
+NAFRev2,9492Z,Activités des organisations politiques,Correspondances_NAF.xlsx
+NAFRev2,9499Z,Autres organisations fonctionnant par adhésion volontaire,Correspondances_NAF.xlsx
+NAFRev2,9511Z,Réparation d'ordinateurs et d'équipements périphériques,Correspondances_NAF.xlsx
+NAFRev2,9512Z,Réparation d'équipements de communication,Correspondances_NAF.xlsx
+NAFRev2,9521Z,Réparation de produits électroniques grand public,Correspondances_NAF.xlsx
+NAFRev2,9522Z,Réparation d'appareils électroménagers et d'équipements pour la maison et le jardin,Correspondances_NAF.xlsx
+NAFRev2,9523Z,Réparation de chaussures et d'articles en cuir,Correspondances_NAF.xlsx
+NAFRev2,9524Z,Réparation de meubles et d'équipements du foyer,Correspondances_NAF.xlsx
+NAFRev2,9525Z,Réparation d'articles d'horlogerie et de bijouterie,Correspondances_NAF.xlsx
+NAFRev2,9529Z,Réparation d'autres biens personnels et domestiques,Correspondances_NAF.xlsx
+NAFRev2,9601A,Blanchisserie-teinturerie de gros,Correspondances_NAF.xlsx
+NAFRev2,9601B,Blanchisserie-teinturerie de détail,Correspondances_NAF.xlsx
+NAFRev2,9602A,Coiffure,Correspondances_NAF.xlsx
+NAFRev2,9602B,Soins de beauté,Correspondances_NAF.xlsx
+NAFRev2,9603Z,Services funéraires,Correspondances_NAF.xlsx
+NAFRev2,9604Z,Entretien corporel,Correspondances_NAF.xlsx
+NAFRev2,9609Z,Autres services personnels n.c.a.,Correspondances_NAF.xlsx
+NAFRev2,9700Z,Activités des ménages en tant qu'employeurs de personnel domestique,Correspondances_NAF.xlsx
+NAFRev2,9810Z,Activités indifférenciées des ménages en tant que producteurs de biens pour usage propre,Correspondances_NAF.xlsx
+NAFRev2,9820Z,Activités indifférenciées des ménages en tant que producteurs de services pour usage propre,Correspondances_NAF.xlsx
+NAFRev2,9900Z,Activités des organisations et organismes extraterritoriaux,Correspondances_NAF.xlsx
+NAF2025,0111Y,"Culture de céréales, à l’exception du riz, de légumineuses et de graines oléagineuses",Correspondances_NAF.xlsx
+NAF2025,0112Y,Culture du riz,Correspondances_NAF.xlsx
+NAF2025,0113Y,"Culture de légumes, de melons, de racines et de tubercules",Correspondances_NAF.xlsx
+NAF2025,0114Y,Culture de la canne à sucre,Correspondances_NAF.xlsx
+NAF2025,0115Y,Culture du tabac,Correspondances_NAF.xlsx
+NAF2025,0116Y,Culture de plantes à fibres,Correspondances_NAF.xlsx
+NAF2025,0119Y,Autres cultures non permanentes,Correspondances_NAF.xlsx
+NAF2025,0121Y,Culture de la vigne,Correspondances_NAF.xlsx
+NAF2025,0122Y,Culture de fruits tropicaux et subtropicaux,Correspondances_NAF.xlsx
+NAF2025,0123Y,Culture d’agrumes,Correspondances_NAF.xlsx
+NAF2025,0124Y,Culture de fruits à pépins et à noyau,Correspondances_NAF.xlsx
+NAF2025,0125Y,Culture d’autres fruits d’arbres ou d’arbustes et de fruits à coque,Correspondances_NAF.xlsx
+NAF2025,0126Y,Culture de fruits oléagineux,Correspondances_NAF.xlsx
+NAF2025,0127Y,Culture de plantes à boissons,Correspondances_NAF.xlsx
+NAF2025,0128Y,"Culture de plantes à épices, aromatiques, médicinales et pharmaceutiques",Correspondances_NAF.xlsx
+NAF2025,0129Y,Autres cultures permanentes,Correspondances_NAF.xlsx
+NAF2025,0130Y,Reproduction de plantes,Correspondances_NAF.xlsx
+NAF2025,0141Y,Élevage de vaches laitières,Correspondances_NAF.xlsx
+NAF2025,0142Y,Élevage d’autres bovins et de buffles,Correspondances_NAF.xlsx
+NAF2025,0143Y,Élevage de chevaux et d’autres équidés,Correspondances_NAF.xlsx
+NAF2025,0144Y,Élevage de chameaux et d’autres camélidés,Correspondances_NAF.xlsx
+NAF2025,0145Y,Élevage d’ovins et de caprins,Correspondances_NAF.xlsx
+NAF2025,0146Y,Élevage de porcins,Correspondances_NAF.xlsx
+NAF2025,0147Y,Élevage de volailles,Correspondances_NAF.xlsx
+NAF2025,0148G,Apiculture,Correspondances_NAF.xlsx
+NAF2025,0148H,Élevage d'autres animaux destinés à la consommation,Correspondances_NAF.xlsx
+NAF2025,0148J,Élevage d'animaux de compagnie et d'autres animaux n.c.a.,Correspondances_NAF.xlsx
+NAF2025,0150Y,Culture et élevage associés,Correspondances_NAF.xlsx
+NAF2025,0161Y,Activités de soutien aux cultures,Correspondances_NAF.xlsx
+NAF2025,0162Y,Activités de soutien à la production animale,Correspondances_NAF.xlsx
+NAF2025,0163Y,Traitement primaire des récoltes et traitement des semences,Correspondances_NAF.xlsx
+NAF2025,0170Y,"Chasse, piégeage et activités de service connexes",Correspondances_NAF.xlsx
+NAF2025,0210Y,Sylviculture et autres activités forestières,Correspondances_NAF.xlsx
+NAF2025,0220Y,Exploitation forestière,Correspondances_NAF.xlsx
+NAF2025,0230Y,Récolte de produits forestiers non ligneux poussant à l’état sauvage,Correspondances_NAF.xlsx
+NAF2025,0240Y,Activités de soutien à l’exploitation forestière,Correspondances_NAF.xlsx
+NAF2025,0311Y,Pêche en mer,Correspondances_NAF.xlsx
+NAF2025,0330Y,Activités de soutien à la pêche et l’aquaculture,Correspondances_NAF.xlsx
+NAF2025,0312Y,Pêche en eau douce,Correspondances_NAF.xlsx
+NAF2025,0321Y,Aquaculture en mer,Correspondances_NAF.xlsx
+NAF2025,0322Y,Aquaculture en eau douce,Correspondances_NAF.xlsx
+NAF2025,0510Y,Extraction de houille,Correspondances_NAF.xlsx
+NAF2025,0520Y,Extraction de lignite,Correspondances_NAF.xlsx
+NAF2025,0610Y,Extraction de pétrole brut,Correspondances_NAF.xlsx
+NAF2025,0620Y,Extraction de gaz naturel,Correspondances_NAF.xlsx
+NAF2025,0710Y,Extraction de minerais de fer,Correspondances_NAF.xlsx
+NAF2025,0721Y,Extraction de minerais d’uranium et de thorium,Correspondances_NAF.xlsx
+NAF2025,0729Y,Extraction d’autres minerais de métaux non ferreux,Correspondances_NAF.xlsx
+NAF2025,0811Y,"Extraction de pierres ornementales, de calcaire industriel, de gypse, d’ardoise et d’autres pierres",Correspondances_NAF.xlsx
+NAF2025,0812Y,"Exploitation de gravières et sablières, extraction d’argiles et de kaolin",Correspondances_NAF.xlsx
+NAF2025,0891Y,Extraction de minéraux chimiques et d’engrais minéraux,Correspondances_NAF.xlsx
+NAF2025,0892Y,Extraction de tourbe,Correspondances_NAF.xlsx
+NAF2025,0893Y,Production de sel,Correspondances_NAF.xlsx
+NAF2025,0899Y,Autres activités extractives n.c.a.,Correspondances_NAF.xlsx
+NAF2025,0910Y,Activités de soutien à l’extraction d’hydrocarbures,Correspondances_NAF.xlsx
+NAF2025,0990Y,Activités de soutien aux autres industries extractives,Correspondances_NAF.xlsx
+NAF2025,1011Y,"Transformation et conservation de la viande, à l’exception de la viande de volaille",Correspondances_NAF.xlsx
+NAF2025,1012Y,Transformation et conservation de la viande de volaille,Correspondances_NAF.xlsx
+NAF2025,1013G,Préparation industrielle de produits à base de viande,Correspondances_NAF.xlsx
+NAF2025,1013H,Préparation de produits à base de viande associée à leur vente au détail,Correspondances_NAF.xlsx
+NAF2025,1089Y,Fabrication d’autres produits alimentaires n.c.a.,Correspondances_NAF.xlsx
+NAF2025,1020Y,"Transformation et conservation de poisson, de crustacés et de mollusques",Correspondances_NAF.xlsx
+NAF2025,1031Y,Transformation et conservation de pommes de terre,Correspondances_NAF.xlsx
+NAF2025,1032Y,Préparation de jus de fruits et légumes,Correspondances_NAF.xlsx
+NAF2025,1039G,Autre transformation et conservation de légumes,Correspondances_NAF.xlsx
+NAF2025,1039H,Autre transformation et conservation de fruits,Correspondances_NAF.xlsx
+NAF2025,1041Y,Fabrication d’huiles et graisses,Correspondances_NAF.xlsx
+NAF2025,1042Y,Fabrication de margarine et graisses comestibles similaires,Correspondances_NAF.xlsx
+NAF2025,1051G,"Fabrication de lait liquide, crèmes de lait et laits fermentés",Correspondances_NAF.xlsx
+NAF2025,1051J,Fabrication de beurre et d'autres produits laitiers,Correspondances_NAF.xlsx
+NAF2025,1051H,Fabrication de fromage,Correspondances_NAF.xlsx
+NAF2025,1052Y,Fabrication de crèmes glacées et autres glaces alimentaires,Correspondances_NAF.xlsx
+NAF2025,1061G,Meunerie,Correspondances_NAF.xlsx
+NAF2025,1062Y,Fabrication de produits amylacés,Correspondances_NAF.xlsx
+NAF2025,1061H,Autres activités du travail des grains,Correspondances_NAF.xlsx
+NAF2025,1071G,Fabrication industrielle de pain et de pâtisserie fraîche,Correspondances_NAF.xlsx
+NAF2025,4724Y,"Commerce de détail de pain, de pâtisserie et de confiserie",Correspondances_NAF.xlsx
+NAF2025,1071H,Fabrication de pain et d'autres produits de boulangerie-pâtisserie associée à leur vente au détail,Correspondances_NAF.xlsx
+NAF2025,1071J,Fabrication de pâtisserie fraîche associée à sa vente au détail,Correspondances_NAF.xlsx
+NAF2025,1072Y,"Fabrication de biscuits, biscottes et pâtisseries de conservation",Correspondances_NAF.xlsx
+NAF2025,1073Y,Fabrication de pâtes alimentaires,Correspondances_NAF.xlsx
+NAF2025,1081Y,Fabrication de sucre,Correspondances_NAF.xlsx
+NAF2025,1082Y,"Fabrication de cacao, de chocolat et de produits de confiserie",Correspondances_NAF.xlsx
+NAF2025,1083Y,Transformation du thé et du café,Correspondances_NAF.xlsx
+NAF2025,1084Y,Fabrication de condiments et assaisonnements,Correspondances_NAF.xlsx
+NAF2025,1085Y,Fabrication de plats préparés,Correspondances_NAF.xlsx
+NAF2025,1086Y,Fabrication d’aliments homogénéisés et diététiques,Correspondances_NAF.xlsx
+NAF2025,1107H,Production d'autres boissons non alcoolisées,Correspondances_NAF.xlsx
+NAF2025,1091Y,Fabrication d’aliments pour animaux de ferme,Correspondances_NAF.xlsx
+NAF2025,1092Y,Fabrication d’aliments pour animaux de compagnie,Correspondances_NAF.xlsx
+NAF2025,1101Y,Production de boissons alcoolisées distillées,Correspondances_NAF.xlsx
+NAF2025,1102G,Fabrication de vins effervescents,Correspondances_NAF.xlsx
+NAF2025,1102H,Fabrication de vins non effervescents,Correspondances_NAF.xlsx
+NAF2025,1103Y,Fabrication de cidre et autres boissons fermentées à base de fruits,Correspondances_NAF.xlsx
+NAF2025,1104Y,Production d’autres boissons fermentées non distillées,Correspondances_NAF.xlsx
+NAF2025,1105Y,Fabrication de bière,Correspondances_NAF.xlsx
+NAF2025,1106Y,Fabrication de malt,Correspondances_NAF.xlsx
+NAF2025,1107G,Industrie des eaux de table,Correspondances_NAF.xlsx
+NAF2025,1200Y,Fabrication de produits à base de tabac,Correspondances_NAF.xlsx
+NAF2025,1310Y,Préparation de fibres textiles et filature,Correspondances_NAF.xlsx
+NAF2025,1320Y,Tissage,Correspondances_NAF.xlsx
+NAF2025,1396Y,Fabrication d’autres textiles techniques et industriels,Correspondances_NAF.xlsx
+NAF2025,2399Y,Fabrication d’autres produits minéraux non métalliques n.c.a.,Correspondances_NAF.xlsx
+NAF2025,1330Y,Ennoblissement textile,Correspondances_NAF.xlsx
+NAF2025,1391Y,Fabrication d’étoffes à mailles,Correspondances_NAF.xlsx
+NAF2025,1392Y,Fabrication de textiles ménagers et d’articles d’ameublement confectionnés,Correspondances_NAF.xlsx
+NAF2025,1393Y,Fabrication de tapis et moquettes,Correspondances_NAF.xlsx
+NAF2025,1394Y,"Fabrication de ficelles, cordes et filets",Correspondances_NAF.xlsx
+NAF2025,1395Y,Fabrication de textiles non-tissés et articles non-tissés,Correspondances_NAF.xlsx
+NAF2025,1399Y,Fabrication d’autres textiles n.c.a.,Correspondances_NAF.xlsx
+NAF2025,1424Y,Fabrication de vêtements en cuir et en fourrure,Correspondances_NAF.xlsx
+NAF2025,1423Y,Fabrication de vêtements de travail,Correspondances_NAF.xlsx
+NAF2025,1410Y,Fabrication d’articles à mailles,Correspondances_NAF.xlsx
+NAF2025,1421Y,Fabrication de vêtements de dessus,Correspondances_NAF.xlsx
+NAF2025,1422Y,Fabrication de vêtements de dessous,Correspondances_NAF.xlsx
+NAF2025,1429Y,Fabrication d’autres articles d’habillement et accessoires n.c.a.,Correspondances_NAF.xlsx
+NAF2025,1511Y,"Tannage, apprêt et teinture des cuirs et des fourrures",Correspondances_NAF.xlsx
+NAF2025,1512Y,"Fabrication de bagages, de maroquinerie, sellerie et bourrellerie, en toutes matières",Correspondances_NAF.xlsx
+NAF2025,1520Y,Fabrication de chaussures,Correspondances_NAF.xlsx
+NAF2025,1611Y,Sciage et rabotage du bois,Correspondances_NAF.xlsx
+NAF2025,1612Y,Façonnage et finition du bois,Correspondances_NAF.xlsx
+NAF2025,1621Y,Fabrication de placage et de panneaux de bois,Correspondances_NAF.xlsx
+NAF2025,1627Y,Finition de produits en bois,Correspondances_NAF.xlsx
+NAF2025,1622Y,Fabrication de parquets assemblés,Correspondances_NAF.xlsx
+NAF2025,1623Y,Fabrication de charpentes et d’autres menuiseries,Correspondances_NAF.xlsx
+NAF2025,1625Y,Fabrication de portes et fenêtres en bois,Correspondances_NAF.xlsx
+NAF2025,1624Y,Fabrication d’emballages en bois,Correspondances_NAF.xlsx
+NAF2025,1626Y,Fabrication de combustibles solides à partir de biomasse végétale,Correspondances_NAF.xlsx
+NAF2025,1628Y,"Fabrication d’objets divers en bois, d’objets en liège, vannerie et sparterie",Correspondances_NAF.xlsx
+NAF2025,1711Y,Fabrication de pâte à papier,Correspondances_NAF.xlsx
+NAF2025,1712Y,Fabrication de papier et de carton,Correspondances_NAF.xlsx
+NAF2025,1721Y,Fabrication de papier et carton ondulés et d’emballages en papier ou en carton,Correspondances_NAF.xlsx
+NAF2025,1722Y,Fabrication d’articles en papier à usage sanitaire ou domestique,Correspondances_NAF.xlsx
+NAF2025,1723Y,Fabrication d’articles de papeterie,Correspondances_NAF.xlsx
+NAF2025,1724Y,Fabrication de papiers peints,Correspondances_NAF.xlsx
+NAF2025,1725Y,Fabrication d’autres articles en papier ou en carton,Correspondances_NAF.xlsx
+NAF2025,1811Y,Imprimerie de journaux,Correspondances_NAF.xlsx
+NAF2025,1812Y,Autres activités d’imprimerie,Correspondances_NAF.xlsx
+NAF2025,1813Y,Activités de pré-presse,Correspondances_NAF.xlsx
+NAF2025,1814Y,Reliure et activités connexes,Correspondances_NAF.xlsx
+NAF2025,1820Y,Reproduction d’enregistrements,Correspondances_NAF.xlsx
+NAF2025,1910Y,Cokéfaction,Correspondances_NAF.xlsx
+NAF2025,1920Y,Raffinage du pétrole et fabrication de produits à base de combustibles fossiles,Correspondances_NAF.xlsx
+NAF2025,2011Y,Fabrication de gaz industriels,Correspondances_NAF.xlsx
+NAF2025,2014Y,Fabrication d’autres produits chimiques organiques de base,Correspondances_NAF.xlsx
+NAF2025,2012Y,Fabrication de colorants et de pigments,Correspondances_NAF.xlsx
+NAF2025,2013Y,Fabrication d’autres produits chimiques inorganiques de base,Correspondances_NAF.xlsx
+NAF2025,2051Y,Fabrication de biocarburants liquides,Correspondances_NAF.xlsx
+NAF2025,2015Y,Fabrication de produits azotés et d’engrais,Correspondances_NAF.xlsx
+NAF2025,2016Y,Fabrication de matières plastiques de base,Correspondances_NAF.xlsx
+NAF2025,2017Y,Fabrication de caoutchouc synthétique,Correspondances_NAF.xlsx
+NAF2025,2020Y,"Fabrication de pesticides, de désinfectants et d’autres produits agrochimiques",Correspondances_NAF.xlsx
+NAF2025,2030Y,"Fabrication de peintures, vernis, encres et mastics",Correspondances_NAF.xlsx
+NAF2025,2041Y,"Fabrication de savons, détergents et produits d’entretien",Correspondances_NAF.xlsx
+NAF2025,2042Y,Fabrication de parfums et de produits pour la toilette,Correspondances_NAF.xlsx
+NAF2025,2059Y,Fabrication d’autres produits chimiques n.c.a.,Correspondances_NAF.xlsx
+NAF2025,2060Y,Fabrication de fibres artificielles ou synthétiques,Correspondances_NAF.xlsx
+NAF2025,2110Y,Fabrication de produits pharmaceutiques de base,Correspondances_NAF.xlsx
+NAF2025,2120Y,Fabrication de préparations pharmaceutiques,Correspondances_NAF.xlsx
+NAF2025,2211Y,Fabrication et rechapage de pneus en caoutchouc et fabrication de chambres à air,Correspondances_NAF.xlsx
+NAF2025,2212Y,Fabrication d’autres articles en caoutchouc,Correspondances_NAF.xlsx
+NAF2025,2221Y,"Fabrication de plaques, feuilles, tubes et profilés en matières plastiques",Correspondances_NAF.xlsx
+NAF2025,2225Y,Façonnage et finition de produits en matières plastiques,Correspondances_NAF.xlsx
+NAF2025,2222Y,Fabrication d’emballages en matières plastiques,Correspondances_NAF.xlsx
+NAF2025,2223Y,Fabrication de portes et fenêtres en matières plastiques,Correspondances_NAF.xlsx
+NAF2025,2224Y,Fabrication d’éléments en matières plastiques pour la construction,Correspondances_NAF.xlsx
+NAF2025,2366Y,"Fabrication d’autres ouvrages en béton, en ciment ou en plâtre",Correspondances_NAF.xlsx
+NAF2025,2226Y,Fabrication d’autres articles en matières plastiques,Correspondances_NAF.xlsx
+NAF2025,2311Y,Fabrication de verre plat,Correspondances_NAF.xlsx
+NAF2025,2312Y,Façonnage et transformation du verre plat,Correspondances_NAF.xlsx
+NAF2025,2932Y,Fabrication d’autres équipements automobiles,Correspondances_NAF.xlsx
+NAF2025,2313Y,Fabrication de verre creux,Correspondances_NAF.xlsx
+NAF2025,2314Y,Fabrication de fibres de verre,Correspondances_NAF.xlsx
+NAF2025,2315Y,"Fabrication et façonnage d’autres articles en verre, y compris verre technique",Correspondances_NAF.xlsx
+NAF2025,2320Y,Fabrication de produits réfractaires,Correspondances_NAF.xlsx
+NAF2025,2331Y,Fabrication de carreaux en céramique,Correspondances_NAF.xlsx
+NAF2025,2332Y,"Fabrication de briques, tuiles et produits de construction, en terre cuite",Correspondances_NAF.xlsx
+NAF2025,2341Y,Fabrication d’articles céramiques à usage domestique ou ornemental,Correspondances_NAF.xlsx
+NAF2025,2342Y,Fabrication d’appareils sanitaires en céramique,Correspondances_NAF.xlsx
+NAF2025,3100H,Fabrication de meubles de cuisine et salle de bain,Correspondances_NAF.xlsx
+NAF2025,2343Y,Fabrication d’isolateurs et pièces isolantes en céramique,Correspondances_NAF.xlsx
+NAF2025,2344Y,Fabrication d’autres produits céramiques à usage technique,Correspondances_NAF.xlsx
+NAF2025,2345Y,Fabrication d’autres produits céramiques,Correspondances_NAF.xlsx
+NAF2025,2351Y,Fabrication de ciment,Correspondances_NAF.xlsx
+NAF2025,2352Y,Fabrication de chaux et plâtre,Correspondances_NAF.xlsx
+NAF2025,2361Y,Fabrication d’éléments en béton pour la construction,Correspondances_NAF.xlsx
+NAF2025,2362Y,Fabrication d’éléments en plâtre pour la construction,Correspondances_NAF.xlsx
+NAF2025,2363Y,Fabrication de béton prêt à l’emploi,Correspondances_NAF.xlsx
+NAF2025,2364Y,Fabrication de mortiers et de bétons secs,Correspondances_NAF.xlsx
+NAF2025,2365Y,Fabrication d’ouvrages en fibre-ciment,Correspondances_NAF.xlsx
+NAF2025,3100G,Fabrication de meubles à destination de professionnels,Correspondances_NAF.xlsx
+NAF2025,3100J,"Fabrication d'autres meubles domestiques, de sommiers et de matelas",Correspondances_NAF.xlsx
+NAF2025,2370Y,"Taille, façonnage et finissage de pierres",Correspondances_NAF.xlsx
+NAF2025,2391Y,Fabrication de produits abrasifs,Correspondances_NAF.xlsx
+NAF2025,2410Y,Sidérurgie,Correspondances_NAF.xlsx
+NAF2025,2420Y,"Fabrication de tubes, tuyaux, profilés creux et accessoires correspondants en acier",Correspondances_NAF.xlsx
+NAF2025,2431Y,Étirage à froid de barres,Correspondances_NAF.xlsx
+NAF2025,2432Y,Laminage à froid de feuillards,Correspondances_NAF.xlsx
+NAF2025,2433Y,Profilage à froid par formage ou pliage,Correspondances_NAF.xlsx
+NAF2025,2434Y,Tréfilage à froid,Correspondances_NAF.xlsx
+NAF2025,2441Y,Production de métaux précieux,Correspondances_NAF.xlsx
+NAF2025,2442Y,Métallurgie de l’aluminium,Correspondances_NAF.xlsx
+NAF2025,2443Y,"Métallurgie du plomb, du zinc ou de l’étain",Correspondances_NAF.xlsx
+NAF2025,2444Y,Métallurgie du cuivre,Correspondances_NAF.xlsx
+NAF2025,2445Y,Métallurgie des autres métaux non ferreux,Correspondances_NAF.xlsx
+NAF2025,3821Y,Récupération de matériaux,Correspondances_NAF.xlsx
+NAF2025,2446Y,Élaboration et transformation de matières nucléaires,Correspondances_NAF.xlsx
+NAF2025,2451Y,Fonderie de fonte,Correspondances_NAF.xlsx
+NAF2025,2452Y,Fonderie d’acier,Correspondances_NAF.xlsx
+NAF2025,2453Y,Fonderie de métaux légers,Correspondances_NAF.xlsx
+NAF2025,2454Y,Fonderie d’autres métaux non ferreux,Correspondances_NAF.xlsx
+NAF2025,2511Y,Fabrication de structures métalliques et de parties de structures,Correspondances_NAF.xlsx
+NAF2025,2512Y,Fabrication de portes et fenêtres en métal,Correspondances_NAF.xlsx
+NAF2025,2521Y,Fabrication de radiateurs et de chaudières pour le chauffage central,Correspondances_NAF.xlsx
+NAF2025,2821Y,Fabrication de fours et brûleurs et d’équipements fixes de chauffage domestique,Correspondances_NAF.xlsx
+NAF2025,2522Y,"Fabrication d’autres réservoirs, citernes et conteneurs métalliques",Correspondances_NAF.xlsx
+NAF2025,2530Y,Fabrication d’armes et de munitions,Correspondances_NAF.xlsx
+NAF2025,2540Y,Forgeage et façonnage de métal ; métallurgie des poudres,Correspondances_NAF.xlsx
+NAF2025,2551Y,Revêtement des métaux,Correspondances_NAF.xlsx
+NAF2025,2552Y,Traitement thermique des métaux,Correspondances_NAF.xlsx
+NAF2025,2553Y,Usinage des métaux,Correspondances_NAF.xlsx
+NAF2025,2561Y,Fabrication de coutellerie,Correspondances_NAF.xlsx
+NAF2025,2562Y,Fabrication de serrures et de ferrures,Correspondances_NAF.xlsx
+NAF2025,2563Y,Fabrication d’outillage,Correspondances_NAF.xlsx
+NAF2025,2591Y,Fabrication de fûts et emballages métalliques similaires,Correspondances_NAF.xlsx
+NAF2025,2592Y,Fabrication d’emballages métalliques légers,Correspondances_NAF.xlsx
+NAF2025,2593Y,"Fabrication d’articles en fils métalliques, de chaînes et de ressorts",Correspondances_NAF.xlsx
+NAF2025,2594Y,Fabrication de vis et de boulons,Correspondances_NAF.xlsx
+NAF2025,2599Y,Fabrication d’autres produits métalliques n.c.a.,Correspondances_NAF.xlsx
+NAF2025,2611Y,Fabrication de composants électroniques,Correspondances_NAF.xlsx
+NAF2025,2612Y,Fabrication de cartes électroniques assemblées,Correspondances_NAF.xlsx
+NAF2025,2620Y,Fabrication d’ordinateurs et d’équipements périphériques,Correspondances_NAF.xlsx
+NAF2025,2640Y,Fabrication de produits électroniques grand public,Correspondances_NAF.xlsx
+NAF2025,2630Y,Fabrication d’équipements de communication,Correspondances_NAF.xlsx
+NAF2025,2651Y,"Fabrication d’instruments et d’appareils de mesure, d’essai et de navigation",Correspondances_NAF.xlsx
+NAF2025,2652Y,Horlogerie,Correspondances_NAF.xlsx
+NAF2025,2660Y,"Fabrication d’équipements d’irradiation médicale, d’équipements électromédicaux et électrothérapeutiques",Correspondances_NAF.xlsx
+NAF2025,2670Y,Fabrication de matériels optique et photographique et de supports magnétiques et optiques,Correspondances_NAF.xlsx
+NAF2025,2711Y,"Fabrication de moteurs, génératrices et transformateurs électriques",Correspondances_NAF.xlsx
+NAF2025,2910Y,Construction de véhicules automobiles,Correspondances_NAF.xlsx
+NAF2025,2712Y,Fabrication de matériel de distribution et de commande électrique,Correspondances_NAF.xlsx
+NAF2025,2790Y,Fabrication d’autres matériels électriques,Correspondances_NAF.xlsx
+NAF2025,2720Y,Fabrication de piles et d’accumulateurs électriques,Correspondances_NAF.xlsx
+NAF2025,2731Y,Fabrication de câbles de fibres optiques,Correspondances_NAF.xlsx
+NAF2025,2732Y,Fabrication d’autres fils et câbles électroniques ou électriques,Correspondances_NAF.xlsx
+NAF2025,2733Y,Fabrication de matériel d’installation électrique,Correspondances_NAF.xlsx
+NAF2025,2740Y,Fabrication d’appareils d’éclairage,Correspondances_NAF.xlsx
+NAF2025,2751Y,Fabrication d’appareils électroménagers,Correspondances_NAF.xlsx
+NAF2025,2752Y,Fabrication d’appareils ménagers non électriques,Correspondances_NAF.xlsx
+NAF2025,2931Y,Fabrication d’équipements électriques et électroniques automobiles,Correspondances_NAF.xlsx
+NAF2025,3299Y,Autres activités manufacturières n.c.a.,Correspondances_NAF.xlsx
+NAF2025,2811Y,"Fabrication de moteurs et turbines, à l’exception des moteurs d’avions et de véhicules",Correspondances_NAF.xlsx
+NAF2025,3091Y,Fabrication de motocycles,Correspondances_NAF.xlsx
+NAF2025,2812Y,Fabrication d’équipements de transmission de puissance hydrauliques et pneumatiques,Correspondances_NAF.xlsx
+NAF2025,2813G,Fabrication d'autres pompes,Correspondances_NAF.xlsx
+NAF2025,2813H,Fabrication d'autres compresseurs,Correspondances_NAF.xlsx
+NAF2025,2814Y,Fabrication d’autres articles de robinetterie,Correspondances_NAF.xlsx
+NAF2025,2815Y,Fabrication de roulements et de transmissions mécaniques,Correspondances_NAF.xlsx
+NAF2025,2825Y,Fabrication d’équipements aérauliques et frigorifiques industriels,Correspondances_NAF.xlsx
+NAF2025,2822Y,Fabrication de matériel de levage et de manutention,Correspondances_NAF.xlsx
+NAF2025,2823Y,Fabrication de machines et d’équipements de bureau (à l’exception des ordinateurs et équipements périphériques),Correspondances_NAF.xlsx
+NAF2025,2824Y,Fabrication d’outillage portatif à moteur incorporé,Correspondances_NAF.xlsx
+NAF2025,2829Y,Fabrication de machines diverses d’usage général,Correspondances_NAF.xlsx
+NAF2025,2893Y,Fabrication de machines pour l’industrie agro-alimentaire,Correspondances_NAF.xlsx
+NAF2025,2830Y,Fabrication de machines agricoles et forestières,Correspondances_NAF.xlsx
+NAF2025,2841Y,Fabrication de machines-outils pour le formage et le travail des métaux,Correspondances_NAF.xlsx
+NAF2025,2897Y,Fabrication de machines de fabrication additive,Correspondances_NAF.xlsx
+NAF2025,2842Y,Fabrication d’autres machines-outils,Correspondances_NAF.xlsx
+NAF2025,2891Y,Fabrication de machines pour la métallurgie,Correspondances_NAF.xlsx
+NAF2025,2892Y,Fabrication de machines pour l’extraction ou la construction,Correspondances_NAF.xlsx
+NAF2025,2894Y,Fabrication de machines pour les industries textiles et du cuir,Correspondances_NAF.xlsx
+NAF2025,2895Y,Fabrication de machines pour les industries du papier et du carton,Correspondances_NAF.xlsx
+NAF2025,2896Y,Fabrication de machines pour le travail du caoutchouc ou des plastiques,Correspondances_NAF.xlsx
+NAF2025,2899Y,Fabrication d’autres machines d’usage spécifique n.c.a.,Correspondances_NAF.xlsx
+NAF2025,2920Y,Fabrication de carrosseries de véhicules automobiles ; fabrication de remorques et de semi-remorques,Correspondances_NAF.xlsx
+NAF2025,3011Y,Construction de navires et de structures flottantes civiles,Correspondances_NAF.xlsx
+NAF2025,3013Y,Construction de bateaux et navires militaires,Correspondances_NAF.xlsx
+NAF2025,3012Y,Construction de bateaux de plaisance,Correspondances_NAF.xlsx
+NAF2025,3020Y,Construction de locomotives et d’autre matériel ferroviaire roulant,Correspondances_NAF.xlsx
+NAF2025,3031Y,Construction aéronautique et spatiale civile,Correspondances_NAF.xlsx
+NAF2025,3032Y,Construction aéronautique et spatiale militaire,Correspondances_NAF.xlsx
+NAF2025,3040Y,Construction de véhicules militaires de combat,Correspondances_NAF.xlsx
+NAF2025,3092Y,Fabrication de bicyclettes et de véhicules pour invalides,Correspondances_NAF.xlsx
+NAF2025,3099Y,Fabrication d’autres équipements de transport n.c.a.,Correspondances_NAF.xlsx
+NAF2025,3211Y,Frappe de monnaie,Correspondances_NAF.xlsx
+NAF2025,3212Y,Fabrication d’articles de joaillerie et bijouterie,Correspondances_NAF.xlsx
+NAF2025,3213Y,Fabrication d’articles de bijouterie fantaisie et articles similaires,Correspondances_NAF.xlsx
+NAF2025,3220Y,Fabrication d’instruments de musique,Correspondances_NAF.xlsx
+NAF2025,3230Y,Fabrication d’articles de sport,Correspondances_NAF.xlsx
+NAF2025,3240Y,Fabrication de jeux et jouets,Correspondances_NAF.xlsx
+NAF2025,3250Y,Fabrication d’instruments et de fournitures à usage médical et dentaire,Correspondances_NAF.xlsx
+NAF2025,3291Y,Fabrication d’articles de brosserie,Correspondances_NAF.xlsx
+NAF2025,3311Y,Réparation et entretien d’ouvrages en métaux,Correspondances_NAF.xlsx
+NAF2025,3317Y,Réparation et entretien d’autres équipements de transport civils,Correspondances_NAF.xlsx
+NAF2025,3318H,"Réparation et entretien de véhicules de combat, de navires et de bateaux militaires",Correspondances_NAF.xlsx
+NAF2025,3312Y,Réparation et entretien de machines,Correspondances_NAF.xlsx
+NAF2025,3315Y,Réparation et entretien de bateaux et navires civils,Correspondances_NAF.xlsx
+NAF2025,3318G,Réparation et entretien d’aéronefs et d’engins spatiaux militaires,Correspondances_NAF.xlsx
+NAF2025,3313Y,Réparation et entretien de matériels électroniques et optiques,Correspondances_NAF.xlsx
+NAF2025,3314Y,Réparation et entretien d’équipements électriques,Correspondances_NAF.xlsx
+NAF2025,3316Y,Réparation et entretien d’aéronefs et d’engins spatiaux civils,Correspondances_NAF.xlsx
+NAF2025,3319Y,Réparation et entretien d’autres équipements,Correspondances_NAF.xlsx
+NAF2025,9130Y,"Conservation, restauration et autres activités de soutien pour la préservation du patrimoine culturel",Correspondances_NAF.xlsx
+NAF2025,3320Y,Installation de machines et d’équipements industriels,Correspondances_NAF.xlsx
+NAF2025,3511Y,Production d’électricité à partir de sources non renouvelables,Correspondances_NAF.xlsx
+NAF2025,3512Y,Production d’électricité à partir de sources renouvelables,Correspondances_NAF.xlsx
+NAF2025,3516Y,Stockage de l’électricité,Correspondances_NAF.xlsx
+NAF2025,3513Y,Transport d’électricité,Correspondances_NAF.xlsx
+NAF2025,3514Y,Distribution d’électricité,Correspondances_NAF.xlsx
+NAF2025,3515G,Exploitation d'installations de recharge pour véhicules électriques,Correspondances_NAF.xlsx
+NAF2025,3515H,Autre commerce d’électricité,Correspondances_NAF.xlsx
+NAF2025,3540Y,Activités des courtiers et agents pour l’électricité et le gaz naturel,Correspondances_NAF.xlsx
+NAF2025,3521Y,Production de gaz,Correspondances_NAF.xlsx
+NAF2025,3522Y,Distribution de combustibles gazeux par conduites,Correspondances_NAF.xlsx
+NAF2025,3523Y,Commerce de combustibles gazeux par conduites,Correspondances_NAF.xlsx
+NAF2025,3530Y,Production et distribution de vapeur et d’air conditionné,Correspondances_NAF.xlsx
+NAF2025,3600Y,"Captage, traitement et distribution d’eau",Correspondances_NAF.xlsx
+NAF2025,3700Y,Collecte et traitement des eaux usées,Correspondances_NAF.xlsx
+NAF2025,3811Y,Collecte des déchets non dangereux,Correspondances_NAF.xlsx
+NAF2025,3812Y,Collecte des déchets dangereux,Correspondances_NAF.xlsx
+NAF2025,3822Y,Valorisation énergétique,Correspondances_NAF.xlsx
+NAF2025,3823Y,Autre valorisation des déchets,Correspondances_NAF.xlsx
+NAF2025,3831Y,Incinération sans récupération d’énergie,Correspondances_NAF.xlsx
+NAF2025,3832Y,Mise en décharge ou stockage permanent,Correspondances_NAF.xlsx
+NAF2025,3833Y,Autre élimination des déchets,Correspondances_NAF.xlsx
+NAF2025,3900Y,Activités de dépollution et autres activités de service de gestion des déchets,Correspondances_NAF.xlsx
+NAF2025,6812Y,Promotion immobilière,Correspondances_NAF.xlsx
+NAF2025,6832G,Activités des unités non productives support de patrimoine immobilier,Correspondances_NAF.xlsx
+NAF2025,4100G,Construction de maisons individuelles,Correspondances_NAF.xlsx
+NAF2025,4399H,Tous les autres travaux de construction spécialisés n.c.a.,Correspondances_NAF.xlsx
+NAF2025,4100H,Construction d'autres bâtiments,Correspondances_NAF.xlsx
+NAF2025,4211Y,Construction de routes et autoroutes,Correspondances_NAF.xlsx
+NAF2025,4350Y,Travaux de construction spécialisés en génie civil,Correspondances_NAF.xlsx
+NAF2025,4212Y,Construction de voies ferrées de surface et souterraines,Correspondances_NAF.xlsx
+NAF2025,4213G,Construction de ponts et de viaducs,Correspondances_NAF.xlsx
+NAF2025,4213H,Construction de tunnels,Correspondances_NAF.xlsx
+NAF2025,4221Y,Construction de réseaux pour fluides,Correspondances_NAF.xlsx
+NAF2025,4222Y,Construction de réseaux électriques et de télécommunications,Correspondances_NAF.xlsx
+NAF2025,4291Y,Construction d’ouvrages maritimes et fluviaux,Correspondances_NAF.xlsx
+NAF2025,4299Y,Construction d’autres ouvrages de génie civil n.c.a.,Correspondances_NAF.xlsx
+NAF2025,4311Y,Démolition,Correspondances_NAF.xlsx
+NAF2025,4312G,Travaux de terrassement courants et travaux préparatoires,Correspondances_NAF.xlsx
+NAF2025,4312H,Travaux de terrassement spécialisés ou de grande masse,Correspondances_NAF.xlsx
+NAF2025,4313Y,Forages et sondages,Correspondances_NAF.xlsx
+NAF2025,4321G,Travaux d'installation électrique dans tous locaux,Correspondances_NAF.xlsx
+NAF2025,4321H,Travaux d'installation électrique sur la voie,Correspondances_NAF.xlsx
+NAF2025,4322G,Travaux d'installation d'eau et de gaz en tous locaux,Correspondances_NAF.xlsx
+NAF2025,4322H,Travaux d'installation d'équipements thermiques et de climatisation,Correspondances_NAF.xlsx
+NAF2025,4323Y,Mise en place de l’isolation,Correspondances_NAF.xlsx
+NAF2025,4324Y,Autres travaux d’installation,Correspondances_NAF.xlsx
+NAF2025,4331Y,Travaux de plâtrerie,Correspondances_NAF.xlsx
+NAF2025,4332G,Travaux de menuiserie bois et PVC,Correspondances_NAF.xlsx
+NAF2025,4332H,Travaux de menuiserie métallique,Correspondances_NAF.xlsx
+NAF2025,4333Y,Travaux de revêtement des sols et des murs,Correspondances_NAF.xlsx
+NAF2025,4334G,Travaux de peinture,Correspondances_NAF.xlsx
+NAF2025,4334H,Travaux de vitrerie,Correspondances_NAF.xlsx
+NAF2025,4335Y,Autres travaux de finition,Correspondances_NAF.xlsx
+NAF2025,8122Y,Autres activités de nettoyage des bâtiments et nettoyage industriel,Correspondances_NAF.xlsx
+NAF2025,4341G,Travaux de charpente,Correspondances_NAF.xlsx
+NAF2025,4341H,Travaux de couverture par éléments,Correspondances_NAF.xlsx
+NAF2025,4341J,Travaux d'étanchéification pour la toiture,Correspondances_NAF.xlsx
+NAF2025,4342J,Autres travaux de construction spécialisés dans la construction de bâtiments n.c.a.,Correspondances_NAF.xlsx
+NAF2025,4342G,"Travaux de montage d’éléments de construction préfabriqués pour bâtiments, en acier",Correspondances_NAF.xlsx
+NAF2025,4391Y,Travaux de maçonnerie et de pose de briques,Correspondances_NAF.xlsx
+NAF2025,4342H,"Travaux de montage d’éléments de construction préfabriqués pour bâtiments, en bois",Correspondances_NAF.xlsx
+NAF2025,4399G,Location avec opérateur d’équipement de construction,Correspondances_NAF.xlsx
+NAF2025,4618Y,Activités d’intermédiaire spécialisé dans le commerce de gros d’autres produits spécifiques,Correspondances_NAF.xlsx
+NAF2025,4671G,"Commerce de gros de véhicules automobiles légers (moins de 3,5 tonnes)",Correspondances_NAF.xlsx
+NAF2025,4781Y,Commerce de détail de véhicules automobiles,Correspondances_NAF.xlsx
+NAF2025,4792G,Activités de service d’intermédiation pour le commerce de détail de véhicules automobiles,Correspondances_NAF.xlsx
+NAF2025,4671H,Commerce de gros d’autres véhicules automobiles,Correspondances_NAF.xlsx
+NAF2025,9531G,"Réparation et entretien de véhicules automobiles légers (moins de 3,5 tonnes)",Correspondances_NAF.xlsx
+NAF2025,9540Y,"Activités de service d’intermédiation pour la réparation et l’entretien d’ordinateurs, de biens personnels et domestiques et d’automobiles et motocycles",Correspondances_NAF.xlsx
+NAF2025,9531H,Réparation et entretien d'autres véhicules automobiles,Correspondances_NAF.xlsx
+NAF2025,4672Y,Commerce de gros de pièces et accessoires de véhicules automobiles,Correspondances_NAF.xlsx
+NAF2025,4782Y,Commerce de détail de pièces et accessoires de véhicules automobiles,Correspondances_NAF.xlsx
+NAF2025,4649Y,Commerce de gros d’autres biens domestiques,Correspondances_NAF.xlsx
+NAF2025,4673Y,Commerce de gros de motocycles et de pièces et accessoires pour motocycles,Correspondances_NAF.xlsx
+NAF2025,4763Y,Commerce de détail d’articles de sport,Correspondances_NAF.xlsx
+NAF2025,4783Y,Commerce de détail de motocycles et de pièces et accessoires de motocycles,Correspondances_NAF.xlsx
+NAF2025,9529G,Réparation et entretien de cycles et autres engins de la mobilité douce,Correspondances_NAF.xlsx
+NAF2025,9532Y,Réparation et entretien de motocycles,Correspondances_NAF.xlsx
+NAF2025,4611Y,"Activités d’intermédiaire du commerce de gros en matières premières agricoles, animaux vivants, matières premières textiles et produits semi-finis",Correspondances_NAF.xlsx
+NAF2025,4612Y,"Activités d’intermédiaire du commerce de gros en combustibles, minerais, métaux et produits chimiques",Correspondances_NAF.xlsx
+NAF2025,4613Y,Activités d’intermédiaire du commerce de gros en bois et matériaux de construction,Correspondances_NAF.xlsx
+NAF2025,4614Y,"Activités d’intermédiaire du commerce de gros en machines, équipements industriels, navires et avions",Correspondances_NAF.xlsx
+NAF2025,4615Y,"Activités d’intermédiaire du commerce de gros en meubles, biens domestiques et quincaillerie",Correspondances_NAF.xlsx
+NAF2025,4616Y,"Activités d’intermédiaire du commerce de gros en textiles, habillement, fourrures, chaussures et articles en cuir",Correspondances_NAF.xlsx
+NAF2025,4617G,Activités d’intermédiation des centrales d’achat alimentaires,Correspondances_NAF.xlsx
+NAF2025,4617H,"Autres activités d'intermédiaire du commerce de gros en denrées, boissons et tabac",Correspondances_NAF.xlsx
+NAF2025,4619G,Activités d’intermédiation des centrales d’achat non spécialisées,Correspondances_NAF.xlsx
+NAF2025,4619H,Autres activités d'intermédiaire non spécialisé du commerce de gros,Correspondances_NAF.xlsx
+NAF2025,4621Y,"Commerce de gros de céréales, de tabac non manufacturé, de semences et d’aliments pour animaux",Correspondances_NAF.xlsx
+NAF2025,4622Y,Commerce de gros de fleurs et de plantes,Correspondances_NAF.xlsx
+NAF2025,4623Y,Commerce de gros d’animaux vivants,Correspondances_NAF.xlsx
+NAF2025,4624Y,Commerce de gros de cuirs et de peaux,Correspondances_NAF.xlsx
+NAF2025,4631Y,Commerce de gros de fruits et légumes,Correspondances_NAF.xlsx
+NAF2025,4632G,Commerce de gros de viandes et de produits à base de viande,Correspondances_NAF.xlsx
+NAF2025,4633Y,"Commerce de gros de produits laitiers, œufs, huiles et matières grasses comestibles",Correspondances_NAF.xlsx
+NAF2025,4634Y,Commerce de gros de boissons,Correspondances_NAF.xlsx
+NAF2025,4635Y,Commerce de gros de produits à base de tabac,Correspondances_NAF.xlsx
+NAF2025,4636Y,"Commerce de gros de sucre, chocolat et confiserie",Correspondances_NAF.xlsx
+NAF2025,4637Y,"Commerce de gros de café, thé, cacao et épices",Correspondances_NAF.xlsx
+NAF2025,4632H,"Commerce de gros de poissons, crustacés et mollusques et de produits à base de poisson",Correspondances_NAF.xlsx
+NAF2025,4638Y,Commerce de gros d’autres denrées alimentaires,Correspondances_NAF.xlsx
+NAF2025,4639Y,"Commerce de gros non spécialisé de denrées, boissons et tabac",Correspondances_NAF.xlsx
+NAF2025,4641Y,Commerce de gros de textiles,Correspondances_NAF.xlsx
+NAF2025,4642Y,Commerce de gros d’habillement et de chaussures,Correspondances_NAF.xlsx
+NAF2025,4643G,Commerce de gros d’appareils de génie climatique,Correspondances_NAF.xlsx
+NAF2025,4643H,Commerce de gros d’autres appareils électroménagers,Correspondances_NAF.xlsx
+NAF2025,4664G,Commerce de gros d’autre matériel électrique,Correspondances_NAF.xlsx
+NAF2025,4644Y,"Commerce de gros de vaisselle, verrerie et produits d’entretien",Correspondances_NAF.xlsx
+NAF2025,4645Y,Commerce de gros de parfumerie et de produits de beauté,Correspondances_NAF.xlsx
+NAF2025,4646Y,Commerce de gros de produits pharmaceutiques et médicaux,Correspondances_NAF.xlsx
+NAF2025,4647Y,"Commerce de gros de meubles à usage domestique, de bureau et de magasin, de tapis et d’appareils d’éclairage",Correspondances_NAF.xlsx
+NAF2025,4648Y,Commerce de gros d’articles d’horlogerie et de bijouterie,Correspondances_NAF.xlsx
+NAF2025,4650Y,Commerce de gros d’équipements de l’information et de la communication,Correspondances_NAF.xlsx
+NAF2025,4661Y,Commerce de gros de matériel agricole,Correspondances_NAF.xlsx
+NAF2025,4662Y,Commerce de gros de machines-outils,Correspondances_NAF.xlsx
+NAF2025,4663Y,"Commerce de gros de machines pour l’extraction, la construction et le génie civil",Correspondances_NAF.xlsx
+NAF2025,4664J,Commerce de gros d’autres machines et équipements pour l’industrie et le transport,Correspondances_NAF.xlsx
+NAF2025,4664H,Commerce de gros de matériels de manutention et de levage,Correspondances_NAF.xlsx
+NAF2025,4664K,Commerce de gros d’autres machines et équipements pour le commerce et les services,Correspondances_NAF.xlsx
+NAF2025,4681Y,"Commerce de gros de combustibles solides, liquides et gazeux et de produits annexes",Correspondances_NAF.xlsx
+NAF2025,4682Y,Commerce de gros de minerais et de métaux,Correspondances_NAF.xlsx
+NAF2025,4683G,Commerce de gros de bois et matériaux de construction,Correspondances_NAF.xlsx
+NAF2025,4683H,Commerce de gros d’appareils sanitaires,Correspondances_NAF.xlsx
+NAF2025,4683J,Commerce de gros de matériaux de décoration,Correspondances_NAF.xlsx
+NAF2025,4684G,Commerce de gros de quincaillerie et de matériel de bricolage,Correspondances_NAF.xlsx
+NAF2025,4684H,Commerce de gros de fournitures pour plomberie et chauffage,Correspondances_NAF.xlsx
+NAF2025,4685Y,Commerce de gros de produits chimiques,Correspondances_NAF.xlsx
+NAF2025,4686Y,Commerce de gros d’autres produits intermédiaires,Correspondances_NAF.xlsx
+NAF2025,4687Y,Commerce de gros de déchets et débris,Correspondances_NAF.xlsx
+NAF2025,4690Y,Commerce de gros non spécialisé,Correspondances_NAF.xlsx
+NAF2025,4711H,Commerce de détail non spécialisé à prédominance alimentaire en magasin de 120 à 400 m² (supérette),Correspondances_NAF.xlsx
+NAF2025,4711J,Commerce de détail non spécialisé à prédominance alimentaire en magasin de 400 à 2500 m² (supermarché),Correspondances_NAF.xlsx
+NAF2025,4711K,Commerce de détail non spécialisé à prédominance alimentaire en magasin de plus de 2500 m² (hypermarché),Correspondances_NAF.xlsx
+NAF2025,4791Y,Activités de service d’intermédiation pour le commerce de détail non spécialisé,Correspondances_NAF.xlsx
+NAF2025,4711G,Commerce de détail non spécialisé à prédominance alimentaire en magasin de moins de 120 m²,Correspondances_NAF.xlsx
+NAF2025,4712G,Autre commerce de détail non spécialisé en magasin de plus de 2500 m² (grand magasin),Correspondances_NAF.xlsx
+NAF2025,4712H,Autre commerce de détail non spécialisé en magasin de moins de 2500 m² ou hors magasin,Correspondances_NAF.xlsx
+NAF2025,4721Y,Commerce de détail de fruits et légumes,Correspondances_NAF.xlsx
+NAF2025,4792J,Activités de service d'intermédiation pour le commerce de détail spécialisé d’autres biens,Correspondances_NAF.xlsx
+NAF2025,4722Y,Commerce de détail de viande et de produits à base de viande,Correspondances_NAF.xlsx
+NAF2025,4723Y,"Commerce de détail de poisson, de crustacés et de mollusques",Correspondances_NAF.xlsx
+NAF2025,4725Y,Commerce de détail de boissons,Correspondances_NAF.xlsx
+NAF2025,4726Y,Commerce de détail de produits à base de tabac,Correspondances_NAF.xlsx
+NAF2025,4792H,Activités de service d’intermédiation pour le commerce de détail de journaux et de produits à base de tabac,Correspondances_NAF.xlsx
+NAF2025,4727G,Commerce de détail de produits laitiers et d'œufs,Correspondances_NAF.xlsx
+NAF2025,4727H,Commerce de détail spécialisé d’autres produits d’épicerie et d’autres produits alimentaires n.c.a.,Correspondances_NAF.xlsx
+NAF2025,4730Y,Commerce de détail de carburants,Correspondances_NAF.xlsx
+NAF2025,4740Y,Commerce de détail d’équipements de l’information et de la communication,Correspondances_NAF.xlsx
+NAF2025,4751Y,Commerce de détail de textiles,Correspondances_NAF.xlsx
+NAF2025,4752G,"Commerce de détail de quincaillerie, de matériaux de construction et de bricolage, de peinture et de verre en magasin de moins de 400 m²",Correspondances_NAF.xlsx
+NAF2025,4753Y,"Commerce de détail de tapis, moquettes et revêtements de murs et de sols",Correspondances_NAF.xlsx
+NAF2025,4752H,"Commerce de détail de quincaillerie, de matériaux de construction et de bricolage, de peinture et de verre en magasin de plus de 400 m² ou hors magasin",Correspondances_NAF.xlsx
+NAF2025,4754Y,Commerce de détail d’appareils électroménagers,Correspondances_NAF.xlsx
+NAF2025,4755G,Commerce de détail de meubles,Correspondances_NAF.xlsx
+NAF2025,4755H,"Commerce de détail d'appareils d’éclairage, de vaisselle et d’autres équipements du foyer",Correspondances_NAF.xlsx
+NAF2025,4769Y,Commerce de détail de biens culturels et de loisirs n.c.a.,Correspondances_NAF.xlsx
+NAF2025,4761Y,Commerce de détail de livres,Correspondances_NAF.xlsx
+NAF2025,4762Y,Commerce de détail de journaux et autres publications périodiques et de papeterie,Correspondances_NAF.xlsx
+NAF2025,4764Y,Commerce de détail de jeux et jouets,Correspondances_NAF.xlsx
+NAF2025,4771Y,Commerce de détail d’habillement,Correspondances_NAF.xlsx
+NAF2025,4772G,Commerce de détail de chaussures,Correspondances_NAF.xlsx
+NAF2025,4772H,Commerce de détail de maroquinerie et d'articles de voyage,Correspondances_NAF.xlsx
+NAF2025,4773Y,Commerce de détail de produits pharmaceutiques,Correspondances_NAF.xlsx
+NAF2025,4774H,Commerce de détail d’autres articles médicaux et orthopédiques,Correspondances_NAF.xlsx
+NAF2025,4775Y,Commerce de détail de parfumerie et de produits de beauté,Correspondances_NAF.xlsx
+NAF2025,4776Y,"Commerce de détail de fleurs, plantes, engrais, animaux de compagnie et aliments pour ces animaux",Correspondances_NAF.xlsx
+NAF2025,4777Y,Commerce de détail d’articles d’horlogerie et de bijouterie,Correspondances_NAF.xlsx
+NAF2025,4774G,Commerce de détail d'optique,Correspondances_NAF.xlsx
+NAF2025,4778G,Commerce de détail de charbons et combustibles,Correspondances_NAF.xlsx
+NAF2025,4778H,Commerce de détail spécialisé d’autres biens neufs n.c.a.,Correspondances_NAF.xlsx
+NAF2025,4779G,Commerce de détail d’antiquités et livres anciens,Correspondances_NAF.xlsx
+NAF2025,4779H,Commerce de détail d’autres biens d’occasion,Correspondances_NAF.xlsx
+NAF2025,4711L,Commerce de détail non spécialisé à prédominance alimentaire hors magasin,Correspondances_NAF.xlsx
+NAF2025,4911Y,Transport ferroviaire lourd de voyageurs,Correspondances_NAF.xlsx
+NAF2025,4912Y,Autre transport ferroviaire de voyageurs,Correspondances_NAF.xlsx
+NAF2025,4920Y,Transport ferroviaire de fret,Correspondances_NAF.xlsx
+NAF2025,4931G,Transport régulier urbain et suburbain de voyageurs par route,Correspondances_NAF.xlsx
+NAF2025,4934Y,Transport de voyageurs par téléphériques et remontées mécaniques,Correspondances_NAF.xlsx
+NAF2025,4933G,Transport de personnes par taxi,Correspondances_NAF.xlsx
+NAF2025,4933H,Autre transport de personnes sur demande par véhicule avec chauffeur,Correspondances_NAF.xlsx
+NAF2025,5232Y,Activités de service d’intermédiation pour le transport de passagers,Correspondances_NAF.xlsx
+NAF2025,4931H,Autre transport régulier de voyageurs par route,Correspondances_NAF.xlsx
+NAF2025,4932Y,Transport non régulier de voyageurs par route,Correspondances_NAF.xlsx
+NAF2025,4939Y,Autre transport terrestre de voyageurs n.c.a.,Correspondances_NAF.xlsx
+NAF2025,4941G,Transport routier de fret longue distance,Correspondances_NAF.xlsx
+NAF2025,4941H,Transport routier de fret régional et de proximité,Correspondances_NAF.xlsx
+NAF2025,5224H,Manutention non portuaire,Correspondances_NAF.xlsx
+NAF2025,5320G,Livraison de colis,Correspondances_NAF.xlsx
+NAF2025,4941J,Location de camions avec chauffeur,Correspondances_NAF.xlsx
+NAF2025,4942Y,Services de déménagement,Correspondances_NAF.xlsx
+NAF2025,4950Y,Transport par conduites,Correspondances_NAF.xlsx
+NAF2025,5010Y,Transports maritimes et côtiers de passagers,Correspondances_NAF.xlsx
+NAF2025,5020Y,Transports maritimes et côtiers de fret,Correspondances_NAF.xlsx
+NAF2025,5030Y,Transports fluviaux de passagers,Correspondances_NAF.xlsx
+NAF2025,5040Y,Transports fluviaux de fret,Correspondances_NAF.xlsx
+NAF2025,5110Y,Transports aériens de passagers,Correspondances_NAF.xlsx
+NAF2025,5121Y,Transports aériens de fret,Correspondances_NAF.xlsx
+NAF2025,5122Y,Transports spatiaux,Correspondances_NAF.xlsx
+NAF2025,3524Y,Stockage de gaz dans le cadre de services d’approvisionnement en réseau,Correspondances_NAF.xlsx
+NAF2025,5210G,Entreposage et stockage frigorifique,Correspondances_NAF.xlsx
+NAF2025,5210H,Entreposage et stockage non frigorifique,Correspondances_NAF.xlsx
+NAF2025,6820H,Location et exploitation d'autres biens immobiliers propres ou loués,Correspondances_NAF.xlsx
+NAF2025,5221Y,Services auxiliaires des transports terrestres,Correspondances_NAF.xlsx
+NAF2025,5222Y,Services auxiliaires des transports par eau,Correspondances_NAF.xlsx
+NAF2025,5226Y,Autres activités de soutien pour les transports,Correspondances_NAF.xlsx
+NAF2025,5223Y,Services auxiliaires des transports aériens,Correspondances_NAF.xlsx
+NAF2025,5224G,Manutention portuaire,Correspondances_NAF.xlsx
+NAF2025,5225Y,Activités de service logistique,Correspondances_NAF.xlsx
+NAF2025,5231Y,Activités de service d’intermédiation pour le transport de fret,Correspondances_NAF.xlsx
+NAF2025,5310Y,Activités de poste dans le cadre d’une obligation de service universel,Correspondances_NAF.xlsx
+NAF2025,5320H,Livraison à domicile de repas et autres activités de poste et de courrier n.c.a.,Correspondances_NAF.xlsx
+NAF2025,5510Y,Hôtels et hébergement similaire,Correspondances_NAF.xlsx
+NAF2025,5520Y,Hébergement touristique et autre hébergement de courte durée,Correspondances_NAF.xlsx
+NAF2025,5530Y,Terrains de camping et parcs pour caravanes ou véhicules de loisirs,Correspondances_NAF.xlsx
+NAF2025,5590Y,Autres hébergements,Correspondances_NAF.xlsx
+NAF2025,5611G,Restauration traditionnelle,Correspondances_NAF.xlsx
+NAF2025,5611H,Cafétérias et autres libres services,Correspondances_NAF.xlsx
+NAF2025,5611J,Restauration de type rapide,Correspondances_NAF.xlsx
+NAF2025,5612Y,Activités de service de restauration mobile,Correspondances_NAF.xlsx
+NAF2025,5621Y,Activités de traiteur événementiel,Correspondances_NAF.xlsx
+NAF2025,5622Y,Activités de service contractuel de restauration et autres activités de service de restauration,Correspondances_NAF.xlsx
+NAF2025,5630Y,Activités de débit de boissons,Correspondances_NAF.xlsx
+NAF2025,5811Y,Édition de livres,Correspondances_NAF.xlsx
+NAF2025,5819Y,"Autres activités d’édition, à l’exception de l’édition de logiciels",Correspondances_NAF.xlsx
+NAF2025,5812Y,Édition de journaux,Correspondances_NAF.xlsx
+NAF2025,5813Y,Édition de revues et de périodiques,Correspondances_NAF.xlsx
+NAF2025,5821Y,Édition de jeux vidéo,Correspondances_NAF.xlsx
+NAF2025,5829Y,Édition d’autres logiciels,Correspondances_NAF.xlsx
+NAF2025,5911G,Production de films et programmes audiovisuels,Correspondances_NAF.xlsx
+NAF2025,5911K,Production de films et programmes d'animation,Correspondances_NAF.xlsx
+NAF2025,5911H,Production de films institutionnels et publicitaires,Correspondances_NAF.xlsx
+NAF2025,5911J,Production de films pour le cinéma,Correspondances_NAF.xlsx
+NAF2025,5912Y,"Post-production de films cinématographiques, de vidéos et de programmes de télévision",Correspondances_NAF.xlsx
+NAF2025,5913Y,Distribution de films cinématographiques et de vidéos,Correspondances_NAF.xlsx
+NAF2025,5914Y,Projection de films cinématographiques,Correspondances_NAF.xlsx
+NAF2025,5920Y,Enregistrement sonore et édition musicale,Correspondances_NAF.xlsx
+NAF2025,6010Y,Radiodiffusion et activités de distribution de contenu audio,Correspondances_NAF.xlsx
+NAF2025,6020G,Programmation de télévision et télédiffusion,Correspondances_NAF.xlsx
+NAF2025,6020H,Édition de services de médias à la demande,Correspondances_NAF.xlsx
+NAF2025,6110Y,"Activités de télécommunications filaires, sans fil et satellitaires",Correspondances_NAF.xlsx
+NAF2025,6190Y,Autres activités de télécommunications,Correspondances_NAF.xlsx
+NAF2025,6120Y,Activités de revente de télécommunications et activités de service d’intermédiation pour les télécommunications,Correspondances_NAF.xlsx
+NAF2025,6210Y,Activités de programmation informatique,Correspondances_NAF.xlsx
+NAF2025,6220G,Conseil en systèmes et logiciels informatiques,Correspondances_NAF.xlsx
+NAF2025,6220H,Gestion d'installations informatiques et maintenance de systèmes et d’applications informatiques,Correspondances_NAF.xlsx
+NAF2025,6290Y,Autres activités de service informatique,Correspondances_NAF.xlsx
+NAF2025,6039Y,Autres activités de distribution de contenu,Correspondances_NAF.xlsx
+NAF2025,6310Y,"Infrastructure informatique, traitement de données, hébergement et activités connexes",Correspondances_NAF.xlsx
+NAF2025,6391Y,Activités de portail de recherche sur le web,Correspondances_NAF.xlsx
+NAF2025,6031Y,Activités d’agence de presse,Correspondances_NAF.xlsx
+NAF2025,6392Y,Autres activités de service d’information,Correspondances_NAF.xlsx
+NAF2025,6411Y,Activités de banque centrale,Correspondances_NAF.xlsx
+NAF2025,6419Y,Autre intermédiation monétaire,Correspondances_NAF.xlsx
+NAF2025,6421Y,Activités de société holding,Correspondances_NAF.xlsx
+NAF2025,6431Y,Activités de fonds d’investissement sur le marché monétaire ou non monétaire,Correspondances_NAF.xlsx
+NAF2025,6432Y,"Activités de fiducie, comptes de patrimoine et d’agence",Correspondances_NAF.xlsx
+NAF2025,6491Y,Crédit-bail,Correspondances_NAF.xlsx
+NAF2025,6422Y,Activités de conduit de financement,Correspondances_NAF.xlsx
+NAF2025,6492Y,Autre distribution de crédit,Correspondances_NAF.xlsx
+NAF2025,6499Y,"Autres activités des services financiers, hors assurance et fonds de pension, n.c.a.",Correspondances_NAF.xlsx
+NAF2025,6511Y,Assurance vie,Correspondances_NAF.xlsx
+NAF2025,6512Y,Assurances non-vie,Correspondances_NAF.xlsx
+NAF2025,6520Y,Réassurance,Correspondances_NAF.xlsx
+NAF2025,6530Y,Fonds de pension,Correspondances_NAF.xlsx
+NAF2025,6611Y,Administration de marchés financiers,Correspondances_NAF.xlsx
+NAF2025,6612Y,Courtage de valeurs mobilières et de matières premières,Correspondances_NAF.xlsx
+NAF2025,6619G,Activités des unités non productives support de patrimoine mobilier,Correspondances_NAF.xlsx
+NAF2025,6619H,"Autres activités auxiliaires de services financiers, hors assurance et caisses de retraite, n.c.a.",Correspondances_NAF.xlsx
+NAF2025,6630Y,Activités de gestion de fonds,Correspondances_NAF.xlsx
+NAF2025,6621Y,Évaluation des risques et dommages,Correspondances_NAF.xlsx
+NAF2025,6622Y,Activités des agents et courtiers d’assurances,Correspondances_NAF.xlsx
+NAF2025,6629Y,Activités auxiliaires d’assurance et de fonds de pension n.c.a.,Correspondances_NAF.xlsx
+NAF2025,6811Y,Achat et vente de biens propres,Correspondances_NAF.xlsx
+NAF2025,6820G,Location de logements,Correspondances_NAF.xlsx
+NAF2025,6831Y,Activités de service d’intermédiation pour les activités immobilières,Correspondances_NAF.xlsx
+NAF2025,6832H,Autres activités immobilières pour compte de tiers n.c.a.,Correspondances_NAF.xlsx
+NAF2025,6910Y,Activités juridiques,Correspondances_NAF.xlsx
+NAF2025,6920Y,"Activités de comptabilité, de tenue de comptes et d’audit ; conseil fiscal",Correspondances_NAF.xlsx
+NAF2025,7010Y,Activités des sièges sociaux,Correspondances_NAF.xlsx
+NAF2025,7330Y,Activités de relations publiques et de communication,Correspondances_NAF.xlsx
+NAF2025,7020Y,Activités de conseil pour les affaires et autre conseil de gestion,Correspondances_NAF.xlsx
+NAF2025,7111Y,Activités d’architecture,Correspondances_NAF.xlsx
+NAF2025,7112Y,Activités d’ingénierie et de conseil technique connexe,Correspondances_NAF.xlsx
+NAF2025,7120G,Contrôle technique des véhicules,Correspondances_NAF.xlsx
+NAF2025,7120H,"Analyses, essais et inspections techniques",Correspondances_NAF.xlsx
+NAF2025,7210G,Recherche et développement en biotechnologies,Correspondances_NAF.xlsx
+NAF2025,7210H,Recherche et développement en autres sciences physiques et naturelles,Correspondances_NAF.xlsx
+NAF2025,7220Y,Recherche et développement en sciences humaines et sociales,Correspondances_NAF.xlsx
+NAF2025,7311Y,Activités d’agence de publicité,Correspondances_NAF.xlsx
+NAF2025,7312Y,Régie publicitaire de médias,Correspondances_NAF.xlsx
+NAF2025,7320Y,Études de marché et sondages,Correspondances_NAF.xlsx
+NAF2025,7411Y,Activités de design pour la création de mode ou les produits industriels,Correspondances_NAF.xlsx
+NAF2025,7412Y,Activités de design graphique et de communication visuelle,Correspondances_NAF.xlsx
+NAF2025,7413Y,Activités de design d’intérieur,Correspondances_NAF.xlsx
+NAF2025,7414Y,Autres activités spécialisées de design,Correspondances_NAF.xlsx
+NAF2025,7420Y,Activités photographiques,Correspondances_NAF.xlsx
+NAF2025,7430Y,Activités de traduction et d’interprétation,Correspondances_NAF.xlsx
+NAF2025,7499Y,"Toutes les autres activités spécialisées, scientifiques et techniques n.c.a.",Correspondances_NAF.xlsx
+NAF2025,7491Y,Activités de courtage et de marketing de brevets,Correspondances_NAF.xlsx
+NAF2025,8009Y,Activités de sécurité n.c.a.,Correspondances_NAF.xlsx
+NAF2025,7500Y,Activités vétérinaires,Correspondances_NAF.xlsx
+NAF2025,7711Y,Location et location-bail de voitures et véhicules automobiles légers,Correspondances_NAF.xlsx
+NAF2025,7712Y,Location et location-bail de camions,Correspondances_NAF.xlsx
+NAF2025,7721Y,Location et location-bail d’articles de loisirs et de sport,Correspondances_NAF.xlsx
+NAF2025,7722Y,Location et location-bail d’autres biens personnels et domestiques,Correspondances_NAF.xlsx
+NAF2025,7731Y,Location et location-bail de matériel agricole,Correspondances_NAF.xlsx
+NAF2025,7732Y,Location et location-bail de machines et équipements pour la construction et le génie civil,Correspondances_NAF.xlsx
+NAF2025,7733Y,Location et location-bail de machines et équipements de bureau et d’ordinateurs,Correspondances_NAF.xlsx
+NAF2025,7734Y,Location et location-bail de matériels de transport par eau,Correspondances_NAF.xlsx
+NAF2025,7735Y,Location et location-bail de matériels de transport aérien,Correspondances_NAF.xlsx
+NAF2025,7739Y,"Location et location-bail d’autres machines, équipements et biens n.c.a.",Correspondances_NAF.xlsx
+NAF2025,7740G,Services de franchise ou de licence de marques,Correspondances_NAF.xlsx
+NAF2025,7740H,"Autre location-bail de propriété intellectuelle et de produits similaires, à l'exception des œuvres soumises à copyright",Correspondances_NAF.xlsx
+NAF2025,7810Y,Activités des agences de placement de main-d’œuvre,Correspondances_NAF.xlsx
+NAF2025,7820G,Activités d’agence de travail temporaire,Correspondances_NAF.xlsx
+NAF2025,7820H,Autre mise à disposition de ressources humaines,Correspondances_NAF.xlsx
+NAF2025,5540Y,Activités de service d’intermédiation pour l’hébergement,Correspondances_NAF.xlsx
+NAF2025,7751Y,"Activités de service d’intermédiation pour la location et la location-bail de voitures, camping-cars et caravanes",Correspondances_NAF.xlsx
+NAF2025,7911Y,Activités d’agence de voyage,Correspondances_NAF.xlsx
+NAF2025,7912Y,Activités de voyagiste,Correspondances_NAF.xlsx
+NAF2025,5640Y,Activités de service d’intermédiation pour des activités de service de restauration,Correspondances_NAF.xlsx
+NAF2025,7990Y,Autres activités de service de réservation et activités connexes,Correspondances_NAF.xlsx
+NAF2025,8240Y,Activités de service d’intermédiation pour des services de soutien aux entreprises n.c.a.,Correspondances_NAF.xlsx
+NAF2025,8001Y,Activités d’investigation et de sécurité privée,Correspondances_NAF.xlsx
+NAF2025,8110Y,Activités de soutien combinées pour les installations,Correspondances_NAF.xlsx
+NAF2025,8121Y,Nettoyage courant des bâtiments,Correspondances_NAF.xlsx
+NAF2025,9691Y,Activités d’offre de services domestiques aux personnes,Correspondances_NAF.xlsx
+NAF2025,8123G,"Désinfection, désinsectisation, dératisation",Correspondances_NAF.xlsx
+NAF2025,8123H,Autres activités de nettoyage n.c.a.,Correspondances_NAF.xlsx
+NAF2025,8130Y,Activités de service d’aménagement paysager,Correspondances_NAF.xlsx
+NAF2025,8210Y,Activités de service de bureau et de soutien administratif,Correspondances_NAF.xlsx
+NAF2025,8220Y,Activités de centre d’appels,Correspondances_NAF.xlsx
+NAF2025,8230Y,Organisation de salons professionnels et congrès,Correspondances_NAF.xlsx
+NAF2025,9329Y,Activités récréatives et de loisirs n.c.a.,Correspondances_NAF.xlsx
+NAF2025,8291Y,Activités d’agence de recouvrement et de bureau de crédit,Correspondances_NAF.xlsx
+NAF2025,8292Y,Activités de conditionnement,Correspondances_NAF.xlsx
+NAF2025,4360Y,Activités de service d’intermédiation pour des travaux de construction spécialisés,Correspondances_NAF.xlsx
+NAF2025,5330Y,Activités de service d’intermédiation pour des activités de poste et de courrier,Correspondances_NAF.xlsx
+NAF2025,7752Y,Activités de service d’intermédiation pour la location et la location-bail d’autres biens corporels et d’immobilisations incorporelles non financières,Correspondances_NAF.xlsx
+NAF2025,8299Y,Autres activités de service de soutien aux entreprises n.c.a.,Correspondances_NAF.xlsx
+NAF2025,8561Y,Activités de service d’intermédiation dans le domaine de l’appui scolaire et du tutorat,Correspondances_NAF.xlsx
+NAF2025,8697Y,"Activités de service d’intermédiation pour les services médicaux, dentaires et autres services pour la santé humaine",Correspondances_NAF.xlsx
+NAF2025,8791Y,Activités de service d’intermédiation pour des activités de soins en établissement résidentiel,Correspondances_NAF.xlsx
+NAF2025,9640Y,Activités de service d’intermédiation pour des services aux personnes,Correspondances_NAF.xlsx
+NAF2025,8411Y,Activités d’administration publique générale,Correspondances_NAF.xlsx
+NAF2025,8412Y,"Réglementation des soins de santé, de l’enseignement, des services culturels et des autres services sociaux",Correspondances_NAF.xlsx
+NAF2025,8413Y,Réglementation et contribution à l’amélioration de l’efficacité des activités économiques,Correspondances_NAF.xlsx
+NAF2025,8421Y,Affaires étrangères,Correspondances_NAF.xlsx
+NAF2025,8422Y,Défense,Correspondances_NAF.xlsx
+NAF2025,8423Y,Justice,Correspondances_NAF.xlsx
+NAF2025,8424Y,Activités d’ordre public et de sécurité civile,Correspondances_NAF.xlsx
+NAF2025,8425Y,Activités de service d’incendie et de secours,Correspondances_NAF.xlsx
+NAF2025,8430G,Activités générales de sécurité sociale,Correspondances_NAF.xlsx
+NAF2025,8430H,Gestion des retraites complémentaires,Correspondances_NAF.xlsx
+NAF2025,8430J,Distribution sociale de revenus,Correspondances_NAF.xlsx
+NAF2025,8510Y,Enseignement pré-primaire,Correspondances_NAF.xlsx
+NAF2025,8520Y,Enseignement primaire,Correspondances_NAF.xlsx
+NAF2025,8531Y,Enseignement secondaire général,Correspondances_NAF.xlsx
+NAF2025,8532Y,Enseignement secondaire professionnel,Correspondances_NAF.xlsx
+NAF2025,8533Y,Enseignement post-secondaire non supérieur,Correspondances_NAF.xlsx
+NAF2025,8540Y,Enseignement supérieur,Correspondances_NAF.xlsx
+NAF2025,8551Y,Enseignement de disciplines sportives et d’activités de loisirs,Correspondances_NAF.xlsx
+NAF2025,9313Y,Activités des centres de fitness,Correspondances_NAF.xlsx
+NAF2025,8552Y,Enseignement culturel,Correspondances_NAF.xlsx
+NAF2025,8553Y,Enseignement de la conduite,Correspondances_NAF.xlsx
+NAF2025,8559G,Formation continue d'adultes,Correspondances_NAF.xlsx
+NAF2025,8559H,Tous les autres enseignements n.c.a.,Correspondances_NAF.xlsx
+NAF2025,8569Y,Activités de soutien à l’enseignement n.c.a.,Correspondances_NAF.xlsx
+NAF2025,8610Y,Activités hospitalières,Correspondances_NAF.xlsx
+NAF2025,8621Y,Activités de médecine générale,Correspondances_NAF.xlsx
+NAF2025,8622Y,Activités de médecine spécialisée,Correspondances_NAF.xlsx
+NAF2025,8623Y,Activités de soins dentaires,Correspondances_NAF.xlsx
+NAF2025,8692Y,Transport de patients par ambulance,Correspondances_NAF.xlsx
+NAF2025,8691Y,Activités d’imagerie médicale et de laboratoire d’analyse médicale,Correspondances_NAF.xlsx
+NAF2025,8699Y,Autres activités pour la santé humaine n.c.a.,Correspondances_NAF.xlsx
+NAF2025,8694G,Activités de soins infirmiers,Correspondances_NAF.xlsx
+NAF2025,8694H,Activités de maïeutique,Correspondances_NAF.xlsx
+NAF2025,8695Y,Activités de physiothérapie,Correspondances_NAF.xlsx
+NAF2025,8696Y,"Activités de médecine traditionnelle, complémentaire et alternative",Correspondances_NAF.xlsx
+NAF2025,8693Y,"Activités des psychologues et psychothérapeutes, à l’exception des médecins",Correspondances_NAF.xlsx
+NAF2025,8710G,Activités d’hébergement médicalisé pour personnes âgées,Correspondances_NAF.xlsx
+NAF2025,8710H,Activités d’hébergement médicalisé pour enfants en situation de handicap,Correspondances_NAF.xlsx
+NAF2025,8710J,Activités d’hébergement médicalisé pour adultes en situation de handicap et autres activités d’hébergement médicalisé,Correspondances_NAF.xlsx
+NAF2025,8720G,Activités d’hébergement social pour personnes souffrant de maladie mentale,Correspondances_NAF.xlsx
+NAF2025,8720H,Activités d’hébergement social pour personnes souffrant de toxicomanie,Correspondances_NAF.xlsx
+NAF2025,8730G,Activités d’hébergement social pour personnes âgées,Correspondances_NAF.xlsx
+NAF2025,8730H,Activités d’hébergement social pour personnes en situation de handicap physique,Correspondances_NAF.xlsx
+NAF2025,8799G,Activités d’hébergement social pour enfants en difficulté,Correspondances_NAF.xlsx
+NAF2025,8799H,Activités d’hébergement social pour adultes et familles en difficulté et autres activités d’hébergement social n.c.a.,Correspondances_NAF.xlsx
+NAF2025,8810G,Activités d’action sociale à domicile,Correspondances_NAF.xlsx
+NAF2025,8810H,Activités d’accueil ou d’accompagnement sans hébergement d’adultes en situation de handicap ou de personnes âgées,Correspondances_NAF.xlsx
+NAF2025,8810J,"Activités de réadaptation professionnelle et réinsertion, aide par le travail",Correspondances_NAF.xlsx
+NAF2025,8891G,Accueil de jeunes enfants en structure collective,Correspondances_NAF.xlsx
+NAF2025,8891H,Accueil de jeunes enfants à domicile,Correspondances_NAF.xlsx
+NAF2025,8891J,Accueil ou accompagnement sans hébergement d’enfants en situation de handicap,Correspondances_NAF.xlsx
+NAF2025,8899G,Autre accueil ou accompagnement sans hébergement d’enfants et d’adolescents,Correspondances_NAF.xlsx
+NAF2025,8899H,Toutes les autres activités d’action sociale sans hébergement n.c.a.,Correspondances_NAF.xlsx
+NAF2025,9020Y,Activités de spectacle,Correspondances_NAF.xlsx
+NAF2025,9039G,Activités de production et organisation d'évènements culturels,Correspondances_NAF.xlsx
+NAF2025,9039H,Activités de soutien technique aux spectacles et aux événements culturels,Correspondances_NAF.xlsx
+NAF2025,9012Y,Activités de création en arts visuels,Correspondances_NAF.xlsx
+NAF2025,9011Y,Activités de création littéraire et de composition musicale,Correspondances_NAF.xlsx
+NAF2025,9013Y,Autres activités de création artistique,Correspondances_NAF.xlsx
+NAF2025,9031G,Gestion d’installations et de lieux de production et de diffusion des arts visuels,Correspondances_NAF.xlsx
+NAF2025,9031H,Gestion de salles de spectacle vivant,Correspondances_NAF.xlsx
+NAF2025,9111Y,Activités des bibliothèques,Correspondances_NAF.xlsx
+NAF2025,9112Y,Activités des centres d’archives,Correspondances_NAF.xlsx
+NAF2025,9121Y,Activités des musées et collections,Correspondances_NAF.xlsx
+NAF2025,9122Y,Activité des monuments et sites historiques,Correspondances_NAF.xlsx
+NAF2025,9141Y,Activités de gestion de jardins botaniques et zoologiques,Correspondances_NAF.xlsx
+NAF2025,9142Y,Activités de gestion de réserves naturelles,Correspondances_NAF.xlsx
+NAF2025,9200Y,Activités de jeux d’argent et de paris,Correspondances_NAF.xlsx
+NAF2025,9311Y,Gestion d’installations sportives,Correspondances_NAF.xlsx
+NAF2025,9312Y,Activités des clubs de sports,Correspondances_NAF.xlsx
+NAF2025,9319Y,Autres activités sportives n.c.a.,Correspondances_NAF.xlsx
+NAF2025,9321Y,Activités des parcs d’attractions et parcs à thème,Correspondances_NAF.xlsx
+NAF2025,9699H,Toutes les autres activités de service aux personnes n.c.a.,Correspondances_NAF.xlsx
+NAF2025,9411Y,Activités des organisations patronales et des chambres représentatives,Correspondances_NAF.xlsx
+NAF2025,9412Y,Activités des organisations professionnelles,Correspondances_NAF.xlsx
+NAF2025,9420Y,Activités des syndicats de salariés,Correspondances_NAF.xlsx
+NAF2025,9491Y,Activités des organisations religieuses,Correspondances_NAF.xlsx
+NAF2025,9492Y,Activités des organisations politiques,Correspondances_NAF.xlsx
+NAF2025,9499Y,Activités des organisations associatives n.c.a.,Correspondances_NAF.xlsx
+NAF2025,9510Y,Réparation et entretien d’ordinateurs et d’équipements de communication,Correspondances_NAF.xlsx
+NAF2025,9521Y,Réparation et entretien de produits électroniques grand public,Correspondances_NAF.xlsx
+NAF2025,9522Y,Réparation et entretien d’appareils électroménagers et d’équipements pour la maison et le jardin,Correspondances_NAF.xlsx
+NAF2025,9523Y,Réparation et entretien de chaussures et d’articles en cuir,Correspondances_NAF.xlsx
+NAF2025,9524Y,Réparation et entretien de meubles et d’équipements du foyer,Correspondances_NAF.xlsx
+NAF2025,9525Y,Réparation et entretien d’articles d’horlogerie et de bijouterie,Correspondances_NAF.xlsx
+NAF2025,9529H,Réparation et entretien de tous les autres biens personnels ou domestiques n.c.a.,Correspondances_NAF.xlsx
+NAF2025,9610G,Blanchisserie-teinturerie de gros,Correspondances_NAF.xlsx
+NAF2025,9610H,Blanchisserie-teinturerie de détail,Correspondances_NAF.xlsx
+NAF2025,9621G,Coiffure et activités de barbier en salon,Correspondances_NAF.xlsx
+NAF2025,9621H,Coiffure et activités de barbier hors salon,Correspondances_NAF.xlsx
+NAF2025,9622Y,Soins de beauté et autres activités de traitement esthétique,Correspondances_NAF.xlsx
+NAF2025,9630Y,Services funéraires et activités connexes,Correspondances_NAF.xlsx
+NAF2025,9623Y,"Activités de spa, de sauna et de bain de vapeur",Correspondances_NAF.xlsx
+NAF2025,9699G,Services pour animaux de compagnie,Correspondances_NAF.xlsx
+NAF2025,9700Y,Activités des ménages en tant qu’employeurs de personnel domestique,Correspondances_NAF.xlsx
+NAF2025,9810Y,Activités indifférenciées des ménages en tant que producteurs de biens pour usage propre,Correspondances_NAF.xlsx
+NAF2025,9820Y,Activités indifférenciées des ménages en tant que producteurs de services pour usage propre,Correspondances_NAF.xlsx
+NAF2025,9900Y,Activités des organisations et organismes extraterritoriaux,Correspondances_NAF.xlsx
+NAF2025,4689Y,Autre commerce de gros spécialisé n.c.a.,Correspondances_NAF.xlsx

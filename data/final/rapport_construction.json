@@ -7,13 +7,24 @@
   "controles": 786,
   "communes": 284,
   "maires_2026": 267,
+  "elections_2020": 284,
+  "elections_2020_candidats": 1507,
   "insee_indicateurs": 18760,
   "ofgl_finances": 0,
   "fournisseurs": 1037,
+  "naf_correspondances": 1244,
+  "naf_libelles": 1479,
   "fichiers_json": 284,
   "base_sqlite": "openfrais.db",
-  "date_construction_utc": "2026-12-10T18:52:56.667852+00:00",
+  "date_construction_utc": "2026-12-10T23:43:39.710184+00:00",
   "api_utilisees": false,
+  "sirene": {
+    "identifiants_demandes": 460,
+    "cache_utilise": 460,
+    "identifiants_retrouves": 413,
+    "identifiants_introuvables": 47,
+    "fournisseurs_enrichis": 413
+  },
   "source_insee": "comparateur.csv",
   "rne_millesime": 2026,
   "source_elections": [
@@ -25,6 +36,19 @@
     1,
     2
   ],
+  "elections_annees": [
+    2020,
+    2026
+  ],
+  "source_elections_2020": [
+    "resultat_communes_2020_premiert_nuancepol_moins.xlsx",
+    "resultat_communes_2020_premiert_nuancepol_plus.xlsx",
+    "resultat_communes_2020_secondt_nuancepol_moins.xlsx",
+    "resultat_communes_2020_secondt_nuancepol_plus.xlsx"
+  ],
+  "source_naf": "Correspondances_NAF.xlsx",
+  "communes_avec_score_2020": 252,
+  "fournisseurs_avec_libelle_naf": 412,
   "communes_avec_score_electoral": 269,
   "communes_avec_nuance_politique": 220
 }
