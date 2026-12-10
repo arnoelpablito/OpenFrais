@@ -1,0 +1,268 @@
+﻿code_insee,nom,prenom,sexe,date_naissance,code_csp,profession,debut_mandat,debut_fonction,source,millesime
+01071,BOUVIER,Christophe,M,1963-05-06,22,Commerçant et assimilé,2026-03-15,2026-03-20,RNE_2026.csv,2026
+01143,SCATTOLIN,Vincent,M,1979-01-27,85,Personne diverse sans activité professionnelle de moins de 60 ans (sauf retraité),2026-03-15,2026-04-02,RNE_2026.csv,2026
+01160,PHILIPPS,Pierre-Marie,M,1969-05-22,31,Profession libérale,2026-03-22,2026-03-22,RNE_2026.csv,2026
+01249,VIRICEL,Sylvie,F,1960-08-13,85,Personne diverse sans activité professionnelle de moins de 60 ans (sauf retraité),2026-03-22,2026-03-28,RNE_2026.csv,2026
+02168,EUGÈNE,Sébastien,M,1985-10-18,37,Cadre administratif et commercial d'entreprise,2026-03-15,2026-03-21,RNE_2026.csv,2026
+02408,DELHAYE,Eric,M,1968-12-21,33,Cadre de la fonction publique,2026-03-22,2026-03-29,RNE_2026.csv,2026
+02691,MACAREZ,Frédérique,F,1977-12-13,33,Cadre de la fonction publique,2026-03-15,2026-03-21,RNE_2026.csv,2026
+03060,GONZALES,Franck,M,1965-04-23,46,Profession intermédiaire administrative et commerciale des entreprises,2026-03-15,2026-03-15,RNE_2026.csv,2026
+03080,CHATARD,Jean-Claude,M,1957-06-19,74,Ancien cadre,2026-03-15,2026-03-15,RNE_2026.csv,2026
+03236,CUISSET,Elisabeth,F,1961-04-21,74,Ancien cadre,2026-03-15,2026-03-20,RNE_2026.csv,2026
+03264,KUCHNA,Joseph,M,1949-06-07,74,Ancien cadre,2026-03-15,2026-03-20,RNE_2026.csv,2026
+03306,AGUIAR,Bernard,M,1953-06-16,74,Ancien cadre,2026-03-15,2026-03-20,RNE_2026.csv,2026
+04209,TEMPLIER,Jean-Pierre,M,1950-01-30,74,Ancien cadre,2026-03-22,2026-03-28,RNE_2026.csv,2026
+04218,LIAUTAUD,Robert,M,1981-02-24,34,"Professeur, profession scientifique",2026-03-15,2026-03-21,RNE_2026.csv,2026
+05059,CHENAVIER,Gérald,M,1977-09-17,38,Ingénieur et cadre technique d'entreprise,2026-03-15,2026-03-20,RNE_2026.csv,2026
+05119,SIMOND,Régis,M,1971-10-22,22,Commerçant et assimilé,2026-03-15,2026-03-20,RNE_2026.csv,2026
+06044,MION,Jean-Bernard,M,1967-11-03,31,Profession libérale,2026-03-15,2026-03-20,RNE_2026.csv,2026
+07186,VALLA,Michel,M,1949-04-01,72,"Ancien artisan, commerçant, chef d'entreprise",2026-03-22,2026-03-29,RNE_2026.csv,2026
+10323,DA MOTA,Adam,M,1996-08-01,34,"Professeur, profession scientifique",2026-03-22,2026-03-28,RNE_2026.csv,2026
+11262,MALQUIER,Bertrand,M,1978-11-01,23,Chef d'entreprise de 10 salariés ou plus,2026-03-22,2026-03-27,RNE_2026.csv,2026
+12202,MAZARS,Stéphane,M,1969-03-25,31,Profession libérale,2026-03-22,2026-03-27,RNE_2026.csv,2026
+13026,MOUREN,Roland,M,1963-03-09,11,Agriculteur sur petite exploitation,2026-03-22,2026-03-28,RNE_2026.csv,2026
+13028,DORIOL,Alexandre,M,1976-09-26,85,Personne diverse sans activité professionnelle de moins de 60 ans (sauf retraité),2026-03-15,2026-03-22,RNE_2026.csv,2026
+13056,CHARROUX,Gaby,M,1942-06-25,74,Ancien cadre,2026-03-22,2026-03-27,RNE_2026.csv,2026
+13106,MOLINO,André,M,1947-01-27,74,Ancien cadre,2026-03-15,2026-03-22,RNE_2026.csv,2026
+14047,TANQUEREL,Arnaud,M,1981-11-18,37,Cadre administratif et commercial d'entreprise,2026-03-15,2026-03-22,RNE_2026.csv,2026
+14061,DELIQUAIRE,Régis,M,1963-04-11,75,Ancienne profession intermédiaire,2026-03-15,2026-03-21,RNE_2026.csv,2026
+14220,AUGIER,Philippe,M,1949-09-03,72,"Ancien artisan, commerçant, chef d'entreprise",2026-03-15,2026-03-20,RNE_2026.csv,2026
+14271,LECERF,Marc,M,1966-07-08,37,Cadre administratif et commercial d'entreprise,2026-03-15,2026-03-20,RNE_2026.csv,2026
+14341,PATARD-LEGENDRE,Michel,M,1953-11-24,74,Ancien cadre,2026-03-15,2026-03-21,RNE_2026.csv,2026
+14437,BURGAT,Hélène,F,1978-04-16,42,"Professeur des écoles, instituteur et assimilé",2026-03-15,2026-03-20,RNE_2026.csv,2026
+17190,ALGAY,Jean-Luc,M,1964-04-07,74,Ancien cadre,2026-03-15,2026-03-15,RNE_2026.csv,2026
+17300,FALORNI,Olivier,M,1972-03-27,34,"Professeur, profession scientifique",2026-03-22,2026-03-22,RNE_2026.csv,2026
+17337,RABELLE,Dominique,F,1950-04-29,34,"Professeur, profession scientifique",2026-03-15,2026-03-15,RNE_2026.csv,2026
+17347,MESNARD,Françoise,F,1957-06-13,74,Ancien cadre,2026-03-15,2026-03-15,RNE_2026.csv,2026
+18133,JOLY,Sylvain,M,1977-05-21,33,Cadre de la fonction publique,2026-03-15,2026-03-21,RNE_2026.csv,2026
+19028,JOUVE,Patrick,M,1975-04-20,46,Profession intermédiaire administrative et commerciale des entreprises,2026-03-22,2026-03-22,RNE_2026.csv,2026
+21054,BOLZE,Pierre,M,1976-11-18,31,Profession libérale,2026-03-15,2026-03-22,RNE_2026.csv,2026
+22081,REBOURS,Vincent,M,1966-12-02,22,Commerçant et assimilé,2026-03-15,2026-03-21,RNE_2026.csv,2026
+22113,ROBERT,Eric,M,1968-01-14,37,Cadre administratif et commercial d'entreprise,2026-03-22,2026-03-27,RNE_2026.csv,2026
+22174,CHERDEL,Myriam,F,1966-12-27,54,Employé administratif d'entreprise,2026-03-15,2026-03-20,RNE_2026.csv,2026
+24053,CASTAIGNEDE,Fanny,F,1976-05-03,33,Cadre de la fonction publique,2026-03-15,2026-03-15,RNE_2026.csv,2026
+24288,MOREAU,Didier,M,1960-07-12,74,Ancien cadre,2026-03-15,2026-03-15,RNE_2026.csv,2026
+24557,FALLOUS,Eric,M,1972-05-02,33,Cadre de la fonction publique,2026-03-15,2026-03-15,RNE_2026.csv,2026
+25031,BOURQUIN,Martial,M,1952-07-23,77,Ancien employé,2026-03-15,2026-03-20,RNE_2026.csv,2026
+26362,DARAGON,Nicolas,M,1972-03-12,85,Personne diverse sans activité professionnelle de moins de 60 ans (sauf retraité),2026-03-15,2026-03-21,RNE_2026.csv,2026
+27056,VAGNER,Marie-Lyne,F,1963-07-29,23,Chef d'entreprise de 10 salariés ou plus,2026-03-22,2026-03-27,RNE_2026.csv,2026
+27375,PRIOLLAUD,François-Xavier,M,1975-07-07,33,Cadre de la fonction publique,2026-03-22,2026-03-27,RNE_2026.csv,2026
+27441,CAVELIER,Sébastien,M,1970-06-26,37,Cadre administratif et commercial d'entreprise,2026-03-15,2026-03-20,RNE_2026.csv,2026
+28218,GAUTHIER,Florent,M,1975-12-21,37,Cadre administratif et commercial d'entreprise,2026-03-15,2026-03-20,RNE_2026.csv,2026
+29042,LE MONZE,Fanchon,F,1957-10-10,74,Ancien cadre,2026-03-22,2026-03-28,RNE_2026.csv,2026
+29046,POITEVIN,Jocelyne,F,1956-10-22,74,Ancien cadre,2026-03-22,2026-03-22,RNE_2026.csv,2026
+29105,PHELIPPOT,Samuel,M,1971-02-13,38,Ingénieur et cadre technique d'entreprise,2026-03-22,2026-03-22,RNE_2026.csv,2026
+29160,ROUDAUT,Anne Thérèse,F,1970-10-03,22,Commerçant et assimilé,2026-03-22,2026-03-22,RNE_2026.csv,2026
+2A247,ANGELINI,Jean-Christophe,M,1975-11-27,23,Chef d'entreprise de 10 salariés ou plus,2026-03-15,2026-03-20,RNE_2026.csv,2026
+30028,BORDES,Pascale,F,1961-10-15,31,Profession libérale,2026-03-22,2026-03-28,RNE_2026.csv,2026
+30255,DE LUCA,Florian,M,1986-06-15,21,Artisan,2026-03-15,2026-03-20,RNE_2026.csv,2026
+31136,FOUGERAY,Jean-Michel,M,1969-07-06,38,Ingénieur et cadre technique d'entreprise,2026-03-15,2026-03-21,RNE_2026.csv,2026
+31446,BROT,Sylvie,F,1973-07-10,34,"Professeur, profession scientifique",2026-03-22,2026-03-27,RNE_2026.csv,2026
+31488,ESPIC,Bruno,M,1955-05-04,74,Ancien cadre,2026-03-15,2026-03-20,RNE_2026.csv,2026
+31506,FAURE,Dominique,F,1959-08-28,74,Ancien cadre,2026-03-15,2026-03-20,RNE_2026.csv,2026
+31561,PÉRÉ,Marc,M,1962-11-05,38,Ingénieur et cadre technique d'entreprise,2026-03-15,2026-03-21,RNE_2026.csv,2026
+32307,BLAY,Jean-Michel,M,1960-08-16,74,Ancien cadre,2026-03-15,2026-03-15,RNE_2026.csv,2026
+33058,JAPIOT,Eric,M,1978-01-17,31,Profession libérale,2026-03-22,2026-03-27,RNE_2026.csv,2026
+33119,EGRON,Jean-François,M,1959-11-10,74,Ancien cadre,2026-03-15,2026-03-20,RNE_2026.csv,2026
+33122,STEFFE,Jérôme,M,1971-07-06,34,"Professeur, profession scientifique",2026-03-15,2026-03-20,RNE_2026.csv,2026
+33140,SANCHIS,Stéphane,M,1973-06-29,37,Cadre administratif et commercial d'entreprise,2026-03-22,2026-03-26,RNE_2026.csv,2026
+33162,BOST,Christine,F,1973-06-29,33,Cadre de la fonction publique,2026-03-15,2026-03-21,RNE_2026.csv,2026
+33192,LABARDIN,Michel,M,1952-05-27,74,Ancien cadre,2026-03-15,2026-03-20,RNE_2026.csv,2026
+33199,PARIS,Xavier,M,1968-04-27,31,Profession libérale,2026-03-22,2026-03-28,RNE_2026.csv,2026
+33240,GUIRAUD,Bernard,M,1958-01-26,75,Ancienne profession intermédiaire,2026-03-15,2026-03-20,RNE_2026.csv,2026
+33284,PAIN,Cédric,M,1975-03-22,23,Chef d'entreprise de 10 salariés ou plus,2026-03-15,2026-03-21,RNE_2026.csv,2026
+33312,LAGARRIGUE,Henri,M,1956-11-23,72,"Ancien artisan, commerçant, chef d'entreprise",2026-03-22,2026-03-27,RNE_2026.csv,2026
+33433,DE TOURNEMIRE,Antoine,M,1973-01-24,12,Agriculteur sur moyenne exploitation,2026-03-22,2026-03-28,RNE_2026.csv,2026
+33522,SALLABERRY,Emmanuel,M,1977-07-07,37,Cadre administratif et commercial d'entreprise,2026-03-15,2026-03-21,RNE_2026.csv,2026
+33529,GOUAICHAULT,Thierry,M,1967-02-17,83,Militaire du contingent,2026-03-22,2026-03-28,RNE_2026.csv,2026
+34022,MEISSONNIER,Jean-Luc,M,1959-02-14,22,Commerçant et assimilé,2026-03-15,2026-03-21,RNE_2026.csv,2026
+34057,MIRO,Julien,M,1985-05-27,37,Cadre administratif et commercial d'entreprise,2026-03-22,2026-03-28,RNE_2026.csv,2026
+34079,BESSIERE,Gérard,M,1952-01-14,74,Ancien cadre,2026-03-22,2026-03-27,RNE_2026.csv,2026
+34157,BAËZA,Thierry,M,1963-07-29,11,Agriculteur sur petite exploitation,2026-03-15,2026-03-20,RNE_2026.csv,2026
+34178,HAGER,Sylvain,M,1969-08-22,52,Employé civil et agent de service de la fonction publique,2026-03-15,2026-03-20,RNE_2026.csv,2026
+34300,GARNIER,Fabrice,M,1972-10-11,31,Profession libérale,2026-03-15,2026-03-21,RNE_2026.csv,2026
+35003,GELY-PERNOT,Aurore,F,1981-03-23,34,"Professeur, profession scientifique",2026-03-15,2026-03-20,RNE_2026.csv,2026
+35024,BROCHAIN,François,M,1960-11-07,38,Ingénieur et cadre technique d'entreprise,2026-03-15,2026-03-21,RNE_2026.csv,2026
+35047,HOUSSIN,Jean-René,M,1959-11-06,37,Cadre administratif et commercial d'entreprise,2026-03-15,2026-03-20,RNE_2026.csv,2026
+35240,LESNÉ,Bruno,M,1970-08-18,38,Ingénieur et cadre technique d'entreprise,2026-03-15,2026-03-21,RNE_2026.csv,2026
+35247,FAMBON,Christophe,M,1970-05-11,42,"Professeur des écoles, instituteur et assimilé",2026-03-15,2026-03-21,RNE_2026.csv,2026
+35288,LURTON,Gilles,M,1963-07-06,86,Personne diverse sans activité professionnelle de 60 ans et plus (sauf retraité),2026-03-22,2026-03-27,RNE_2026.csv,2026
+36088,DUBOT,Julien,M,1986-05-28,33,Cadre de la fonction publique,2026-03-22,2026-03-29,RNE_2026.csv,2026
+37015,THEPENIER,Marie-Laure,F,1964-06-30,38,Ingénieur et cadre technique d'entreprise,2026-03-15,2026-03-21,RNE_2026.csv,2026
+37063,VENGEON,Brigitte,F,1956-08-11,33,Cadre de la fonction publique,2026-03-22,2026-03-27,RNE_2026.csv,2026
+37132,GERVÈS,Valérie,F,1966-03-21,85,Personne diverse sans activité professionnelle de moins de 60 ans (sauf retraité),2026-03-15,2026-03-20,RNE_2026.csv,2026
+37214,BRIAND,Philippe,M,1960-10-26,23,Chef d'entreprise de 10 salariés ou plus,2026-03-15,2026-03-20,RNE_2026.csv,2026
+38085,DEZEMPTE,Gérard,M,1951-09-03,74,Ancien cadre,2026-03-15,2026-03-15,RNE_2026.csv,2026
+38140,LORIMIER,Philippe,M,1959-01-30,74,Ancien cadre,2026-03-22,2026-03-27,RNE_2026.csv,2026
+38172,PAPADOPULO,Jean,M,1959-08-19,72,"Ancien artisan, commerçant, chef d'entreprise",2026-03-15,2026-03-20,RNE_2026.csv,2026
+38193,MARION,Cyril,M,1971-06-23,34,"Professeur, profession scientifique",2026-03-22,2026-03-27,RNE_2026.csv,2026
+38486,HUGELÉ,Fabrice,M,1970-02-17,37,Cadre administratif et commercial d'entreprise,2026-03-22,2026-03-29,RNE_2026.csv,2026
+39279,GUYOT,David,M,1976-03-20,48,"Contremaître, agent de maîtrise",2026-03-15,2026-03-20,RNE_2026.csv,2026
+40243,CIVEL,Laurent,M,1976-03-19,33,Cadre de la fonction publique,2026-03-15,2026-03-21,RNE_2026.csv,2026
+40317,LAJUS,Christian,M,1953-04-30,74,Ancien cadre,2026-03-15,2026-03-22,RNE_2026.csv,2026
+41158,ROYER,Magali,F,1967-12-27,23,Chef d'entreprise de 10 salariés ou plus,2026-03-15,2026-03-20,RNE_2026.csv,2026
+42147,BAZILE,Christophe,M,1971-01-10,31,Profession libérale,2026-03-15,2026-03-20,RNE_2026.csv,2026
+44013,MARTIN-LAUNAY,Aurelie,F,1980-05-19,45,Profession intermédiaire administrative de la fonction publique,2026-03-15,2026-03-20,RNE_2026.csv,2026
+44015,JOUAN,Thomas,M,1987-07-13,33,Cadre de la fonction publique,2026-03-22,2026-03-28,RNE_2026.csv,2026
+44035,BOUVAIS,Erwan,M,1968-06-01,34,"Professeur, profession scientifique",2026-03-15,2026-03-21,RNE_2026.csv,2026
+44069,CRIAUD,Nicolas,M,1969-03-14,22,Commerçant et assimilé,2026-03-15,2026-03-20,RNE_2026.csv,2026
+44100,DRONNEAU,Jacques,M,1961-04-22,74,Ancien cadre,2026-03-15,2026-03-20,RNE_2026.csv,2026
+44114,ARROUËT,Sébastien,M,1981-09-03,23,Chef d'entreprise de 10 salariés ou plus,2026-03-15,2026-03-20,RNE_2026.csv,2026
+44120,BERTHOU,Philippe,M,1967-01-29,77,Ancien employé,2026-03-15,2026-03-21,RNE_2026.csv,2026
+44143,BOURGEAIS,Agnès,F,1973-02-24,34,"Professeur, profession scientifique",2026-03-22,2026-03-27,RNE_2026.csv,2026
+44154,PACAUD,Dorothée,F,1977-07-12,34,"Professeur, profession scientifique",2026-03-15,2026-03-21,RNE_2026.csv,2026
+44158,SACHOT,Claudine,F,1962-09-24,74,Ancien cadre,2026-03-15,2026-03-20,RNE_2026.csv,2026
+44172,DESCLOZIERS,Anthony,M,1985-04-04,85,Personne diverse sans activité professionnelle de moins de 60 ans (sauf retraité),2026-03-15,2026-03-20,RNE_2026.csv,2026
+44190,BOUCHER,Thomas,M,1982-06-23,33,Cadre de la fonction publique,2026-03-15,2026-03-20,RNE_2026.csv,2026
+45004,COLLEN-RENAUX,Tom,M,1999-10-29,33,Cadre de la fonction publique,2026-03-22,2026-03-28,RNE_2026.csv,2026
+45274,PORTUGUÈS,Yann,M,1977-12-10,22,Commerçant et assimilé,2026-03-22,2026-03-29,RNE_2026.csv,2026
+45284,GOURIN,Cédric,M,1976-07-25,35,"Profession de l'information, des arts et des spectacles",2026-03-22,2026-03-27,RNE_2026.csv,2026
+49015,BOLO,Philippe,M,1967-03-25,38,Ingénieur et cadre technique d'entreprise,2026-03-22,2026-03-27,RNE_2026.csv,2026
+49018,CHALOPIN,Philippe,M,1963-03-07,31,Profession libérale,2026-03-15,2026-03-22,RNE_2026.csv,2026
+49050,ROUSSEL,Mathieu,M,1979-02-27,85,Personne diverse sans activité professionnelle de moins de 60 ans (sauf retraité),2026-03-22,2026-03-27,RNE_2026.csv,2026
+49214,COCHET,Benoit,M,1989-04-25,37,Cadre administratif et commercial d'entreprise,2026-03-15,2026-03-20,RNE_2026.csv,2026
+49307,MANGEARD,Patrice,M,1962-09-24,42,"Professeur des écoles, instituteur et assimilé",2026-03-15,2026-03-21,RNE_2026.csv,2026
+49331,COQUEREAU,Genevieve,F,1959-09-26,75,Ancienne profession intermédiaire,2026-03-15,2026-03-22,RNE_2026.csv,2026
+50025,NICOLAS,David,M,1973-10-21,52,Employé civil et agent de service de la fonction publique,2026-03-15,2026-03-20,RNE_2026.csv,2026
+50218,GERMAIN,Nicolas,M,1995-03-12,31,Profession libérale,2026-03-22,2026-03-29,RNE_2026.csv,2026
+50502,LEJEUNE,Emmanuelle,F,1976-02-09,42,"Professeur des écoles, instituteur et assimilé",2026-03-22,2026-03-27,RNE_2026.csv,2026
+51242,BESSON,Thierry,M,1958-04-02,74,Ancien cadre,2026-03-15,2026-03-20,RNE_2026.csv,2026
+53016,LE GOFF,Béatrice,F,1963-01-07,72,"Ancien artisan, commerçant, chef d'entreprise",2026-03-15,2026-03-20,RNE_2026.csv,2026
+53147,MOTTAIS,Adrien,M,1988-04-22,33,Cadre de la fonction publique,2026-03-15,2026-03-20,RNE_2026.csv,2026
+54051,RIGGI,Marie-Christine,F,1965-01-12,45,Profession intermédiaire administrative de la fonction publique,2026-03-15,2026-03-22,RNE_2026.csv,2026
+54270,CARAMELLE,Laurent,M,1968-08-19,34,"Professeur, profession scientifique",2026-03-15,2026-03-22,RNE_2026.csv,2026
+54328,LOMBARD,William,M,1966-02-01,37,Cadre administratif et commercial d'entreprise,2026-03-15,2026-03-21,RNE_2026.csv,2026
+54382,BOVA,Olivier,M,1979-08-23,84,"Elève, étudiant",2026-03-15,2026-03-21,RNE_2026.csv,2026
+54493,BOMBARDIERI,Maurice,M,1953-10-17,77,Ancien employé,2026-03-15,2026-03-20,RNE_2026.csv,2026
+56078,KERDELHUÉ,Régis,M,1975-06-11,38,Ingénieur et cadre technique d'entreprise,2026-03-22,2026-03-28,RNE_2026.csv,2026
+56178,PERRAULT,Soizic,F,1977-02-18,34,"Professeur, profession scientifique",2026-03-22,2026-03-30,RNE_2026.csv,2026
+56260,ROBO,David,M,1970-06-10,33,Cadre de la fonction publique,2026-03-15,2026-03-23,RNE_2026.csv,2026
+57067,PERRIN,Jean-Luc,M,1965-10-11,11,Agriculteur sur petite exploitation,2026-03-15,2026-03-20,RNE_2026.csv,2026
+57106,CHABANE,Armel,M,1991-01-20,74,Ancien cadre,2026-03-15,2026-03-21,RNE_2026.csv,2026
+57323,BALCERZAK,Roland,M,1961-10-07,74,Ancien cadre,2026-03-15,2026-03-21,RNE_2026.csv,2026
+57663,ABATE,Patrick,M,1956-12-28,74,Ancien cadre,2026-03-15,2026-03-27,RNE_2026.csv,2026
+58059,GORCE,Gaëtan,M,1958-12-02,33,Cadre de la fonction publique,2026-03-15,2026-03-21,RNE_2026.csv,2026
+58086,BONNET,Yannis,M,1977-04-30,33,Cadre de la fonction publique,2026-03-22,2026-03-28,RNE_2026.csv,2026
+58194,THURIOT,Denis,M,1966-08-19,31,Profession libérale,2026-03-22,2026-03-28,RNE_2026.csv,2026
+58303,DESABRE,Eliane,F,1957-02-03,75,Ancienne profession intermédiaire,2026-03-22,2026-03-22,RNE_2026.csv,2026
+59139,BRICOUT,Frédéric,M,1972-02-28,85,Personne diverse sans activité professionnelle de moins de 60 ans (sauf retraité),2026-03-15,2026-03-22,RNE_2026.csv,2026
+59153,BOIS,Joël,M,1966-04-01,33,Cadre de la fonction publique,2026-03-22,2026-03-28,RNE_2026.csv,2026
+59279,CAURE,Laurent,M,1972-12-01,42,"Professeur des écoles, instituteur et assimilé",2026-03-22,2026-03-28,RNE_2026.csv,2026
+59286,BEHARELLE,Pierre,M,1960-03-23,38,Ingénieur et cadre technique d'entreprise,2026-03-22,2026-03-28,RNE_2026.csv,2026
+59340,RYCKEBUSCH,Olivier,M,1973-06-20,33,Cadre de la fonction publique,2026-03-15,2026-03-21,RNE_2026.csv,2026
+59386,LEGRAND,Dominique,M,1965-09-01,31,Profession libérale,2026-03-15,2026-03-21,RNE_2026.csv,2026
+59400,LORPHELIN,Martine,F,1961-12-01,77,Ancien employé,2026-03-15,2026-03-22,RNE_2026.csv,2026
+59484,GRINER,Pierre,M,1990-10-03,85,Personne diverse sans activité professionnelle de moins de 60 ans (sauf retraité),2026-03-15,2026-03-20,RNE_2026.csv,2026
+59526,ROUSSEL,Fabien,M,1969-04-16,37,Cadre administratif et commercial d'entreprise,2026-03-15,2026-03-22,RNE_2026.csv,2026
+60414,BOSINO,Jean-Pierre,M,1959-01-15,67,Ouvrier non qualifié de type industriel,2026-03-15,2026-03-21,RNE_2026.csv,2026
+60463,ZRARI,Badia,F,1975-03-24,37,Cadre administratif et commercial d'entreprise,2026-03-22,2026-03-29,RNE_2026.csv,2026
+60612,MATHIAULT,Pascale,F,1974-07-18,23,Chef d'entreprise de 10 salariés ou plus,2026-03-22,2026-03-28,RNE_2026.csv,2026
+62014,DISSAUX,Jean-Claude,M,1942-08-15,77,Ancien employé,2026-03-15,2026-03-22,RNE_2026.csv,2026
+62160,CUVILLIER,Frédéric,M,1968-12-09,34,"Professeur, profession scientifique",2026-03-15,2026-03-22,RNE_2026.csv,2026
+62573,WASYLIKOW,Cathy,F,1965-08-05,56,Personnel des services directs aux particuliers,2026-03-15,2026-03-22,RNE_2026.csv,2026
+62643,QUIQUET,Dimitri,M,1976-06-07,37,Cadre administratif et commercial d'entreprise,2026-03-15,2026-03-22,RNE_2026.csv,2026
+62765,DECOSTER,François,M,1973-04-17,22,Commerçant et assimilé,2026-03-15,2026-03-21,RNE_2026.csv,2026
+63263,CHAPUT,Thierry,M,1957-06-03,75,Ancienne profession intermédiaire,2026-03-15,2026-03-20,RNE_2026.csv,2026
+64348,PATRIARCHE,Nicolas,M,1976-04-06,85,Personne diverse sans activité professionnelle de moins de 60 ans (sauf retraité),2026-03-15,2026-03-20,RNE_2026.csv,2026
+66016,MAILLOLS,Aurélie,F,1980-02-15,31,Profession libérale,2026-03-15,2026-03-22,RNE_2026.csv,2026
+66210,MESTRES,Stéphane,M,1971-11-03,34,"Professeur, profession scientifique",2026-03-15,2026-03-20,RNE_2026.csv,2026
+67045,LUTZ,Claude,M,1963-01-18,74,Ancien cadre,2026-03-15,2026-03-21,RNE_2026.csv,2026
+67046,NOTH,Guillaume,M,1996-03-12,38,Ingénieur et cadre technique d'entreprise,2026-03-15,2026-03-21,RNE_2026.csv,2026
+67300,FURST,Laurent,M,1965-05-19,33,Cadre de la fonction publique,2026-03-15,2026-03-21,RNE_2026.csv,2026
+67348,CLAUSS,Robin,M,1991-07-23,37,Cadre administratif et commercial d'entreprise,2026-03-22,2026-03-22,RNE_2026.csv,2026
+67432,WEIGEL,Jacques,M,1959-02-23,31,Profession libérale,2026-03-15,2026-03-20,RNE_2026.csv,2026
+67437,LEYENBERGER,Stéphane,M,1972-06-21,37,Cadre administratif et commercial d'entreprise,2026-03-15,2026-03-20,RNE_2026.csv,2026
+68063,SORDI,Michel,M,1953-11-09,74,Ancien cadre,2026-03-15,2026-03-21,RNE_2026.csv,2026
+68112,KLEITZ,Francis,M,1961-01-14,38,Ingénieur et cadre technique d'entreprise,2026-03-15,2026-03-21,RNE_2026.csv,2026
+68166,RICHE,Laurent,M,1964-06-23,33,Cadre de la fonction publique,2026-03-15,2026-03-22,RNE_2026.csv,2026
+68256,ZIMMERMANN,Nicolas,M,1991-04-05,33,Cadre de la fonction publique,2026-03-22,2026-03-28,RNE_2026.csv,2026
+68271,RICHARD,Loïc,M,1972-07-23,23,Chef d'entreprise de 10 salariés ou plus,2026-03-15,2026-03-20,RNE_2026.csv,2026
+68278,MATHIEU-BECHT,Catherine,F,1959-07-25,75,Ancienne profession intermédiaire,2026-03-15,2026-03-21,RNE_2026.csv,2026
+69179,GOUGNE,Yves,M,1953-05-09,74,Ancien cadre,2026-03-15,2026-03-20,RNE_2026.csv,2026
+69273,ERACLAS,Benoit,M,1980-02-10,38,Ingénieur et cadre technique d'entreprise,2026-03-15,2026-03-23,RNE_2026.csv,2026
+69277,VALÉRO,Daniel,M,1961-12-14,74,Ancien cadre,2026-03-15,2026-03-20,RNE_2026.csv,2026
+71235,DEYNOUX,Dominique,M,1952-08-04,74,Ancien cadre,2026-03-15,2026-03-21,RNE_2026.csv,2026
+71356,CHARDEAU,Michel,M,1954-07-22,78,Ancien ouvrier,2026-03-15,2026-03-20,RNE_2026.csv,2026
+72132,REVEAU,Didier,M,1958-08-08,37,Cadre administratif et commercial d'entreprise,2026-03-15,2026-03-21,RNE_2026.csv,2026
+72340,CHOLLET,David,M,1973-07-05,52,Employé civil et agent de service de la fonction publique,2026-03-15,2026-03-20,RNE_2026.csv,2026
+73081,BOULNOIS,Vincent,M,1977-02-06,12,Agriculteur sur moyenne exploitation,2026-03-15,2026-03-20,RNE_2026.csv,2026
+74189,PROVOST,Pascal,M,1959-09-14,74,Ancien cadre,2026-03-15,2026-03-20,RNE_2026.csv,2026
+74200,WENDLING,Nadine,F,1979-05-20,85,Personne diverse sans activité professionnelle de moins de 60 ans (sauf retraité),2026-03-15,2026-03-22,RNE_2026.csv,2026
+74218,GRANDCHAMP,Jacques,M,1953-08-28,74,Ancien cadre,2026-03-15,2026-03-22,RNE_2026.csv,2026
+74220,PUGIN,Lucas,M,1975-12-29,38,Ingénieur et cadre technique d'entreprise,2026-03-15,2026-03-20,RNE_2026.csv,2026
+74240,MARIOTTI,Claude,M,1975-01-22,37,Cadre administratif et commercial d'entreprise,2026-03-15,2026-03-21,RNE_2026.csv,2026
+74241,GERVOIS,Sonia,F,1970-05-06,85,Personne diverse sans activité professionnelle de moins de 60 ans (sauf retraité),2026-03-15,2026-03-20,RNE_2026.csv,2026
+74244,AVOUAC,Boris,M,1974-09-30,48,"Contremaître, agent de maîtrise",2026-03-15,2026-03-21,RNE_2026.csv,2026
+74280,COLLOMB-PATTON,Claude,M,1957-01-14,71,Ancien agriculteur exploitant,2026-03-15,2026-03-22,RNE_2026.csv,2026
+76114,DORE,Christophe,M,1968-05-21,21,Artisan,2026-03-15,2026-03-21,RNE_2026.csv,2026
+76259,ROUSSEL,David,M,1976-03-17,45,Profession intermédiaire administrative de la fonction publique,2026-03-22,2026-03-27,RNE_2026.csv,2026
+76451,VION,Francois Andre Pierre,M,1967-10-05,37,Cadre administratif et commercial d'entreprise,2026-03-15,2026-03-20,RNE_2026.csv,2026
+77210,LEDOUX,Emmanuel,M,1962-09-05,74,Ancien cadre,2026-03-15,2026-03-21,RNE_2026.csv,2026
+77215,GARCIA ROBIN,Jean-Paul,M,1962-01-06,31,Profession libérale,2026-03-15,2026-03-21,RNE_2026.csv,2026
+77251,BISSON,Michel,M,1957-08-01,74,Ancien cadre,2026-03-15,2026-03-20,RNE_2026.csv,2026
+77258,DELAUNAY,Nicolas,M,1972-06-02,37,Cadre administratif et commercial d'entreprise,2026-03-15,2026-03-21,RNE_2026.csv,2026
+77288,MEBAREK,Kadir,M,1975-05-16,31,Profession libérale,2026-03-15,2026-03-21,RNE_2026.csv,2026
+77316,ZAKEOSSIAN,Dikran,M,1974-01-27,38,Ingénieur et cadre technique d'entreprise,2026-03-22,2026-03-27,RNE_2026.csv,2026
+77373,BORD,Gilles,M,1969-04-27,74,Ancien cadre,2026-03-15,2026-03-21,RNE_2026.csv,2026
+77379,LAVENKA,Olivier,M,1971-06-07,74,Ancien cadre,2026-03-15,2026-03-20,RNE_2026.csv,2026
+77468,LE LAY-FELZINE,Guillaume,M,1963-02-27,86,Personne diverse sans activité professionnelle de 60 ans et plus (sauf retraité),2026-03-15,2026-03-21,RNE_2026.csv,2026
+77479,WATHLÉ,Daniel,M,1972-07-15,37,Cadre administratif et commercial d'entreprise,2026-03-22,2026-03-28,RNE_2026.csv,2026
+78138,ARENOU,Catherine,F,1953-06-22,31,Profession libérale,2026-03-15,2026-03-22,RNE_2026.csv,2026
+78233,DELAMAIRE,Michel,M,1954-08-03,33,Cadre de la fonction publique,2026-03-15,2026-03-15,RNE_2026.csv,2026
+78372,VERDIN,Jérôme,M,1978-05-02,37,Cadre administratif et commercial d'entreprise,2026-03-22,2026-03-30,RNE_2026.csv,2026
+78418,LEMAIRE,Antoine,M,1992-02-21,31,Profession libérale,2026-03-22,2026-03-29,RNE_2026.csv,2026
+78423,MERCKAERT,Lorrain,M,1970-11-22,85,Personne diverse sans activité professionnelle de moins de 60 ans (sauf retraité),2026-03-15,2026-03-21,RNE_2026.csv,2026
+78490,CARNEIRO,Sandrine,F,1975-01-11,31,Profession libérale,2026-03-22,2026-03-27,RNE_2026.csv,2026
+78498,BERNO DOS SANTOS,Sandrine,F,1972-09-24,22,Commerçant et assimilé,2026-03-22,2026-03-22,RNE_2026.csv,2026
+79049,MÉNARD,Emmanuelle,F,1970-08-31,23,Chef d'entreprise de 10 salariés ou plus,2026-03-15,2026-03-20,RNE_2026.csv,2026
+80481,BILLORÉ,Robert,M,1961-01-31,38,Ingénieur et cadre technique d'entreprise,2026-03-15,2026-03-22,RNE_2026.csv,2026
+82033,BESIERS,Jean-Philippe,M,1968-08-28,22,Commerçant et assimilé,2026-03-22,2026-03-22,RNE_2026.csv,2026
+83049,MOUTTET,Bernard,M,1965-10-02,37,Cadre administratif et commercial d'entreprise,2026-03-15,2026-03-23,RNE_2026.csv,2026
+83050,STRAMBIO,Richard,M,1958-04-02,31,Profession libérale,2026-03-22,2026-03-29,RNE_2026.csv,2026
+83090,BENEVENTI,Robert,M,1943-09-23,72,"Ancien artisan, commerçant, chef d'entreprise",2026-03-15,2026-03-21,RNE_2026.csv,2026
+83129,BOCCALETTI,Frédéric,M,1973-11-23,85,Personne diverse sans activité professionnelle de moins de 60 ans (sauf retraité),2026-03-22,2026-03-30,RNE_2026.csv,2026
+84054,GONZALVEZ,Pierre,M,1968-09-13,72,"Ancien artisan, commerçant, chef d'entreprise",2026-03-22,2026-03-27,RNE_2026.csv,2026
+84064,FLAUGERE,Hervé,M,1969-03-08,47,Technicien,2026-03-15,2026-03-20,RNE_2026.csv,2026
+84072,CLAUDON,Stéphane,M,1966-02-11,31,Profession libérale,2026-03-22,2026-03-28,RNE_2026.csv,2026
+84092,HEBRARD,Joris,M,1982-05-31,31,Profession libérale,2026-03-15,2026-03-21,RNE_2026.csv,2026
+85003,ROY,Franck,M,1972-08-13,33,Cadre de la fonction publique,2026-03-15,2026-03-20,RNE_2026.csv,2026
+85051,MOINET,Isabelle,F,1958-06-07,75,Ancienne profession intermédiaire,2026-03-15,2026-03-22,RNE_2026.csv,2026
+85092,HOCBON,Ludovic,M,1974-07-12,11,Agriculteur sur petite exploitation,2026-03-22,2026-03-22,RNE_2026.csv,2026
+85226,VIEL,Kathia,F,1977-05-15,31,Profession libérale,2026-03-15,2026-03-15,RNE_2026.csv,2026
+86137,DAZAS,Joël,M,1957-01-29,74,Ancien cadre,2026-03-15,2026-03-21,RNE_2026.csv,2026
+86139,BAYOU,Rémi,M,1970-03-03,67,Ouvrier non qualifié de type industriel,2026-03-15,2026-03-20,RNE_2026.csv,2026
+87154,BEAUDET,Hervé,M,1969-04-26,33,Cadre de la fonction publique,2026-03-15,2026-03-21,RNE_2026.csv,2026
+88196,GION,Thomas,M,1991-01-12,37,Cadre administratif et commercial d'entreprise,2026-03-15,2026-03-20,RNE_2026.csv,2026
+88413,TOUSSAINT,Bruno,M,1962-03-22,74,Ancien cadre,2026-03-22,2026-03-29,RNE_2026.csv,2026
+89025,HABSAOUI,Jamilah,F,1977-09-06,55,Employé de commerce,2026-03-15,2026-03-22,RNE_2026.csv,2026
+89206,SORET,Nicolas,M,1981-02-05,37,Cadre administratif et commercial d'entreprise,2026-03-15,2026-03-21,RNE_2026.csv,2026
+89257,BOUCHER,François,M,1958-02-09,22,Commerçant et assimilé,2026-03-22,2026-03-28,RNE_2026.csv,2026
+89428,CHABOLLE,Jean-François,M,1954-01-12,72,"Ancien artisan, commerçant, chef d'entreprise",2026-03-15,2026-03-21,RNE_2026.csv,2026
+90052,CODDET,Christian,M,1949-03-28,34,"Professeur, profession scientifique",2026-03-22,2026-03-28,RNE_2026.csv,2026
+91086,LEROY,Vivien,M,1976-11-10,37,Cadre administratif et commercial d'entreprise,2026-03-22,2026-03-28,RNE_2026.csv,2026
+91106,RODRIGUES,Alberto,M,1962-10-09,48,"Contremaître, agent de maîtrise",2026-03-15,2026-03-21,RNE_2026.csv,2026
+91122,VIGIER,Jean-François,M,1963-06-20,31,Profession libérale,2026-03-15,2026-03-21,RNE_2026.csv,2026
+91161,REZGUI,Rafika,F,1974-12-01,37,Cadre administratif et commercial d'entreprise,2026-03-15,2026-03-21,RNE_2026.csv,2026
+91286,RIO,Philippe,M,1974-08-26,38,Ingénieur et cadre technique d'entreprise,2026-03-15,2026-03-21,RNE_2026.csv,2026
+91326,BENSARSA REDA,Lamia,F,1983-01-31,33,Cadre de la fonction publique,2026-03-15,2026-03-21,RNE_2026.csv,2026
+91573,VEROTS,Dominique,M,1960-11-19,74,Ancien cadre,2026-03-15,2026-03-21,RNE_2026.csv,2026
+92009,CROSNIER LECONTE,Pierre,M,1978-04-12,38,Ingénieur et cadre technique d'entreprise,2026-03-22,2026-03-28,RNE_2026.csv,2026
+92019,SEGAUD,Carl,M,1973-04-07,85,Personne diverse sans activité professionnelle de moins de 60 ans (sauf retraité),2026-03-15,2026-03-20,RNE_2026.csv,2026
+92062,CECCALDI-RAYNAUD,Joëlle,F,1951-02-09,33,Cadre de la fonction publique,2026-03-15,2026-03-20,RNE_2026.csv,2026
+92064,BERDOATI,Éric,M,1964-05-09,23,Chef d'entreprise de 10 salariés ou plus,2026-03-15,2026-03-21,RNE_2026.csv,2026
+94015,ASLANGUL,Charles,M,1989-01-25,31,Profession libérale,2026-03-15,2026-03-21,RNE_2026.csv,2026
+94044,LECOUFLE,Françoise,F,1954-06-25,72,"Ancien artisan, commerçant, chef d'entreprise",2026-03-15,2026-03-20,RNE_2026.csv,2026
+94054,SOUID,Imène,F,1978-07-20,33,Cadre de la fonction publique,2026-03-22,2026-03-28,RNE_2026.csv,2026
+94068,DELECROIX,Pierre-Michel,M,1964-08-24,23,Chef d'entreprise de 10 salariés ou plus,2026-03-15,2026-03-20,RNE_2026.csv,2026
+94071,PERRE,David,M,1970-05-23,33,Cadre de la fonction publique,2026-03-22,2026-03-29,RNE_2026.csv,2026
+95014,LEGAL,Alexandre,M,1972-03-07,23,Chef d'entreprise de 10 salariés ou plus,2026-03-15,2026-03-20,RNE_2026.csv,2026
+95018,MOTHRON,Georges,M,1948-04-05,74,Ancien cadre,2026-03-22,2026-03-28,RNE_2026.csv,2026
+95019,DOLL,Pascal,M,1954-12-16,72,"Ancien artisan, commerçant, chef d'entreprise",2026-03-15,2026-03-20,RNE_2026.csv,2026
+95176,BOËDEC,Yannick,M,1969-08-27,74,Ancien cadre,2026-03-15,2026-03-21,RNE_2026.csv,2026
+95219,HAQUIN,Xavier,M,1970-08-18,72,"Ancien artisan, commerçant, chef d'entreprise",2026-03-22,2026-03-27,RNE_2026.csv,2026
+97103,MADO,Michel,M,1979-08-22,34,"Professeur, profession scientifique",2026-03-22,2026-03-29,RNE_2026.csv,2026
+97401,FERRERE,Eric,M,1964-01-29,33,Cadre de la fonction publique,2026-03-15,2026-03-22,RNE_2026.csv,2026
+97404,HOARAU,Mathieu,M,1984-12-15,85,Personne diverse sans activité professionnelle de moins de 60 ans (sauf retraité),2026-03-15,2026-03-20,RNE_2026.csv,2026
+97602,ANTOISSI,Abdou-Lihariti,M,1981-09-11,33,Cadre de la fonction publique,2026-03-22,2026-03-22,RNE_2026.csv,2026
+97228,AZEROT,Bruno Nestor,M,1961-07-22,22,Commerçant et assimilé,2026-03-15,2026-03-15,RNE_2026.csv,2026
+97311,ADAM,Lenaïck,M,1992-02-19,22,Commerçant et assimilé,2026-03-22,2026-03-27,RNE_2026.csv,2026

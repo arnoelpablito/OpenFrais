@@ -1,0 +1,19 @@
+{
+  "demandes": 284,
+  "depenses": 2949,
+  "lignes_agregees": 1525,
+  "documents": 1092,
+  "preuves": 5921,
+  "controles": 786,
+  "communes": 284,
+  "maires_2026": 267,
+  "insee_indicateurs": 18760,
+  "ofgl_finances": 0,
+  "fournisseurs": 1037,
+  "fichiers_json": 284,
+  "base_sqlite": "openfrais.db",
+  "date_construction_utc": "2026-11-15T20:32:32.260172+00:00",
+  "api_utilisees": false,
+  "source_insee": "comparateur.csv",
+  "rne_millesime": 2026
+}

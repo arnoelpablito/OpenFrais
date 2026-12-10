@@ -1,0 +1,285 @@
+﻿commune_id,code_insee,nom,departement,region,code_epci,siren_mairie,population,population_annee,revenu_median,taux_pauvrete,superficie,codes_postaux,statut_appariement
+62014,62014,Aire-sur-la-Lys,62,,,,9598.0,2023.0,23150.0,20.0,33.38,,nom_exact_unique
+85003,85003,Aizenay,85,,,,10365.0,2023.0,26220.0,7.0,81.06,,nom_exact_unique
+45004,45004,Amilly,45,,,,13582.0,2023.0,25190.0,15.0,40.26,,code_courant
+95014,95014,Andilly,95,,,,2742.0,2023.0,32810.0,11.0,2.7,,code_courant
+35003,35003,Andouillé-Neuville,35,,,,1017.0,2023.0,26600.0,,12.61,,nom_exact_unique
+sans_code:1 - Arcs,,Arcs,,,,,,,,,,,commune_non_identifiee
+95018,95018,Argenteuil,95,,,,106130.0,2023.0,21300.0,29.8,17.22,,nom_exact_unique
+95019,95019,Arnouville,95,,,,15023.0,2023.0,22380.0,25.0,2.84,,nom_exact_unique
+sans_code:1 - Arpaillargues-et-Aureilhac,,Arpaillargues-et-Aureilhac,,,,,,,,,,,commune_non_identifiee
+25031,25031,Audincourt,25,,,,14071.0,2023.0,20850.0,27.0,8.76,,nom_exact_unique
+89025,89025,Avallon,89,,,,6305.0,2023.0,21800.0,25.0,26.75,,nom_exact_unique
+50025,50025,Avranches,50,,,,10143.0,2023.0,24780.0,15.0,10.99,,nom_exact_unique
+49015,49015,Avrillé,49,,,,15251.0,2023.0,28520.0,10.0,15.84,,code_courant
+37015,37015,Azay-sur-Cher,37,,,,3243.0,2023.0,29650.0,5.0,22.85,,nom_exact_unique
+30028,30028,Bagnols-sur-Cèze,30,,,,18112.0,2023.0,21280.0,30.0,31.37,,nom_exact_unique
+97103,97103,Baie-Mahault,971,,,,30924.0,2023.0,,,46.0,,nom_exact_unique
+34022,34022,Baillargues,34,,,,7829.0,2023.0,28150.0,11.0,7.68,,nom_exact_unique
+53016,53016,Bais,53,,,,1222.0,2023.0,23270.0,,26.23,,code_courant
+97602,97602,Bandraboua,976,,,,,,,,,,nom_exact_unique
+66016,66016,Banyuls-sur-Mer,66,,,,4496.0,2023.0,25280.0,17.0,42.43,,nom_exact_unique
+54051,54051,Batilly,54,,,,1313.0,2023.0,29560.0,,6.37,,nom_exact_unique
+49018,49018,Baugé-en-Anjou,49,,,,11712.0,2023.0,24110.0,13.0,268.16,,nom_exact_unique
+14047,14047,Bayeux,14,,,,12659.0,2023.0,24120.0,17.0,7.1,,nom_exact_unique
+21054,21054,Beaune,21,,,,20352.0,2023.0,25870.0,15.0,31.3,,nom_exact_unique
+69179,69179,Beauvallon,69,,,,4260.0,2023.0,31360.0,4.0,24.85,,code_courant
+27056,27056,Bernay,27,,,,9765.0,2023.0,23080.0,22.0,24.03,,nom_exact_unique
+57067,57067,Bertrange,57,,,,2941.0,2023.0,33920.0,6.0,6.82,,nom_exact_unique
+44013,44013,Besné,44,,,,3322.0,2023.0,26930.0,6.0,17.54,,nom_exact_unique
+35024,35024,Betton,35,,,,12964.0,2023.0,30010.0,8.0,26.73,,nom_exact_unique
+67045,67045,Bischoffsheim,67,,,,3342.0,2023.0,31530.0,5.0,12.33,,nom_exact_unique
+67046,67046,Bischwiller,67,,,,12242.0,2023.0,23070.0,21.0,17.25,,nom_exact_unique
+44015,44015,Blain,44,,,,10376.0,2023.0,25370.0,10.0,101.72,,nom_exact_unique
+33058,33058,Blaye,33,,,,5066.0,2023.0,21820.0,26.0,6.42,,nom_exact_unique
+92009,92009,Bois-Colombes,92,,,,28909.0,2023.0,37240.0,10.0,1.92,,nom_exact_unique
+76114,76114,Bolbec,76,,,,11590.0,2023.0,20880.0,24.0,12.24,,nom_exact_unique
+91086,91086,Bondoufle,91,,,,10767.0,2023.0,29360.0,9.0,6.76,,nom_exact_unique
+19028,19028,Bort-les-Orgues,19,,,,2483.0,2023.0,22350.0,20.0,15.07,,nom_exact_unique
+24053,24053,Boulazac Isle Manoire,24,,,,10759.0,2023.0,26190.0,12.0,55.95,,nom_exact_unique
+62160,62160,Boulogne-sur-Mer,62,,,,40539.0,2023.0,19800.0,30.5,8.42,,nom_exact_unique
+57106,57106,Bouzonville,57,,,,3721.0,2023.0,22140.0,25.0,13.9,,nom_exact_unique
+79049,79049,Bressuire,79,,,,19970.0,2023.0,24130.0,16.0,180.59,,nom_exact_unique
+91106,91106,Breux-Jouy,91,,,,1285.0,2023.0,30160.0,,4.68,,nom_exact_unique
+49050,49050,Brissac Loire Aubance,49,,,,10878.0,2023.0,27020.0,6.0,120.89,,nom_exact_unique
+35047,35047,Bruz,35,,,,19683.0,2023.0,28230.0,11.0,29.95,,nom_exact_unique
+94015,94015,Bry-sur-Marne,94,,,,18503.0,2023.0,35470.0,9.0,3.35,,nom_exact_unique
+91122,91122,Bures-sur-Yvette,91,,,,9548.0,2023.0,38250.0,8.0,4.17,,nom_exact_unique
+34057,34057,Castelnau-le-Lez,34,,,,26058.0,2023.0,28200.0,14.7,11.18,,nom_exact_unique
+82033,82033,Castelsarrasin,82,,,,14343.0,2023.0,22400.0,21.0,76.77,,nom_exact_unique
+59139,59139,Caudry,59,,,,13833.0,2023.0,20040.0,29.0,12.94,,nom_exact_unique
+33119,33119,Cenon,33,,,,26834.0,2023.0,21170.0,28.9,5.52,,nom_exact_unique
+68063,68063,Cernay,68,,,,12057.0,2023.0,25440.0,15.0,18.04,,code_courant
+01071,01071,Cessy,01,,,,5832.0,2023.0,47240.0,10.0,6.39,,nom_exact_unique
+33122,33122,Cestas,33,,,,16666.0,2023.0,32760.0,5.0,99.57,,nom_exact_unique
+78138,78138,Chanteloup-les-Vignes,78,,,,10861.0,2023.0,21940.0,26.0,3.33,,nom_exact_unique
+85051,85051,Chantonnay,85,,,,8557.0,2023.0,24630.0,11.0,82.91,,nom_exact_unique
+03060,03060,Charmeil,03,,,,947.0,2023.0,27060.0,,7.4,,nom_exact_unique
+38085,38085,Charvieu-Chavagneux,38,,,,10547.0,2023.0,26680.0,12.0,8.65,,nom_exact_unique
+91161,91161,Chilly-Mazarin,91,,,,20443.0,2023.0,25860.0,18.0,5.57,,nom_exact_unique
+37063,37063,Château-Renault,37,,,,4392.0,2023.0,22230.0,20.0,3.51,,nom_exact_unique
+02168,02168,Château-Thierry,02,,,,15097.0,2023.0,20900.0,29.0,16.55,,nom_exact_unique
+13026,13026,Châteauneuf-les-Martigues,13,,,,18455.0,2023.0,26690.0,14.0,31.65,,nom_exact_unique
+92019,92019,Châtenay-Malabry,92,,,,35825.0,2023.0,31250.0,13.1,6.38,,nom_exact_unique
+34079,34079,Clermont-l'Hérault,34,,,,9461.0,2023.0,21320.0,28.0,32.49,,nom_exact_unique
+03080,03080,Cognat-Lyonne,03,,,,706.0,2023.0,26050.0,,12.51,,nom_exact_unique
+59153,59153,Condé-sur-l'Escaut,59,,,,9253.0,2023.0,18400.0,36.0,18.4,,nom_exact_unique
+69273,69273,Corbas,69,,,,11315.0,2023.0,28160.0,9.0,11.88,,nom_exact_unique
+95176,95176,Cormeilles-en-Parisis,95,,,,27292.0,2023.0,32450.0,10.6,8.48,,nom_exact_unique
+58086,58086,Cosne-Cours-sur-Loire,58,,,,9733.0,2023.0,23560.0,20.0,53.3,,nom_exact_unique
+sans_code:1 - Croix,,Croix,,,,,,,,,,,homonymie
+38140,38140,Crolles,38,,,,8609.0,2023.0,31300.0,7.0,14.21,,nom_exact_unique
+29042,29042,Crozon,29,,,,7499.0,2023.0,26720.0,12.0,80.37,,nom_exact_unique
+33140,33140,Créon,33,,,,4950.0,2023.0,25020.0,13.0,8.02,,nom_exact_unique
+83049,83049,Cuers,83,,,,13271.0,2023.0,26770.0,14.0,50.53,,nom_exact_unique
+31136,31136,Cépet,31,,,,2389.0,2023.0,28060.0,7.0,7.11,,nom_exact_unique
+14220,14220,Deauville,14,,,,3539.0,2023.0,27260.0,14.0,3.57,,nom_exact_unique
+01143,01143,Divonne-les-Bains,01,,,,10464.0,2023.0,52680.0,10.0,33.88,,nom_exact_unique
+29046,29046,Douarnenez,29,,,,14068.0,2023.0,24530.0,15.0,24.94,,nom_exact_unique
+83050,83050,Draguignan,83,,,,40826.0,2023.0,23900.0,21.5,53.75,,nom_exact_unique
+95219,95219,Ermont,95,,,,29489.0,2023.0,27950.0,17.6,4.16,,nom_exact_unique
+33162,33162,Eysines,33,,,,24825.0,2023.0,27210.0,13.7,12.01,,nom_exact_unique
+51242,51242,Fagnières,51,,,,4858.0,2023.0,25400.0,12.0,19.48,,nom_exact_unique
+01160,01160,Ferney-Voltaire,01,,,,12094.0,2023.0,29500.0,28.0,4.78,,nom_exact_unique
+78233,78233,Feucherolles,78,,,,3043.0,2023.0,47730.0,3.0,12.85,,nom_exact_unique
+14271,14271,Fleury-sur-Orne,14,,,,5941.0,2023.0,23850.0,16.0,6.75,,nom_exact_unique
+85092,85092,Fontenay-le-Comte,85,,,,14059.0,2023.0,24230.0,17.0,34.05,,nom_exact_unique
+38172,38172,Four,38,,,,1673.0,2023.0,31400.0,,11.82,,nom_exact_unique
+76259,76259,Fécamp,76,,,,17313.0,2023.0,22230.0,22.0,15.07,,nom_exact_unique
+69277,69277,Genas,69,,,,13421.0,2023.0,35100.0,5.0,23.84,,nom_exact_unique
+90052,90052,Giromagny,90,,,,2907.0,2023.0,23150.0,21.0,5.65,,nom_exact_unique
+33192,33192,Gradignan,33,,,,26952.0,2023.0,29230.0,12.0,15.77,,nom_exact_unique
+50218,50218,Granville,50,,,,12510.0,2023.0,25680.0,15.0,9.9,,nom_exact_unique
+77215,77215,Gretz-Armainvilliers,77,,,,8825.0,2023.0,27310.0,14.0,13.51,,nom_exact_unique
+91286,91286,Grigny,91,,,,26842.0,2023.0,16470.0,44.9,4.87,,code_courant
+68112,68112,Guebwiller,68,,,,11243.0,2023.0,23630.0,19.0,9.68,,nom_exact_unique
+56078,56078,Guidel,56,,,,12338.0,2023.0,29940.0,7.0,52.29,,nom_exact_unique
+29069,29069,Guilers,29,,,,8268.0,2023.0,27170.0,6.0,18.98,,nom_exact_unique
+33199,33199,Gujan-Mestras,33,,,,22153.0,2023.0,29230.0,9.6,53.99,,nom_exact_unique
+44069,44069,Guérande,44,,,,16804.0,2023.0,28630.0,8.0,81.44,,nom_exact_unique
+88196,88196,Gérardmer,88,,,,7581.0,2023.0,25150.0,14.0,54.78,,nom_exact_unique
+59279,59279,Halluin,59,,,,20715.0,2023.0,23950.0,19.0,12.56,,nom_exact_unique
+59286,59286,Haubourdin,59,,,,15074.0,2023.0,23630.0,18.0,5.31,,nom_exact_unique
+57323,57323,Hettange-Grande,57,,,,7772.0,2023.0,36690.0,10.0,16.27,,nom_exact_unique
+22081,22081,Hillion,22,,,,4335.0,2023.0,27110.0,7.0,24.76,,nom_exact_unique
+71235,71235,Hurigny,71,,,,1959.0,2023.0,29950.0,,9.2,,nom_exact_unique
+54270,54270,Hussigny-Godbrange,54,,,,3912.0,2023.0,31560.0,14.0,15.37,,nom_exact_unique
+14341,14341,Ifs,14,,,,11937.0,2023.0,25030.0,16.0,9.06,,nom_exact_unique
+36088,36088,Issoudun,36,,,,11159.0,2023.0,22900.0,18.0,36.6,,nom_exact_unique
+89206,89206,Joigny,89,,,,9016.0,2023.0,20070.0,32.0,46.67,,nom_exact_unique
+91326,91326,Juvisy-sur-Orge,91,,,,19292.0,2023.0,26450.0,19.0,2.24,,nom_exact_unique
+68166,68166,Kingersheim,68,,,,13354.0,2023.0,25950.0,14.0,6.69,,nom_exact_unique
+17190,17190,L'Houmeau,17,,,,3000.0,2023.0,30920.0,7.0,4.22,,nom_exact_unique
+38193,38193,L'Isle-d'Abeau,38,,,,17515.0,2023.0,23940.0,20.0,9.11,,nom_exact_unique
+84054,84054,L'Isle-sur-la-Sorgue,84,,,,20244.0,2023.0,25550.0,17.0,44.57,,nom_exact_unique
+31561,31561,L'Union,31,,,,12638.0,2023.0,31430.0,8.0,6.77,,nom_exact_unique
+97404,97404,L'Étang-Salé,974,,,,14464.0,2023.0,22870.0,27.0,38.65,,nom_exact_unique
+sans_code:1 - La Bernardière,,La Bernardière,,,,,,,,,,,commune_non_identifiee
+44035,44035,La Chapelle-sur-Erdre,44,,,,20690.0,2023.0,31490.0,7.0,33.42,,nom_exact_unique
+58059,58059,La Charité-sur-Loire,58,,,,4705.0,2023.0,23010.0,21.0,15.78,,nom_exact_unique
+13028,13028,La Ciotat,13,,,,38477.0,2023.0,26590.0,16.0,31.46,,nom_exact_unique
+06044,06044,La Colle-sur-Loup,06,,,,8202.0,2023.0,32700.0,10.0,9.82,,nom_exact_unique
+72132,72132,La Ferté-Bernard,72,,,,8740.0,2023.0,23720.0,18.0,14.96,,nom_exact_unique
+05059,05059,La Freissinouse,05,,,,972.0,2023.0,27070.0,,8.32,,nom_exact_unique
+77210,77210,La Grande-Paroisse,77,,,,2893.0,2023.0,27300.0,7.0,29.07,,nom_exact_unique
+17300,17300,La Rochelle,17,,,,79851.0,2023.0,24960.0,19.9,28.43,,code_courant
+33529,33529,La Teste-de-Buch,33,,,,27566.0,2023.0,27940.0,11.6,180.2,,nom_exact_unique
+29105,29105,Landivisiau,29,,,,9426.0,2023.0,24850.0,13.0,18.99,,nom_exact_unique
+22113,22113,Lannion,22,,,,20315.0,2023.0,25750.0,16.0,43.91,,nom_exact_unique
+02408,02408,Laon,02,,,,24220.0,2023.0,19870.0,31.9,42.0,,nom_exact_unique
+84064,84064,Lapalud,84,,,,3853.0,2023.0,23790.0,18.0,17.37,,nom_exact_unique
+39279,39279,Larnaud,39,,,,608.0,2023.0,26190.0,,10.67,,nom_exact_unique
+73081,73081,Le Châtelard,73,,,,686.0,2023.0,25550.0,,18.0,,nom_exact_unique
+44120,44120,Le Pellerin,44,,,,5319.0,2023.0,26610.0,9.0,30.65,,nom_exact_unique
+84092,84092,Le Pontet,84,,,,18386.0,2023.0,21780.0,27.0,10.77,,code_courant
+35240,35240,Le Rheu,35,,,,9839.0,2023.0,27560.0,12.0,18.89,,nom_exact_unique
+03306,03306,Le Vernet,03,,,,1919.0,2023.0,28930.0,,10.07,,code_courant
+59340,59340,Leffrinckoucke,59,,,,4078.0,2023.0,26850.0,11.0,7.28,,nom_exact_unique
+97401,97401,Les Avirons,974,,,,11536.0,2023.0,21880.0,28.0,26.27,,nom_exact_unique
+33240,33240,Lesparre-Médoc,33,,,,5872.0,2023.0,21840.0,24.0,36.97,,nom_exact_unique
+77251,77251,Lieusaint,77,,,,14017.0,2023.0,27000.0,14.0,11.97,,code_courant
+80481,80481,Lihons,80,,,,463.0,2023.0,22070.0,,12.42,,nom_exact_unique
+94044,94044,Limeil-Brévannes,94,,,,27406.0,2023.0,25110.0,18.6,6.93,,nom_exact_unique
+37132,37132,Loches,37,,,,6234.0,2023.0,23440.0,20.0,27.06,,nom_exact_unique
+77258,77258,Lognes,77,,,,15074.0,2023.0,25220.0,17.0,3.37,,nom_exact_unique
+49307,49307,Loire-Authion,49,,,,16765.0,2023.0,27910.0,5.0,113.66,,nom_exact_unique
+64348,64348,Lons,64,,,,13606.0,2023.0,27270.0,12.0,11.53,,nom_exact_unique
+86137,86137,Loudun,86,,,,6839.0,2023.0,22700.0,20.0,43.77,,nom_exact_unique
+27375,27375,Louviers,27,,,,18705.0,2023.0,21870.0,26.0,27.06,,nom_exact_unique
+28218,28218,Lucé,28,,,,15921.0,2023.0,21450.0,26.0,6.43,,nom_exact_unique
+54328,54328,Ludres,54,,,,5843.0,2023.0,30300.0,6.0,8.18,,nom_exact_unique
+18133,18133,Lunery,18,,,,1486.0,2023.0,23500.0,,32.87,,nom_exact_unique
+86139,86139,Lusignan,86,,,,2544.0,2023.0,24330.0,15.0,37.82,,nom_exact_unique
+sans_code:1 - Lyon - 2e arrondissement,,Lyon - 2e arrondissement,,,,,,,,,,,commune_non_identifiee
+sans_code:1 - Lyon - 7e arrondissement,,Lyon - 7e arrondissement,,,,,,,,,,,commune_non_identifiee
+sans_code:1 - Mairie de Capesterre-Belle-Eau,,Mairie de Capesterre-Belle-Eau,,,,,,,,,,,commune_non_identifiee
+sans_code:1 - Mairie de Fontenay-aux-Roses,,Mairie de Fontenay-aux-Roses,,,,,,,,,,,commune_non_identifiee
+sans_code:1 - Mairie de Levallois-Perret,,Mairie de Levallois-Perret,,,,,,,,,,,commune_non_identifiee
+sans_code:1 - Mairie de Lomme,,Mairie de Lomme,,,,,,,,,,,commune_non_identifiee
+sans_code:1 - Mairie de Mazamet,,Mairie de Mazamet,,,,,,,,,,,commune_non_identifiee
+sans_code:1 - Mairie de Valserhône,,Mairie de Valserhône,,,,,,,,,,,commune_non_identifiee
+sans_code:1 - Mairie de Wattrelos,,Mairie de Wattrelos,,,,,,,,,,,commune_non_identifiee
+sans_code:1 - Mairie déléguée - Oucques-la-Nouvelle,,Mairie déléguée - Oucques-la-Nouvelle,,,,,,,,,,,commune_non_identifiee
+78372,78372,Marly-le-Roi,78,,,,16756.0,2023.0,35970.0,6.0,6.54,,nom_exact_unique
+59386,59386,Marquette-lez-Lille,59,,,,12622.0,2023.0,26690.0,12.0,4.86,,nom_exact_unique
+13056,13056,Martigues,13,,,,48298.0,2023.0,25120.0,20.1,71.44,,nom_exact_unique
+53147,53147,Mayenne,53,,,,12883.0,2023.0,24830.0,15.0,19.88,,nom_exact_unique
+84072,84072,Mazan,84,,,,6285.0,2023.0,26770.0,13.0,37.92,,nom_exact_unique
+77288,77288,Melun,77,,,,45995.0,2023.0,21310.0,27.8,8.04,,nom_exact_unique
+59400,59400,Merville,59,,,,9808.0,2023.0,23420.0,17.0,26.96,,code_courant
+62573,62573,Meurchin,62,,,,3691.0,2023.0,24130.0,15.0,4.64,,nom_exact_unique
+89257,89257,Migennes,89,,,,6688.0,2023.0,19720.0,30.0,16.58,,nom_exact_unique
+33284,33284,Mios,33,,,,12043.0,2023.0,28780.0,7.0,137.41,,nom_exact_unique
+01249,01249,Miribel,01,,,,10395.0,2023.0,29650.0,13.0,24.49,,code_courant
+67300,67300,Molsheim,67,,,,9318.0,2023.0,26460.0,13.0,10.85,,nom_exact_unique
+14437,14437,Mondeville,14,,,,10331.0,2023.0,24250.0,15.0,9.05,,code_courant
+44100,44100,Monnières,44,,,,2388.0,2023.0,27170.0,7.0,9.78,,code_courant
+76451,76451,Mont-Saint-Aignan,76,,,,20165.0,2023.0,31640.0,14.0,7.94,,nom_exact_unique
+54382,54382,Mont-Saint-Martin,54,,,,9361.0,2023.0,19910.0,34.0,8.8,,code_courant
+74189,74189,Mont-Saxonnex,74,,,,1622.0,2023.0,32990.0,,26.28,,nom_exact_unique
+60414,60414,Montataire,60,,,,14257.0,2023.0,19240.0,32.0,10.66,,nom_exact_unique
+24288,24288,Montazeau,24,,,,292.0,2023.0,26500.0,,13.78,,nom_exact_unique
+42147,42147,Montbrison,42,,,,16123.0,2023.0,25330.0,14.0,16.33,,nom_exact_unique
+78418,78418,Montesson,78,,,,14549.0,2023.0,36630.0,7.0,7.36,,nom_exact_unique
+78423,78423,Montigny-le-Bretonneux,78,,,,32465.0,2023.0,34050.0,8.9,11.65,,nom_exact_unique
+49214,49214,Montreuil-Juigné,49,,,,7808.0,2023.0,27720.0,7.0,13.81,,nom_exact_unique
+77316,77316,Moret-Loing-et-Orvanne,77,,,,12810.0,2023.0,30010.0,8.0,33.4,,nom_exact_unique
+34178,34178,Murviel-lès-Béziers,34,,,,3000.0,2023.0,23970.0,19.0,32.36,,nom_exact_unique
+34157,34157,Mèze,34,,,,12669.0,2023.0,24180.0,20.0,34.59,,nom_exact_unique
+11262,11262,Narbonne,11,,,,57587.0,2023.0,22220.0,25.9,172.96,,nom_exact_unique
+41158,41158,Naveil,41,,,,2442.0,2023.0,27150.0,8.0,13.28,,nom_exact_unique
+74200,74200,Neuvecelle,74,,,,3256.0,2023.0,42290.0,6.0,4.0,,nom_exact_unique
+58194,58194,Nevers,58,,,,33085.0,2023.0,21900.0,26.0,17.33,,nom_exact_unique
+sans_code:1 - Noeux-les-Mines,,Noeux-les-Mines,,,,,,,,,,,commune_non_identifiee
+60463,60463,Nogent-sur-Oise,60,,,,21907.0,2023.0,19370.0,32.6,7.46,,nom_exact_unique
+27441,27441,Notre-Dame-d'Épine,27,,,,67.0,2023.0,,,1.7,,nom_exact_unique
+67348,67348,Obernai,67,,,,12587.0,2023.0,27250.0,11.0,25.69,,nom_exact_unique
+83090,83090,Ollioules,83,,,,14568.0,2023.0,28010.0,14.0,19.89,,nom_exact_unique
+63263,63263,Orcines,63,,,,3609.0,2023.0,32230.0,5.0,42.73,,nom_exact_unique
+94054,94054,Orly,94,,,,24658.0,2023.0,21560.0,26.5,6.69,,nom_exact_unique
+44114,44114,Orvault,44,,,,28534.0,2023.0,30410.0,11.3,27.67,,nom_exact_unique
+62643,62643,Outreau,62,,,,13138.0,2023.0,21970.0,19.0,7.09,,nom_exact_unique
+33312,33312,Parempuyre,33,,,,10672.0,2023.0,27370.0,10.0,21.8,,nom_exact_unique
+32307,32307,Pavie,32,,,,2566.0,2023.0,27370.0,8.0,24.67,,nom_exact_unique
+68256,68256,Pfastatt,68,,,,10314.0,2023.0,26270.0,14.0,5.24,,nom_exact_unique
+29160,29160,Plabennec,29,,,,8686.0,2023.0,27400.0,6.0,50.43,,nom_exact_unique
+78490,78490,Plaisir,78,,,,31811.0,2023.0,28640.0,13.5,18.68,,nom_exact_unique
+22174,22174,Pléboulle,22,,,,721.0,2023.0,26720.0,,14.1,,nom_exact_unique
+78498,78498,Poissy,78,,,,40983.0,2023.0,27030.0,18.0,13.28,,nom_exact_unique
+77373,77373,Pontault-Combault,77,,,,39096.0,2023.0,27700.0,12.8,13.64,,nom_exact_unique
+56178,56178,Pontivy,56,,,,14640.0,2023.0,24460.0,17.0,24.85,,nom_exact_unique
+2A247,2A247,Porto-Vecchio,2A,,,,11198.0,2023.0,22950.0,26.0,168.65,,nom_exact_unique
+71356,71356,Pouilloux,71,,,,946.0,2023.0,25910.0,,18.4,,nom_exact_unique
+07186,07186,Privas,07,,,,8538.0,2023.0,22810.0,24.0,12.14,,nom_exact_unique
+77379,77379,Provins,77,,,,11632.0,2023.0,21450.0,28.0,14.72,,nom_exact_unique
+74218,74218,Publier,74,,,,7864.0,2023.0,34680.0,8.0,8.92,,nom_exact_unique
+92062,92062,Puteaux,92,,,,44002.0,2023.0,35160.0,11.6,3.19,,nom_exact_unique
+59484,59484,Quiévrechain,59,,,,5949.0,2023.0,18600.0,33.0,4.71,,nom_exact_unique
+31446,31446,Ramonville-Saint-Agne,31,,,,15158.0,2023.0,27310.0,19.0,6.46,,nom_exact_unique
+74220,74220,Reignier-Ésery,74,,,,8464.0,2023.0,39010.0,9.0,25.08,,nom_exact_unique
+44143,44143,Rezé,44,,,,43556.0,2023.0,26580.0,14.1,13.78,,nom_exact_unique
+68271,68271,Riedisheim,68,,,,12200.0,2023.0,29110.0,12.0,6.96,,nom_exact_unique
+40243,40243,Rion-des-Landes,40,,,,3142.0,2023.0,24260.0,11.0,134.06,,nom_exact_unique
+05119,05119,Risoul,05,,,,664.0,2023.0,26860.0,,30.34,,nom_exact_unique
+68278,68278,Rixheim,68,,,,14380.0,2023.0,29340.0,11.0,19.53,,nom_exact_unique
+12202,12202,Rodez,12,,,,23981.0,2023.0,24800.0,17.4,11.18,,nom_exact_unique
+10323,10323,Romilly-sur-Seine,10,,,,14959.0,2023.0,19520.0,32.0,25.32,,nom_exact_unique
+35247,35247,Roz-sur-Couesnon,35,,,,1059.0,2023.0,24150.0,,25.86,,nom_exact_unique
+59526,59526,Saint-Amand-les-Eaux,59,,,,15974.0,2023.0,23310.0,19.0,33.81,,nom_exact_unique
+44154,44154,Saint-Brevin-les-Pins,44,,,,14541.0,2023.0,28760.0,8.0,19.29,,nom_exact_unique
+92064,92064,Saint-Cloud,92,,,,29855.0,2023.0,45740.0,7.7,7.56,,nom_exact_unique
+37214,37214,Saint-Cyr-sur-Loire,37,,,,17029.0,2023.0,30370.0,9.0,13.5,,nom_exact_unique
+45274,45274,Saint-Denis-en-Val,45,,,,7766.0,2023.0,30240.0,8.0,17.11,,nom_exact_unique
+88413,88413,Saint-Dié-des-Vosges,88,,,,19251.0,2023.0,20860.0,29.0,46.15,,nom_exact_unique
+30255,30255,Saint-Geniès-de-Malgoirès,30,,,,3225.0,2023.0,23370.0,22.0,11.54,,nom_exact_unique
+17337,17337,Saint-Georges-d'Oléron,17,,,,4067.0,2023.0,25140.0,15.0,46.55,,nom_exact_unique
+03236,03236,Saint-Germain-des-Fossés,03,,,,3579.0,2023.0,23240.0,19.0,8.3,,nom_exact_unique
+85226,85226,Saint-Hilaire-de-Riez,85,,,,13074.0,2023.0,27070.0,10.0,48.85,,nom_exact_unique
+31488,31488,Saint-Jean,31,,,,11261.0,2023.0,29400.0,10.0,5.94,,nom_exact_unique
+17347,17347,Saint-Jean-d'Angély,17,,,,6784.0,2023.0,22200.0,23.0,18.78,,nom_exact_unique
+45284,45284,Saint-Jean-de-Braye,45,,,,23147.0,2023.0,24550.0,17.6,13.7,,nom_exact_unique
+74240,74240,Saint-Jean-de-Tholome,74,,,,1180.0,2023.0,36080.0,,12.37,,nom_exact_unique
+74241,74241,Saint-Jeoire,74,,,,3457.0,2023.0,29920.0,10.0,22.75,,nom_exact_unique
+87154,87154,Saint-Junien,87,,,,11415.0,2023.0,24690.0,16.0,56.82,,nom_exact_unique
+74244,74244,Saint-Laurent,74,,,,841.0,2023.0,39350.0,,10.96,,code_courant
+97311,97311,Saint-Laurent-du-Maroni,973,,,,54429.0,2023.0,,,4830.0,,nom_exact_unique
+33433,33433,Saint-Loubès,33,,,,10027.0,2023.0,27120.0,11.0,25.07,,nom_exact_unique
+50502,50502,Saint-Lô,50,,,,19471.0,2023.0,23360.0,21.0,23.19,,nom_exact_unique
+35288,35288,Saint-Malo,35,,,,47439.0,2023.0,27160.0,13.1,36.58,,nom_exact_unique
+94068,94068,Saint-Maur-des-Fossés,94,,,,76572.0,2023.0,37390.0,9.2,11.25,,nom_exact_unique
+62765,62765,Saint-Omer,62,,,,14382.0,2023.0,20050.0,31.0,16.4,,code_courant
+31506,31506,Saint-Orens-de-Gameville,31,,,,14646.0,2023.0,28860.0,11.0,13.06,,nom_exact_unique
+91573,91573,Saint-Pierre-du-Perray,91,,,,11993.0,2023.0,29490.0,9.0,11.59,,nom_exact_unique
+02691,02691,Saint-Quentin,02,,,,52813.0,2023.0,20470.0,30.1,22.56,,nom_exact_unique
+44190,44190,Saint-Sébastien-sur-Loire,44,,,,28596.0,2023.0,28930.0,9.7,11.66,,nom_exact_unique
+03264,03264,Saint-Yorre,03,,,,2641.0,2023.0,23960.0,15.0,6.35,,nom_exact_unique
+44158,44158,Saint-Étienne-de-Montluc,44,,,,7780.0,2023.0,30120.0,6.0,57.57,,nom_exact_unique
+44172,44172,Sainte-Luce-sur-Loire,44,,,,16400.0,2023.0,28980.0,9.0,11.45,,nom_exact_unique
+97228,97228,Sainte-Marie,972,,,,14756.0,2023.0,,,44.55,,code_courant
+67432,67432,Salmbach,67,,,,585.0,2023.0,29500.0,,8.91,,nom_exact_unique
+54493,54493,Saulnes,54,,,,2259.0,2023.0,27010.0,18.0,4.0,,nom_exact_unique
+67437,67437,Saverne,67,,,,11460.0,2023.0,25230.0,17.0,26.01,,nom_exact_unique
+49331,49331,Segré-en-Anjou Bleu,49,,,,17667.0,2023.0,24390.0,12.0,241.54,,nom_exact_unique
+60612,60612,Senlis,60,,,,15157.0,2023.0,29500.0,12.0,24.05,,code_courant
+13106,13106,Septèmes-les-Vallons,13,,,,11995.0,2023.0,25500.0,18.0,17.84,,nom_exact_unique
+34300,34300,Servian,34,,,,5517.0,2023.0,24310.0,17.0,40.61,,nom_exact_unique
+38486,38486,Seyssins,38,,,,8092.0,2023.0,32820.0,6.0,8.0,,nom_exact_unique
+04209,04209,Sisteron,04,,,,7850.0,2023.0,23230.0,21.0,50.25,,nom_exact_unique
+83129,83129,Six-Fours-les-Plages,83,,,,37109.0,2023.0,27670.0,12.4,26.58,,nom_exact_unique
+14061,14061,Souleuvre en Bocage,14,,,,8629.0,2023.0,24390.0,12.0,187.28,,nom_exact_unique
+72340,72340,Souligné-sous-Ballon,72,,,,1244.0,2023.0,26330.0,,12.76,,nom_exact_unique
+94071,94071,Sucy-en-Brie,94,,,,27764.0,2023.0,31540.0,11.7,10.43,,nom_exact_unique
+57663,57663,Talange,57,,,,8120.0,2023.0,23740.0,20.0,3.7,,nom_exact_unique
+33522,33522,Talence,33,,,,46338.0,2023.0,26650.0,20.4,8.35,,nom_exact_unique
+04218,04218,Thorame-Basse,04,,,,206.0,2023.0,23470.0,,97.72,,nom_exact_unique
+66210,66210,Thuir,66,,,,8243.0,2023.0,23610.0,21.0,19.9,,nom_exact_unique
+74280,74280,Thônes,74,,,,6654.0,2023.0,29000.0,8.0,52.33,,nom_exact_unique
+77468,77468,Torcy,77,,,,22810.0,2023.0,24270.0,20.1,6.0,,code_courant
+40317,40317,Tosse,40,,,,3556.0,2023.0,28160.0,10.0,17.94,,nom_exact_unique
+24557,24557,Trélissac,24,,,,7372.0,2023.0,26190.0,12.0,22.88,,nom_exact_unique
+77479,77479,Vaires-sur-Marne,77,,,,13931.0,2023.0,29990.0,13.0,6.02,,nom_exact_unique
+14726,14726,Valdallière,14,,,,5696.0,2023.0,23750.0,12.0,157.94,,nom_exact_unique
+26362,26362,Valence,26,,,,64458.0,2023.0,22790.0,24.1,36.69,,code_courant
+89428,89428,Vallery,89,,,,575.0,2023.0,26480.0,,12.43,,nom_exact_unique
+56260,56260,Vannes,56,,,,55790.0,2023.0,27430.0,15.1,32.3,,nom_exact_unique
+58303,58303,Varennes-Vauzelles,58,,,,9146.0,2023.0,25060.0,13.0,33.99,,nom_exact_unique

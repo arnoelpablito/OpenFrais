@@ -18,6 +18,6 @@ ps : site codé par chatgpt
 
 ## Utilisation locale
 
-Depuis la racine du projet : `python contruire_db.py`, puis `streamlit run site.py`.
+Depuis la racine du projet : `python construire_db.py`, puis `streamlit run site.py`.
 
 Les données extraites automatiquement doivent être vérifiées avant toute interprétation. Une note de frais ou un reçu ne prouve pas à lui seul qu'un montant a été remboursé par la commune.
