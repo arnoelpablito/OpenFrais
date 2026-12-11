@@ -1,20 +1,15 @@
-"""OpenFrais — interface Dash.
-
-Depuis la racine du dépôt :
-    python website/main.py
-
-Render :
-    gunicorn website.main:server --bind 0.0.0.0:$PORT
-"""
+"""Lancer depuis la racine du dépôt : python website/main.py"""
 
 from contextlib import closing
 from functools import lru_cache
 from urllib.parse import quote, urlparse
+from urllib.request import urlopen
 import json
 import logging
 import os
 import re
 import sqlite3
+import time
 
 import dash_ag_grid as dag
 import pandas as pd
@@ -26,9 +21,14 @@ from flask import abort, jsonify, request, send_file
 DB_FILE = "data/final/openfrais.db"
 DEMANDES_DIR = "data/madada/demandes"
 GITHUB_URL = "https://github.com/arnoelpablito/OpenFrais"
+GEO_URL = "https://geo.api.gouv.fr/communes?fields=code,centre&format=json"
+GEO_CACHE = "data/final/communes_carte.json"
+
 LOGGER = logging.getLogger(__name__)
-COLOR = "#a63626"
+COLOR = "#164acb"
 FONT = "Archivo, Arial, sans-serif"
+DATA_ERRORS = (OSError, sqlite3.Error, pd.errors.DatabaseError)
+
 REFERENCE_LABELS = {
     "2020": "2020–2025",
     "2026": "Depuis 2026",
@@ -36,29 +36,22 @@ REFERENCE_LABELS = {
     "mixte": "Période mixte",
     "indetermine": "Date inconnue"
 }
-DATA_ERRORS = (OSError, sqlite3.Error, pd.errors.DatabaseError)
 
 EXPENSE_COLUMNS = [
-    ("date_ou_periode", "Date ou période"),
-    ("periode_reference", "Période de référence"),
-    ("equipe_reference", "Référence électorale"),
-    ("nuance_reference", "Nuance de la liste"),
-    ("categorie", "Catégorie"),
-    ("libelle", "Libellé"),
-    ("montant_eur", "Montant du justificatif (€)"),
-    ("montant_commune_eur", "Montant commune renseigné (€)"),
-    ("fournisseur", "Fournisseur"),
-    ("libelle_naf_api", "Activité du fournisseur (NAF)"),
-    ("beneficiaire", "Bénéficiaire"),
-    ("motif", "Motif"),
-    ("qualification_montant", "Qualification"),
-    ("source_pdf", "PDF cité"),
-    ("pages_source", "Pages citées")
+    ("date_ou_periode", "Date"),
+    ("libelle_affiche", "Dépense"),
+    ("montant_eur", "Montant (€)"),
+    ("fournisseur_affiche", "Établissement"),
+    ("type_etablissement", "Type d'établissement"),
+    ("maire_reference", "Maire / équipe de référence"),
+    ("nuance_reference_label", "Couleur politique")
 ]
+
 INDICATOR_COLUMNS = [
     ("libelle", "Indicateur"), ("annee", "Année"),
     ("valeur", "Valeur"), ("unite", "Unité"), ("code_indicateur", "Code")
 ]
+
 SUPPLIER_COLUMNS = [
     ("nom_affiche", "Entreprise"),
     ("libelle_naf_api", "Activité (libellé NAF)"),
@@ -70,14 +63,71 @@ SUPPLIER_COLUMNS = [
     ("etat_affiche", "État enregistré"),
     ("identification_affiche", "Identification")
 ]
+
 AGGREGATE_COLUMNS = [
-    ("annee", "Année"), ("libelle", "Libellé"), ("nature_ligne", "Nature"),
-    ("montant_eur", "Montant (€)"), ("source_pdf", "PDF cité"), ("pages_source", "Pages")
+    ("annee", "Année"), ("libelle", "Libellé"),
+    ("nature_ligne", "Nature"), ("montant_eur", "Montant (€)"),
+    ("source_pdf", "PDF cité"), ("pages_source", "Pages")
 ]
 
+MAP_VIEWS = {
+    "metropole": ("Métropole", 2.5, 46.6, 4.65),
+    "antilles": ("Antilles", -61.1, 15.4, 6),
+    "guyane": ("Guyane", -53.1, 4.0, 5),
+    "reunion": ("La Réunion", 55.53, -21.12, 8),
+    "mayotte": ("Mayotte", 45.16, -12.82, 9)
+}
+
+PALETTE = {
+    "rouge": ("#a62632", "#fbe8eb"),
+    "rose": ("#a52b68", "#fae9f2"),
+    "vert": ("#236c42", "#e8f4ec"),
+    "centre": ("#895508", "#fff1d7"),
+    "bleu": ("#2454a0", "#e8f0fd"),
+    "marine": ("#29344e", "#e8eaf0"),
+    "violet": ("#6f4a91", "#f1eafa"),
+    "jaune": ("#64530a", "#fff4ad"),
+    "gris": ("#5c5c5c", "#f0f0f0")
+}
+
+NUANCES = {
+    "LEXG": ("Extrême gauche", "rouge"),
+    "LFI": ("La France insoumise", "rouge"),
+    "LCOM": ("Parti communiste français", "rouge"),
+    "LSOC": ("Parti socialiste", "rose"),
+    "LRDG": ("Parti radical de gauche", "rose"),
+    "LDVG": ("Divers gauche", "rose"),
+    "LUG": ("Union de la gauche", "rose"),
+    "LVEC": ("Les Écologistes", "vert"),
+    "LECO": ("Écologiste", "vert"),
+    "LREG": ("Régionaliste", "violet"),
+    "LDIV": ("Divers", "gris"),
+    "LGJ": ("Gilets jaunes", "jaune"),
+    "LREM": ("La République en marche", "centre"),
+    "LREN": ("Renaissance", "centre"),
+    "LMDM": ("MoDem", "centre"),
+    "LHOR": ("Horizons", "centre"),
+    "LUDI": ("UDI", "centre"),
+    "LUC": ("Union du centre", "centre"),
+    "LDVC": ("Divers centre", "centre"),
+    "LLR": ("Les Républicains", "bleu"),
+    "LUD": ("Union de la droite", "bleu"),
+    "LDVD": ("Divers droite", "bleu"),
+    "LDLF": ("Debout la France", "bleu"),
+    "LDSV": ("Droite souverainiste", "bleu"),
+    "LUDR": ("Union des droites pour la République", "marine"),
+    "LRN": ("Rassemblement national", "marine"),
+    "LREC": ("Reconquête", "marine"),
+    "LUXD": ("Union à l'extrême droite", "marine"),
+    "LEXD": ("Extrême droite", "marine"),
+    "LNC": ("Non communiqué", "gris")
+}
+
 app = Dash(
-    __name__, title="OpenFrais — Notes de frais des communes",
-    assets_folder="assets", update_title="Chargement…",
+    __name__,
+    title="OpenFrais — Notes de frais des communes",
+    assets_folder="assets",
+    update_title="Chargement…",
     external_stylesheets=[
         "https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&display=swap"
     ],
@@ -115,6 +165,36 @@ def percentage(value):
     return f"{float(value):.2f}".replace(".", ",") + " %" if pd.notna(value) and 0 <= value <= 100 else "Non renseigné"
 
 
+def nuance_code(value):
+    code = text(value, "").upper()
+    return code if code in NUANCES else "L" + code if "L" + code in NUANCES else code
+
+
+def nuance_meta(value, year=None):
+    code = nuance_code(value)
+    label, family = NUANCES.get(code, (code or "Non renseignée", "gris"))
+    if code == "LVEC" and year == 2020:
+        label = "Europe Écologie-Les Verts"
+    return label, *PALETTE[family]
+
+
+def political_badge(value, year=None):
+    label, color, background = nuance_meta(value, year)
+    return html.Span(
+        label, className="political-badge",
+        title=f"Nuance de la liste : {text(value)}",
+        style={"color": color, "backgroundColor": background}
+    )
+
+
+def period_label(df):
+    years = sorted(pd.to_numeric(df["annee"], errors="coerce").dropna().astype(int).unique())
+    if not years:
+        return "Années non renseignées"
+    span = str(years[0]) if len(years) == 1 else f"{years[0]}–{years[-1]}"
+    return f"sur {len(years)} année{'s' if len(years) > 1 else ''} renseignée{'s' if len(years) > 1 else ''} · {span}"
+
+
 @lru_cache(maxsize=256)
 def read_sql(sql, params, version):
     with closing(sqlite3.connect(f"file:{DB_FILE}?mode=ro", uri=True, timeout=10)) as conn:
@@ -138,17 +218,12 @@ def mayor_for_city(city):
     return rows.iloc[0].to_dict() if not rows.empty else {}
 
 
-def mayor_name(mayor):
-    return " ".join(text(mayor.get(key), "") for key in ("prenom", "nom")).strip() or "Non renseigné"
-
-
 def election_round(city):
     tour = number(city.get("tour_election"))
     return "1er tour" if tour == 1 else "2e tour" if tour == 2 else "Tour non renseigné"
 
 
 def election_note(city):
-    statut = text(city.get("statut_election"), "")
     notes = {
         "maire_identifie": "La tête de liste correspond au maire enregistré dans le RNE 2026.",
         "liste_majoritaire_sans_identite": "La liste majoritaire est identifiée par les sièges obtenus. Son lien avec le maire n'a pas pu être vérifié dans le fichier électoral.",
@@ -157,15 +232,22 @@ def election_note(city):
         "majorite_non_identifiee": "Aucune liste majoritaire n'a pu être identifiée avec certitude.",
         "sieges_non_renseignes": "Les sièges obtenus ne sont pas suffisamment renseignés pour identifier la liste majoritaire."
     }
-    return notes.get(statut, "Les résultats électoraux ne sont pas renseignés pour cette commune.")
+    return notes.get(
+        text(city.get("statut_election"), ""),
+        "Les résultats électoraux ne sont pas renseignés pour cette commune."
+    )
 
 
 def election_context(city, year):
     if year == 2020:
         code = text(city.get("code_insee"), "")
-        rows = query("SELECT * FROM elections_2020 WHERE code_insee = ?", (code,)) if code and has_table("elections_2020") else pd.DataFrame()
+        rows = query(
+            "SELECT * FROM elections_2020 WHERE code_insee = ?", (code,)
+        ) if code and has_table("elections_2020") else pd.DataFrame()
         row = rows.iloc[0].to_dict() if not rows.empty else {}
-        name = " ".join(text(row.get(k), "") for k in ("prenom_tete_liste", "nom_tete_liste")).strip()
+        name = " ".join(
+            text(row.get(k), "") for k in ("prenom_tete_liste", "nom_tete_liste")
+        ).strip()
         role = "Tête de la liste majoritaire en 2020" if name else "Maire de 2020 non identifié dans les sources"
         note = "Le fichier identifie une tête de liste ; sa fonction de maire n'est pas confirmée par ce fichier." if name else "Le maire de 2020 n'est pas identifié dans ces résultats."
         if row.get("type_scrutin") == "individuel":
@@ -196,39 +278,20 @@ def reference_period(row):
     return "2020" if max(years) < 2026 else "2026"
 
 
-def election_summary(city, df):
-    articles = []
+def election_summary(city, df=None):
+    teams = []
     for year in (2020, 2026):
         context = election_context(city, year)
-        row = context["data"]
-        subset = df[df["periode_reference_code"].eq(str(year))]
-        articles.append(html.Article([
-            html.P(str(year), className="mandate-year"),
-            html.P(context["role"], className="mandate-role"),
-            html.H3(context["name"] or "Identité non établie", className="mandate-name"),
-            html.Dl([
-                fact("Nuance de la liste", row.get("nuance_politique")),
-                fact("Score sur les exprimés", percentage(row.get("pourcentage_voix"))),
-                fact("Tour", election_round(row))
-            ], className="facts mandate-facts"),
-            html.P(
-                f"{integer(len(subset))} ligne(s) · {euros(subset['montant_eur'].sum(min_count=1))} de justificatifs dans la sélection",
-                className="mandate-total"
-            ),
-            html.P(context["note"], className="section-note")
-        ], className="mandate-column"))
-    others = int((~df["periode_reference_code"].isin(["2020", "2026"])).sum())
-    return section("Les scrutins de référence", [
-        html.Div(articles, className="mandate-strip"),
-        html.P(
-            "Classement par année : 2020–2025 → scrutin 2020 ; à partir de 2026 → scrutin 2026. Il s'agit d'un repère électoral, pas d'un historique complet des maires ni d'une attribution personnelle des dépenses.",
-            className="section-note"
-        ),
-        html.P(
-            f"{others} ligne(s) antérieure(s) à 2020, non datée(s) ou couvrant plusieurs périodes restent sans attribution à une équipe.",
-            className="section-note"
-        ) if others else None
-    ])
+        role = "Tête de liste" if year == 2020 and context["name"] else "Maire" if context["name"] else "Identité non établie"
+        teams.append(html.Div([
+            html.Span(str(year), className="team-year"),
+            html.Div([
+                html.Span(context["name"] or "Non identifié", className="team-name"),
+                html.Span(role, className="team-role")
+            ]),
+            political_badge(context["data"].get("nuance_politique"), year)
+        ], className="political-team"))
+    return html.Div(teams, className="political-teams")
 
 
 def valid_madada(value):
@@ -259,9 +322,14 @@ def supplier_catalog():
             re.sub(r"[^A-Z0-9]", "", text(version, "").upper()),
             text(code, "").upper().replace(".", "").replace(" ", "")
         )
-        lookup = {key(r["nomenclature"], r["code_naf"]): r["libelle_naf"] for r in labels.to_dict("records")}
+        lookup = {
+            key(r["nomenclature"], r["code_naf"]): r["libelle_naf"]
+            for r in labels.to_dict("records")
+        }
         catalog["libelle_naf_api"] = [
-            text(r.get("libelle_naf_api"), "") or lookup.get(key(r.get("nomenclature_naf_api"), r.get("naf_api")))
+            text(r.get("libelle_naf_api"), "") or lookup.get(
+                key(r.get("nomenclature_naf_api"), r.get("naf_api"))
+            )
             for r in catalog.to_dict("records")
         ]
     catalog["nom_affiche"] = [
@@ -298,7 +366,10 @@ def suppliers(city_id):
 
 
 def expenses(city_id):
-    df = query("SELECT * FROM depenses WHERE commune_id = ? ORDER BY date_depense DESC, depense_id", (city_id,))
+    df = query(
+        "SELECT * FROM depenses WHERE commune_id = ? ORDER BY date_depense DESC, depense_id",
+        (city_id,)
+    )
     for column in ("montant_eur", "montant_commune_eur"):
         df[column] = pd.to_numeric(df[column], errors="coerce")
     df["annee"] = pd.to_numeric(df["annee"], errors="coerce").astype("Int64")
@@ -321,6 +392,26 @@ def expenses(city_id):
         contexts[k]["data"].get("nuance_politique") if k in contexts else None
         for k in df["periode_reference_code"]
     ]
+    df["maire_reference"] = [
+        (contexts[k]["name"] + (" · tête de liste" if k == "2020" else ""))
+        if k in contexts and contexts[k]["name"]
+        else contexts[k]["role"] if k in contexts else "Période non attribuée"
+        for k in df["periode_reference_code"]
+    ]
+    df["nuance_reference"] = df["nuance_reference"].map(nuance_code)
+    df["nuance_reference_label"] = [
+        nuance_meta(v, 2020 if k == "2020" else 2026)[0]
+        for v, k in zip(df["nuance_reference"], df["periode_reference_code"])
+    ]
+    df["fournisseur_affiche"] = [
+        text(a, "") or text(b, "Non renseigné")
+        for a, b in zip(df["nom_officiel_api"], df["fournisseur"])
+    ]
+    df["type_etablissement"] = [text(v, "Non renseigné") for v in df["libelle_naf_api"]]
+    df["libelle_affiche"] = [
+        text(r.get("libelle"), "") or text(r.get("motif"), "") or text(r.get("categorie"))
+        for r in df.to_dict("records")
+    ]
     return df
 
 
@@ -335,7 +426,8 @@ def filtered_expenses(city_id, years=None, categories=None, keyword="", mandates
     if text(keyword, "") and not df.empty:
         columns = [
             "categorie", "libelle", "fournisseur", "nom_officiel_api",
-            "libelle_naf_api", "beneficiaire", "motif", "source_pdf"
+            "libelle_naf_api", "beneficiaire", "motif", "source_pdf",
+            "maire_reference", "nuance_reference_label"
         ]
         combined = df[columns].fillna("").astype(str).agg(" ".join, axis=1)
         df = df.loc[combined.str.contains(keyword.strip(), case=False, regex=False)]
@@ -360,8 +452,28 @@ def column_definitions(columns):
                     "function": "params.value == null ? '—' : Number(params.value).toLocaleString('fr-FR', {maximumFractionDigits: 2})"
                 }
             })
-        if field in ("libelle", "motif", "source_pdf", "nom_extrait", "nom_affiche", "libelle_naf_api", "equipe_reference"):
+        if field in (
+            "libelle", "motif", "source_pdf", "nom_extrait", "nom_affiche",
+            "libelle_naf_api", "equipe_reference", "libelle_affiche",
+            "type_etablissement", "maire_reference"
+        ):
             col["minWidth"] = 240
+        if field == "nuance_reference_label":
+            col["minWidth"] = 180
+            col["cellStyle"] = {
+                "styleConditions": [
+                    {
+                        "condition": "params.data.nuance_reference === " + json.dumps(code),
+                        "style": {
+                            "color": PALETTE[family][0],
+                            "backgroundColor": PALETTE[family][1],
+                            "fontWeight": "500"
+                        }
+                    }
+                    for code, (_, family) in NUANCES.items()
+                ],
+                "defaultStyle": {"color": "#5c5c5c", "backgroundColor": "#f0f0f0"}
+            }
         definitions.append(col)
     return definitions
 
@@ -369,7 +481,7 @@ def column_definitions(columns):
 def grid(df, columns, grid_id=None, selectable=False):
     options = {
         "theme": {
-            "function": "themeQuartz.withParams({fontFamily:'Archivo, Arial, sans-serif',fontSize:12,backgroundColor:'#f8f6f0',foregroundColor:'#171713',accentColor:'#a63626',headerBackgroundColor:'#ece8df',headerTextColor:'#171713',borderColor:'#b9b2a5',wrapperBorderRadius:0,rowHeight:44,headerHeight:52})"
+            "function": "themeQuartz.withParams({fontFamily:'Archivo, Arial, sans-serif',fontSize:14,backgroundColor:'#ffffff',foregroundColor:'#202020',accentColor:'#164acb',headerBackgroundColor:'#f5f5f5',headerTextColor:'#202020',borderColor:'transparent',wrapperBorderRadius:0,rowHeight:48,headerHeight:54})"
         },
         "pagination": True,
         "paginationPageSize": 20,
@@ -387,10 +499,13 @@ def grid(df, columns, grid_id=None, selectable=False):
         }
         props.update({"selectedRows": [], "getRowId": "params.data.depense_id"})
     return dag.AgGrid(
-        rowData=records(df), columnDefs=column_definitions(columns),
+        rowData=records(df),
+        columnDefs=column_definitions(columns),
         defaultColDef={"sortable": True, "resizable": True, "filter": False, "minWidth": 145, "flex": 1},
-        dashGridOptions=options, className="data-grid",
-        style={"height": 475, "width": "100%"}, **props
+        dashGridOptions=options,
+        className="data-grid",
+        style={"height": 475, "width": "100%"},
+        **props
     )
 
 
@@ -431,9 +546,11 @@ def empty_figure(label="Aucun montant renseigné pour cette sélection."):
 
 def chart_style(fig):
     fig.update_layout(
-        template="plotly_white", paper_bgcolor="rgba(0,0,0,0)", plot_bgcolor="rgba(0,0,0,0)",
-        font={"family": FONT, "color": "#171713", "size": 12},
-        margin={"l": 25, "r": 20, "t": 20, "b": 35}, height=330, separators=", ",
+        template="plotly_white",
+        paper_bgcolor="rgba(0,0,0,0)", plot_bgcolor="rgba(0,0,0,0)",
+        font={"family": FONT, "color": "#202020", "size": 14},
+        margin={"l": 25, "r": 20, "t": 20, "b": 35},
+        height=330, separators=", ",
         colorway=[COLOR, "#272724", "#77746b", "#b3a68e"],
         legend={"orientation": "h", "y": -0.2}
     )
@@ -446,8 +563,8 @@ def expense_charts(df):
         return empty_figure(), empty_figure()
     categories = data.groupby("categorie")["montant_eur"].sum().sort_values().tail(12)
     category_fig = go.Figure(go.Bar(
-        x=categories.values, y=categories.index, orientation="h", marker_color=COLOR,
-        hovertemplate="%{y}<br>%{x:,.2f} €<extra></extra>"
+        x=categories.values, y=categories.index, orientation="h",
+        marker_color=COLOR, hovertemplate="%{y}<br>%{x:,.2f} €<extra></extra>"
     ))
     category_fig.update_xaxes(title="Montants extraits (€)")
     category_fig.update_yaxes(automargin=True)
@@ -456,8 +573,8 @@ def expense_charts(df):
         year_fig = empty_figure("Dates insuffisamment renseignées.")
     else:
         year_fig = go.Figure(go.Bar(
-            x=annual.index.astype(str), y=annual.values, marker_color=COLOR,
-            hovertemplate="%{x}<br>%{y:,.2f} €<extra></extra>"
+            x=annual.index.astype(str), y=annual.values,
+            marker_color=COLOR, hovertemplate="%{x}<br>%{y:,.2f} €<extra></extra>"
         ))
         year_fig.update_xaxes(type="category", title="Année")
         year_fig.update_yaxes(title="Montants extraits (€)")
@@ -522,7 +639,10 @@ def documents_view(demandes, documents, aggregates):
             body.append(external_link("Consulter la demande et les pièces sur MaDada ↗", d["url_demande"]))
         if notes:
             body.append(message(html.Ul([html.Li(note) for note in notes]), "warning"))
-        body.append(html.Ul(pdf_items, className="document-list") if pdf_items else message("Aucun PDF référencé pour cette demande."))
+        body.append(
+            html.Ul(pdf_items, className="document-list") if pdf_items
+            else message("Aucun PDF référencé pour cette demande.")
+        )
         items.append(html.Details([
             html.Summary([
                 html.Span(text(d.get("titre"), f"Demande {i}")),
@@ -588,7 +708,8 @@ def territory_view(city, mayor=None):
             ], className="request-card")
     return html.Div([
         section("La commune", profile),
-        html.Div(elections, className="two-columns"), detail
+        html.Div(elections, className="two-columns"),
+        detail
     ])
 
 
@@ -608,7 +729,10 @@ def finances_view(code):
         ))
     chart_style(fig)
     return [
-        dcc.Graph(figure=fig, responsive=True, style={"height": "330px", "width": "100%"}, config={"displayModeBar": False}),
+        dcc.Graph(
+            figure=fig, responsive=True,
+            style={"height": "330px", "width": "100%"}, config={"displayModeBar": False}
+        ),
         grid(df, [("annee", "Année"), ("agregat", "Agrégat"), ("montant_eur", "Montant (€)")])
     ]
 
@@ -638,188 +762,270 @@ def quality_view(city_id, df, demandes):
     ]
 
 
+@lru_cache(maxsize=1)
+def coordinates():
+    cached = {}
+    try:
+        with open(GEO_CACHE, encoding="utf-8") as handle:
+            cached = json.load(handle)
+        if not isinstance(cached, dict):
+            cached = {}
+        if cached and time.time() - os.path.getmtime(GEO_CACHE) < 30 * 86400:
+            return cached
+    except (OSError, ValueError):
+        pass
+    try:
+        with urlopen(GEO_URL, timeout=12) as response:
+            data = json.loads(response.read(8_000_000))
+        if not isinstance(data, list):
+            raise ValueError("Réponse géographique invalide")
+        points = {}
+        for row in data:
+            point = (row.get("centre") or {}).get("coordinates", [])
+            if len(point) == 2 and all(isinstance(v, (int, float)) for v in point) and -180 <= point[0] <= 180 and -90 <= point[1] <= 90:
+                points[str(row["code"])] = point
+        if not points:
+            raise ValueError("Aucune coordonnée reçue")
+        try:
+            with open(GEO_CACHE, "w", encoding="utf-8") as handle:
+                json.dump(points, handle)
+        except OSError:
+            pass
+        return points
+    except (OSError, ValueError):
+        if cached:
+            return cached
+        raise
+
+
+def map_figure(df=None, zone="metropole"):
+    _, lon, lat, zoom = MAP_VIEWS.get(zone, MAP_VIEWS["metropole"])
+    fig = go.Figure()
+    if df is not None and not df.empty:
+        fig.add_trace(go.Scattermap(
+            lat=df["latitude"], lon=df["longitude"], mode="markers",
+            marker={"size": 11, "color": COLOR, "opacity": 0.85},
+            customdata=df[["commune_id", "nom"]].values,
+            text=df["nom"],
+            hovertemplate="<b>%{text}</b><br>Cliquer pour consulter les dépenses<extra></extra>"
+        ))
+    fig.update_layout(
+        map={"style": "carto-positron", "center": {"lat": lat, "lon": lon}, "zoom": zoom},
+        margin={"l": 0, "r": 0, "t": 0, "b": 0},
+        height=560, showlegend=False,
+        font={"family": FONT, "size": 15},
+        clickmode="event", uirevision=zone
+    )
+    return fig
+
+
+def methodology():
+    return [
+        html.H1("Méthodologie"),
+        section("Que mesure le montant affiché ?", html.P(
+            "Le total additionne les montants des justificatifs extraits des documents reçus. Il ne représente ni l'ensemble des dépenses de la commune, ni nécessairement les remboursements effectivement versés. Les budgets votés et les récapitulatifs sont conservés à part. Une valeur absente reste inconnue, elle n'est pas remplacée par zéro."
+        )),
+        section("Combien d'années ?", html.P(
+            "Le nombre d'années compte les années distinctes renseignées dans les dépenses, sans supposer que chacune est complète. Les dépenses non datées sont conservées dans le total et signalées sur la fiche. Une période traversant plusieurs scrutins n'est attribuée à aucune équipe unique."
+        )),
+        section("Les équipes municipales de référence", [
+            html.P(
+                "Les frais de 2020 à 2025 sont mis en regard du scrutin de 2020 ; ceux de 2026 et après, du scrutin de 2026. Les frais antérieurs à 2020 restent sans attribution à ces deux équipes. Ce classement par année ne reconstitue pas les dates exactes de prise de fonction ni les changements de maire en cours de mandat."
+            ),
+            html.P(
+                "Les fichiers de 2020 identifient la tête de la liste majoritaire, sans certifier qu'elle a ensuite été élue maire. Dans les petites communes au scrutin individuel, le candidat ayant le plus de voix n'est pas assimilé au maire. Le maire indiqué pour 2026 vient du RNE. Le bénéficiaire mentionné dans une dépense demeure une information distincte."
+            ),
+            html.P(
+                "La couleur politique correspond à la nuance de la liste, et ne certifie pas l'adhésion personnelle du maire à un parti. Les couleurs affichées sont des repères graphiques choisis pour le site."
+            ),
+            external_link(
+                "Nuances officielles de 2020 ↗",
+                "https://www.archives-resultats-elections.interieur.gouv.fr/resultats/municipales-2020/nuances.php"
+            ),
+            html.Br(),
+            external_link(
+                "Nuances officielles de 2026 ↗",
+                "https://www.resultats-elections.interieur.gouv.fr/municipales2026/referentiel.html"
+            )
+        ]),
+        section("Le type d'établissement", html.P(
+            "Il reprend le libellé de l'activité principale déclarée dans Sirene, à partir du code APE et de la nomenclature NAF correspondante. Le libellé respecte la version du code ; une correspondance incertaine reste vide. Ce libellé décrit une activité déclarée, pas nécessairement le détail de la prestation facturée."
+        )),
+        section("Documents et extraction", [
+            html.P(
+                "Les données proviennent des demandes et pièces publiques diffusées sur MaDada. Leur extraction est automatique ; les documents peuvent être incomplets et des doublons ou erreurs peuvent subsister. Les sources, montants alternatifs, identifiants, alertes et variables détaillées sont regroupés dans « Détails et sources » pour chaque commune."
+            ),
+            external_link("Consulter MaDada ↗", "https://madada.fr")
+        ]),
+        section("La carte", [
+            html.P(
+                "Les points représentent les centres des communes identifiées par leur code INSEE dans l'API Découpage administratif. Les communes non localisées restent accessibles par la recherche. Les vues des territoires ultramarins sont proposées au-dessus de la carte. Le fond de carte est fourni par CARTO avec les données OpenStreetMap."
+            ),
+            external_link(
+                "API géographique ↗",
+                "https://geo.api.gouv.fr/decoupage-administratif/communes"
+            )
+        ])
+    ]
+
+
 def serve_layout():
-    error, choices, global_metrics = None, [], []
+    error, choices, count = None, [], 0
     try:
         cities = query("SELECT commune_id, nom, departement FROM communes ORDER BY nom")
-        counts = query("""
-            SELECT (SELECT COUNT(*) FROM communes) AS communes,
-            (SELECT COUNT(*) FROM demandes) AS demandes,
-            (SELECT COUNT(*) FROM depenses) AS depenses
-        """).iloc[0]
+        count = len(cities)
         choices = [
             {
-                "label": f"{text(r['nom'])} · {text(r['departement'], 'département inconnu')}",
+                "label": f"{text(r['nom'])} · {text(r['departement'], '')}",
                 "value": str(r["commune_id"])
             }
-            for r in cities.drop_duplicates("commune_id").to_dict("records")
+            for r in cities.to_dict("records")
         ]
-        global_metrics = [
-            metric("Communes documentées", integer(counts["communes"])),
-            metric("Demandes exploitées", integer(counts["demandes"])),
-            metric("Lignes de dépenses", integer(counts["depenses"]))
-        ]
-        if cities.empty:
-            error = message("Aucune commune disponible pour le moment.")
     except DATA_ERRORS:
-        LOGGER.exception("Base OpenFrais indisponible : %s. Lancer depuis la racine du dépôt.", DB_FILE)
-        error = message("Les données sont temporairement indisponibles. Merci de réessayer ultérieurement.", "error")
+        error = message("Les données sont temporairement indisponibles.", "error")
     return html.Div([
         html.Header(html.Div([
             html.A("OpenFrais", href="/", className="brand"),
             html.Nav([
+                html.Button("Accueil", id="return-home", n_clicks=0, className="nav-button"),
+                html.Button("Méthodologie", id="show-method", n_clicks=0, className="nav-button"),
                 external_link("MaDada ↗", "https://madada.fr", "nav-link"),
                 external_link("Code source ↗", GITHUB_URL, "nav-link")
             ])
         ], className="header-inner"), className="site-header"),
         html.Main([
-            html.Section([
-                html.Div([
-                    html.P("NOTES DE FRAIS · DOCUMENTS PUBLICS", className="eyebrow"),
-                    html.H1("Les notes de frais des communes françaises."),
-                    html.P(
-                        "Factures, reçus et réponses des mairies réunis dans un même registre. Choisissez une commune pour lire les pièces et situer les dépenses.",
-                        className="hero-intro"
-                    )
-                ], id="hero-copy", hidden=False),
-                html.Div([
-                    html.Label("Rechercher une commune", htmlFor="city-search", className="field-label"),
-                    dcc.Dropdown(
-                        id="city-search", options=choices, value=None,
-                        placeholder="Saisir le nom d'une commune…",
-                        clearable=True, searchable=True, persistence=True,
-                        persistence_type="memory", className="city-dropdown",
-                        disabled=not choices
-                    ),
-                    html.P(
-                        "Sélectionnez une commune pour ouvrir sa fiche. Le bouton « Retour à l’accueil » permet de la fermer.",
-                        className="search-hint"
-                    ),
-                    html.Button(
-                        "Retour à l’accueil", id="return-home", n_clicks=0,
-                        type="button", className="button button-secondary",
-                        style={"display": "none"}
-                    )
-                ], className="search-card"),
-                error
-            ], className="hero"),
             html.Div([
-                html.Div(global_metrics, className="metrics metrics-three"),
-                html.Div([
-                    section("Des documents aux données", html.P(
-                        "OpenFrais rassemble des informations extraites des réponses et justificatifs transmis par les communes via MaDada."
-                    )),
-                    section("Des montants à contextualiser", html.P(
-                        "Un montant de justificatif n'est pas nécessairement un remboursement public. Les périodes documentées varient selon les demandes."
-                    ))
-                ], className="two-columns")
-            ], id="landing", hidden=False),
-            html.Div(id="city-error"),
-            dcc.Loading(html.Div(id="city-summary"), type="circle", color=COLOR),
-            html.Div(id="mandate-context"),
-            html.Div([
-                dcc.Tabs(id="tabs", value="expenses", className="tabs", children=[
-                    dcc.Tab(label=label, value=value, className="tab", selected_className="tab-selected")
-                    for value, label in [
-                        ("expenses", "Dépenses"), ("documents", "Documents"),
-                        ("territory", "Commune et finances"), ("suppliers", "Fournisseurs"),
-                        ("quality", "Qualité des données")
-                    ]
-                ]),
-                html.Div([
+                html.Section([
                     html.Div([
-                        html.Div([
-                            html.Label("Période de référence", className="field-label"),
-                            dcc.Dropdown(
-                                id="mandates",
-                                options=[{"label": label, "value": key} for key, label in REFERENCE_LABELS.items()],
-                                value=[], multi=True, placeholder="Toutes les périodes"
-                            )
-                        ]),
-                        html.Div([
-                            html.Label("Années", className="field-label"),
-                            dcc.Dropdown(id="years", options=[], value=[], multi=True, placeholder="Toutes les années")
-                        ]),
-                        html.Div([
-                            html.Label("Catégories", className="field-label"),
-                            dcc.Dropdown(id="categories", options=[], value=[], multi=True, placeholder="Toutes les catégories")
-                        ]),
-                        html.Div([
-                            html.Label("Recherche", htmlFor="keyword", className="field-label"),
-                            dcc.Input(
-                                id="keyword", type="text", value="", debounce=0.3,
-                                placeholder="Fournisseur, bénéficiaire, motif…", className="text-input"
-                            )
-                        ])
-                    ], className="filters"),
-                    html.Div([
-                        html.Div(id="expense-summary"),
-                        html.Button(
-                            "Exporter la sélection · CSV", id="export-expenses",
-                            className="button", disabled=True
+                        html.H1("Les notes de frais des communes françaises."),
+                        html.P(
+                            "Choisissez une ville sur la carte ou recherchez son nom.",
+                            className="hero-intro"
                         )
-                    ], className="table-toolbar"),
+                    ], id="hero-copy"),
+                    html.Div([
+                        html.Label("Rechercher une commune", htmlFor="city-search", className="field-label"),
+                        dcc.Dropdown(
+                            id="city-search", options=choices, value=None,
+                            placeholder="Nom d'une commune…", clearable=True,
+                            searchable=True, className="city-dropdown", disabled=not choices
+                        )
+                    ], className="search-card"),
+                    error
+                ], className="hero"),
+                html.Div([
+                    html.Div([
+                        html.P(f"{count} communes recensées", className="map-title"),
+                        dcc.RadioItems(
+                            id="map-zone",
+                            options=[{"label": v[0], "value": k} for k, v in MAP_VIEWS.items()],
+                            value="metropole", inline=True, className="map-zones"
+                        )
+                    ], className="map-toolbar"),
                     dcc.Loading(
-                        grid(pd.DataFrame(), EXPENSE_COLUMNS, "expense-table", selectable=True),
+                        dcc.Graph(
+                            id="france-map", figure=map_figure(), responsive=True,
+                            style={"height": "560px", "width": "100%"},
+                            config={"displayModeBar": False, "scrollZoom": True}
+                        ),
                         type="circle", color=COLOR
                     ),
-                    html.P(
-                        "Cliquez sur une ligne pour consulter ses références. Les en-têtes permettent de trier le tableau.",
-                        className="section-note table-hint"
-                    ),
-                    html.Div(id="expense-detail"),
-                    html.Div([
-                        section("Montants par catégorie", dcc.Graph(
-                            id="category-chart", figure=empty_figure(), responsive=True,
-                            style={"height": "330px", "width": "100%"}, config={"displayModeBar": False}
-                        )),
-                        section("Montants par année", dcc.Graph(
-                            id="year-chart", figure=empty_figure(), responsive=True,
-                            style={"height": "330px", "width": "100%"}, config={"displayModeBar": False}
-                        ))
-                    ], className="two-columns")
-                ], id="panel-expenses", className="tab-panel", hidden=False),
-                html.Div(id="panel-documents", className="tab-panel", hidden=True),
+                    html.P(id="map-status", className="section-note")
+                ], id="landing"),
+                html.Div(id="city-error"),
+                html.Div(id="city-summary"),
                 html.Div([
-                    html.Div(id="territory-profile"),
-                    section("Indicateurs socio-économiques INSEE", [
-                        dcc.Input(
-                            id="indicator-search", type="text", debounce=0.3,
-                            placeholder="Rechercher un indicateur…", className="text-input indicator-search"
+                    dcc.Tabs(id="tabs", value="expenses", className="tabs", children=[
+                        dcc.Tab(
+                            label="Dépenses", value="expenses",
+                            className="tab", selected_className="tab-selected"
                         ),
-                        html.Div(id="indicator-status"),
-                        grid(pd.DataFrame(), INDICATOR_COLUMNS, "indicator-table")
-                    ]),
-                    section(
-                        "Finances municipales OFGL", html.Div(id="finances"),
-                        "Budgets principaux par exercice : ces données sont distinctes des notes de frais individuelles."
-                    )
-                ], id="panel-territory", className="tab-panel", hidden=True),
-                html.Div([
-                    html.Div([
-                        html.H3("Entreprises et établissements mentionnés"),
-                        html.Button(
-                            "Exporter les fournisseurs · CSV", id="export-suppliers",
-                            className="button", disabled=True
+                        dcc.Tab(
+                            label="Détails et sources", value="details",
+                            className="tab", selected_className="tab-selected"
                         )
-                    ], className="table-toolbar"),
-                    html.P(
-                        "Les noms et identifiants sont extraits des documents. Les comptes et montants affichés concernent uniquement la commune sélectionnée.",
-                        className="section-note"
-                    ),
-                    html.Div(id="suppliers-content")
-                ], id="panel-suppliers", className="tab-panel", hidden=True),
-                html.Div(id="panel-quality", className="tab-panel", hidden=True)
-            ], id="city-content", hidden=True),
+                    ]),
+                    html.Div([
+                        html.Div([
+                            html.Div([
+                                html.Label("Période", className="field-label"),
+                                dcc.Dropdown(
+                                    id="mandates",
+                                    options=[{"label": v, "value": k} for k, v in REFERENCE_LABELS.items()],
+                                    value=[], multi=True, placeholder="Toutes"
+                                )
+                            ]),
+                            html.Div([
+                                html.Label("Années", className="field-label"),
+                                dcc.Dropdown(id="years", options=[], value=[], multi=True, placeholder="Toutes")
+                            ]),
+                            html.Div([
+                                html.Label("Catégories", className="field-label"),
+                                dcc.Dropdown(id="categories", options=[], value=[], multi=True, placeholder="Toutes")
+                            ]),
+                            html.Div([
+                                html.Label("Recherche", className="field-label"),
+                                dcc.Input(
+                                    id="keyword", value="", type="text", debounce=0.3,
+                                    placeholder="Établissement, activité, dépense…",
+                                    className="text-input"
+                                )
+                            ])
+                        ], className="filters"),
+                        html.Div([
+                            html.Div(id="expense-summary"),
+                            html.Button("Exporter · CSV", id="export-expenses", className="button", disabled=True)
+                        ], className="table-toolbar"),
+                        dcc.Loading(
+                            grid(pd.DataFrame(), EXPENSE_COLUMNS, "expense-table", selectable=True),
+                            type="circle", color=COLOR
+                        ),
+                        html.P(
+                            "Cliquez sur une dépense pour ouvrir ses détails et ses sources.",
+                            className="section-note"
+                        )
+                    ], id="panel-expenses", className="tab-panel"),
+                    html.Div([
+                        html.Div(id="expense-detail"),
+                        html.Div(id="details-content"),
+                        section("Fournisseurs — export détaillé", [
+                            html.Button(
+                                "Exporter les fournisseurs · CSV",
+                                id="export-suppliers", className="button", disabled=True
+                            )
+                        ]),
+                        section("Indicateurs INSEE", [
+                            dcc.Input(
+                                id="indicator-search", type="text", debounce=0.3,
+                                placeholder="Rechercher un indicateur…",
+                                className="text-input indicator-search"
+                            ),
+                            html.Div(id="indicator-status"),
+                            grid(pd.DataFrame(), INDICATOR_COLUMNS, "indicator-table")
+                        ]),
+                        html.Div([
+                            section("Montants par catégorie", dcc.Graph(
+                                id="category-chart", figure=empty_figure(), responsive=True,
+                                style={"height": "330px"}, config={"displayModeBar": False}
+                            )),
+                            section("Montants par année", dcc.Graph(
+                                id="year-chart", figure=empty_figure(), responsive=True,
+                                style={"height": "330px"}, config={"displayModeBar": False}
+                            ))
+                        ], className="two-columns")
+                    ], id="panel-details", className="tab-panel", hidden=True)
+                ], id="city-content", hidden=True)
+            ], id="explore-page"),
+            html.Div(methodology(), id="method-page", className="method-page", hidden=True),
             dcc.Download(id="expenses-download"),
             dcc.Download(id="suppliers-download"),
             dcc.Store(id="navigation-state"),
-            dcc.Store(id="active-city", data=None, storage_type="memory")
+            dcc.Store(id="active-city", data=None)
         ], className="page-shell"),
-        html.Footer([
-            html.Span("OpenFrais"),
-            html.P("Sources : MaDada, INSEE et ministère de l’Intérieur. Données extraites automatiquement des documents publics.")
-        ], className="site-footer")
+        html.Footer(
+            html.P("OpenFrais · Données publiques issues des demandes MaDada."),
+            className="site-footer"
+        )
     ])
 
 
@@ -839,11 +1045,60 @@ def select_city(city_id, home_clicks, current_city):
     return str(city_id)
 
 
-app.clientside_callback(
-    "function(clicks) { return null; }",
-    Output("city-search", "value"), Input("return-home", "n_clicks"),
+@app.callback(
+    Output("city-search", "value"),
+    Input("france-map", "clickData"), Input("return-home", "n_clicks"),
     prevent_initial_call=True
 )
+def map_selection(click_data, home_clicks):
+    if ctx.triggered_id == "return-home":
+        return None
+    points = (click_data or {}).get("points") or []
+    custom = points[0].get("customdata") if points else None
+    if not isinstance(custom, (list, tuple)) or not custom:
+        raise PreventUpdate
+    city_id = str(custom[0])
+    if query("SELECT commune_id FROM communes WHERE commune_id = ?", (city_id,)).empty:
+        raise PreventUpdate
+    return city_id
+
+
+app.clientside_callback(
+    "function(n) { return null; }",
+    Output("france-map", "clickData"), Input("return-home", "n_clicks"),
+    prevent_initial_call=True
+)
+
+
+@app.callback(
+    Output("france-map", "figure"), Output("map-status", "children"),
+    Input("map-zone", "value")
+)
+def update_map(zone):
+    try:
+        df = query("SELECT commune_id, code_insee, nom FROM communes")
+        points = coordinates()
+        df["longitude"] = [points.get(text(code, ""), [None, None])[0] for code in df["code_insee"]]
+        df["latitude"] = [points.get(text(code, ""), [None, None])[1] for code in df["code_insee"]]
+        located = df.dropna(subset=["longitude", "latitude"])
+        missing = len(df) - len(located)
+        label = f"{len(located)} communes localisées. Cliquez sur un point pour ouvrir la fiche."
+        if missing:
+            label += f" {missing} autres communes restent accessibles par la recherche."
+        return map_figure(located, zone), label
+    except (*DATA_ERRORS, ValueError):
+        LOGGER.exception("Carte indisponible")
+        return map_figure(zone=zone), "La localisation est temporairement indisponible. La recherche par nom reste accessible."
+
+
+@app.callback(
+    Output("method-page", "hidden"), Output("explore-page", "hidden"),
+    Input("show-method", "n_clicks"), Input("return-home", "n_clicks"),
+    Input("active-city", "data")
+)
+def change_page(method_clicks, home_clicks, city_id):
+    method = ctx.triggered_id == "show-method"
+    return not method, method
 
 
 @app.callback(
@@ -851,82 +1106,99 @@ app.clientside_callback(
     Output("city-content", "hidden"), Output("landing", "hidden"),
     Output("years", "options"), Output("years", "value"),
     Output("categories", "options"), Output("categories", "value"),
-    Output("keyword", "value"),
-    Output("panel-documents", "children"),
-    Output("territory-profile", "children"),
-    Output("suppliers-content", "children"),
-    Output("panel-quality", "children"),
-    Output("finances", "children"),
-    Output("city-error", "children"),
-    Output("export-suppliers", "disabled"),
+    Output("keyword", "value"), Output("city-error", "children"),
     Output("hero-copy", "hidden"),
-    Output("return-home", "style"),
     Input("active-city", "data")
 )
 def update_city(city_id):
-    initial = [[], True, False, [], [], [], [], "", [], [], [], [], [], [], True, False, {"display": "none"}]
+    initial = [[], True, False, [], [], [], [], "", [], False]
     if city_id is None:
         return initial
     try:
         cities = query("SELECT * FROM communes WHERE commune_id = ?", (city_id,))
         if cities.empty:
-            initial[13] = message("Cette commune n'est pas disponible dans la base.")
             return initial
-        city = cities.iloc[0]
-        mayor = mayor_for_city(city)
-        df = expenses(city_id)
-        demandes = query("SELECT * FROM demandes WHERE commune_id = ? ORDER BY demande_id", (city_id,))
-        documents = query("SELECT * FROM documents WHERE commune_id = ? ORDER BY nom_pdf", (city_id,))
-        aggregates = query("SELECT * FROM lignes_agregees WHERE commune_id = ? ORDER BY annee DESC", (city_id,))
-        provider_df = suppliers(city_id)
+        city, df = cities.iloc[0], expenses(city_id)
+        undated = int(df["annee"].isna().sum())
         summary = html.Section([
+            html.H2(text(city["nom"])),
             html.Div([
-                html.Div([
-                    html.P("COMMUNE SÉLECTIONNÉE", className="eyebrow"),
-                    html.H2(text(city["nom"]))
-                ]),
-                html.Span(
-                    f"INSEE {text(city['code_insee'])} · Département {text(city['departement'])}",
-                    className="city-meta"
-                )
-            ], className="city-heading"),
-            html.Div([
-                metric("Lignes de dépenses", integer(len(df))),
-                metric("Montants des justificatifs", euros(df["montant_eur"].sum(min_count=1))),
-                metric("Montants commune renseignés", euros(df["montant_commune_eur"].sum(min_count=1))),
-                metric("Références PDF", integer(len(documents)), f"Dans {len(demandes)} demande(s)")
-            ], className="metrics"),
-            message(
-                "Les sommes portent sur les lignes extraites. Le montant d'un justificatif peut différer du montant attribué à la commune ; une donnée manquante n'est pas un zéro. Les budgets et récapitulatifs sont exclus de ces sommes et des graphiques.",
-                "warning"
-            )
+                html.Strong(euros(df["montant_eur"].sum(min_count=1))),
+                html.Span("de frais documentés")
+            ], className="amount-headline"),
+            html.P(period_label(df), className="period-headline"),
+            html.P(
+                f"Le total comprend {undated} dépense(s) sans année identifiée.",
+                className="section-note"
+            ) if undated else None,
+            election_summary(city)
         ], className="city-summary")
         years = [
             {"label": str(y), "value": y}
             for y in sorted(df["annee"].dropna().astype(int).unique().tolist(), reverse=True)
         ]
         categories = [{"label": c, "value": c} for c in sorted(df["categorie"].unique())]
-        return [
-            summary, False, True, years, [], categories, [], "",
-            documents_view(demandes, documents, aggregates),
-            territory_view(city, mayor),
-            grid(provider_df, SUPPLIER_COLUMNS) if not provider_df.empty else message("Aucun fournisseur identifiable pour cette commune."),
-            quality_view(city_id, df, demandes),
-            finances_view(text(city["code_insee"], "")),
-            [], provider_df.empty, True, {"display": "inline-flex"}
-        ]
+        return [summary, False, True, years, [], categories, [], "", [], True]
     except DATA_ERRORS:
-        LOGGER.exception("Lecture impossible pour la commune %s", city_id)
-        initial[13] = message("Les données de cette commune sont temporairement indisponibles.", "error")
+        LOGGER.exception("Commune indisponible")
+        initial[8] = message("Les données de cette commune sont indisponibles.", "error")
         return initial
 
 
 @app.callback(
-    [Output(f"panel-{tab}", "hidden") for tab in ("expenses", "documents", "territory", "suppliers", "quality")],
+    Output("panel-expenses", "hidden"), Output("panel-details", "hidden"),
     Input("tabs", "value")
 )
 def change_tab(active):
-    return [tab != active for tab in ("expenses", "documents", "territory", "suppliers", "quality")]
+    return active != "expenses", active != "details"
+
+
+@app.callback(
+    Output("tabs", "value"),
+    Input("expense-table", "selectedRows"), Input("active-city", "data")
+)
+def open_expense_details(selected, city_id):
+    if ctx.triggered_id == "active-city" or not ctx.triggered_id:
+        return "expenses"
+    if selected and city_id is not None:
+        return "details"
+    raise PreventUpdate
+
+
+@app.callback(
+    Output("details-content", "children"), Output("export-suppliers", "disabled"),
+    Input("active-city", "data"), Input("tabs", "value")
+)
+def update_details(city_id, tab):
+    if city_id is None or tab != "details":
+        return [], True
+    try:
+        cities = query("SELECT * FROM communes WHERE commune_id = ?", (city_id,))
+        if cities.empty:
+            return [], True
+        city, df = cities.iloc[0], expenses(city_id)
+        demandes = query("SELECT * FROM demandes WHERE commune_id = ? ORDER BY demande_id", (city_id,))
+        documents = query("SELECT * FROM documents WHERE commune_id = ? ORDER BY nom_pdf", (city_id,))
+        aggregates = query("SELECT * FROM lignes_agregees WHERE commune_id = ? ORDER BY annee DESC", (city_id,))
+        providers = suppliers(city_id)
+        return [
+            section("Montants et couverture", html.Dl([
+                fact("Somme des justificatifs", euros(df["montant_eur"].sum(min_count=1))),
+                fact("Somme des montants commune renseignés", euros(df["montant_commune_eur"].sum(min_count=1))),
+                fact("Dépenses extraites", integer(len(df))),
+                fact("Années", period_label(df)),
+                fact("Demandes", integer(len(demandes))),
+                fact("PDF référencés", integer(len(documents)))
+            ], className="facts")),
+            *documents_view(demandes, documents, aggregates),
+            territory_view(city),
+            section("Entreprises — variables détaillées", grid(providers, SUPPLIER_COLUMNS)),
+            *quality_view(city_id, df, demandes),
+            section("Finances municipales OFGL", finances_view(text(city.get("code_insee"), "")))
+        ], providers.empty
+    except DATA_ERRORS:
+        LOGGER.exception("Détails indisponibles")
+        return message("Impossible de charger les détails.", "error"), True
 
 
 app.clientside_callback(
@@ -946,8 +1218,8 @@ app.clientside_callback(
         return Date.now();
     }
     """,
-    Output("navigation-state", "data"),
-    Input("city-summary", "children"), prevent_initial_call=True
+    Output("navigation-state", "data"), Input("city-summary", "children"),
+    prevent_initial_call=True
 )
 
 
@@ -963,7 +1235,6 @@ def reset_mandates(city_id):
     Output("category-chart", "figure"),
     Output("year-chart", "figure"),
     Output("export-expenses", "disabled"),
-    Output("mandate-context", "children"),
     Input("active-city", "data"),
     Input("years", "value"),
     Input("categories", "value"),
@@ -972,20 +1243,16 @@ def reset_mandates(city_id):
 )
 def update_expenses(city_id, years, categories, keyword, mandates=None):
     if city_id is None:
-        return [], [], "", empty_figure(), empty_figure(), True, []
+        return [], [], "", empty_figure(), empty_figure(), True
     try:
         df = filtered_expenses(city_id, years, categories, keyword, mandates)
         category_fig, year_fig = expense_charts(df)
-        city = query("SELECT * FROM communes WHERE commune_id = ?", (city_id,))
-        context = election_summary(city.iloc[0], df) if not city.empty else []
-        summary = html.Div([
-            html.Strong(f"{integer(len(df))} ligne(s) affichée(s)"),
-            html.Span(f" · Montants des justificatifs : {euros(df['montant_eur'].sum(min_count=1))}")
-        ])
-        return records(df), [], summary, category_fig, year_fig, df.empty, context
+        summary = f"{integer(len(df))} dépense(s) · {euros(df['montant_eur'].sum(min_count=1))} dans la sélection"
+        displayed = df[["depense_id", "nuance_reference", *[field for field, _ in EXPENSE_COLUMNS]]]
+        return records(displayed), [], summary, category_fig, year_fig, df.empty
     except DATA_ERRORS:
-        LOGGER.exception("Filtrage impossible pour %s", city_id)
-        return [], [], message("Impossible de charger les dépenses.", "error"), empty_figure(), empty_figure(), True, []
+        LOGGER.exception("Dépenses indisponibles")
+        return [], [], message("Impossible de charger les dépenses.", "error"), empty_figure(), empty_figure(), True
 
 
 @app.callback(
@@ -1081,16 +1348,16 @@ def csv_download(df, prefix, city_id):
 @app.callback(
     Output("expenses-download", "data"),
     Input("export-expenses", "n_clicks"),
-    State("active-city", "data"),
-    State("years", "value"), State("categories", "value"),
-    State("keyword", "value"), State("mandates", "value"),
-    prevent_initial_call=True
+    State("active-city", "data"), State("years", "value"),
+    State("categories", "value"), State("keyword", "value"),
+    State("mandates", "value"), prevent_initial_call=True
 )
 def export_expenses(clicks, city_id, years, categories, keyword, mandates=None):
     if not clicks or city_id is None:
         raise PreventUpdate
     return csv_download(
-        filtered_expenses(city_id, years, categories, keyword, mandates), "depenses", city_id
+        filtered_expenses(city_id, years, categories, keyword, mandates),
+        "depenses", city_id
     )
 
 
