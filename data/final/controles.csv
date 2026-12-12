@@ -233,25 +233,11 @@
 1 - Hurigny/demande_8a7f910d55d4cafe,remboursement_non_etabli,Dépense 2 : lien avec paiement public non attesté
 1 - Hurigny/demande_8a7f910d55d4cafe,remboursement_non_etabli,Dépense 3 : lien avec paiement public non attesté
 1 - Hurigny/demande_8a7f910d55d4cafe,remboursement_non_etabli,Dépense 4 : lien avec paiement public non attesté
-1 - Hurigny/demande_8a7f910d55d4cafe,remboursement_non_etabli,Dépense 5 : lien avec paiement public non attesté
-1 - Ifs/demande_ed547398610afbf0,remboursement_non_etabli,Dépense 1 : lien avec paiement public non attesté
-1 - Ifs/demande_ed547398610afbf0,remboursement_non_etabli,Dépense 2 : lien avec paiement public non attesté
-1 - Ifs/demande_ed547398610afbf0,remboursement_non_etabli,Dépense 3 : lien avec paiement public non attesté
-1 - Ifs/demande_ed547398610afbf0,remboursement_non_etabli,Dépense 4 : lien avec paiement public non attesté
-1 - Ifs/demande_ed547398610afbf0,remboursement_non_etabli,Dépense 5 : lien avec paiement public non attesté
-1 - Ifs/demande_ed547398610afbf0,remboursement_non_etabli,Dépense 6 : lien avec paiement public non attesté
-1 - Ifs/demande_ed547398610afbf0,remboursement_non_etabli,Dépense 7 : lien avec paiement public non attesté
-1 - Ifs/demande_ed547398610afbf0,remboursement_non_etabli,Dépense 8 : lien avec paiement public non attesté
+1 - Hurigny/demande_8a7f910d55d4cafe,montant_non_lisible,Dépense 5
+1 - Hurigny/demande_8a7f910d55d4cafe,avertissement_extraction,"[""Dépense 5 : mention_officielle=True, mais les sources PDF indiquent False.""]"
+1 - Issoudun/demande_18ae1d7a34199bb8,remboursement_non_etabli,Dépense 17 : lien avec paiement public non attesté
 1 - L'Houmeau/demande_cfa11cde68aec455,montant_non_lisible,Dépense 5
-1 - L'Houmeau/demande_cfa11cde68aec455,remboursement_non_etabli,Dépense 6 : lien avec paiement public non attesté
-1 - L'Houmeau/demande_cfa11cde68aec455,remboursement_non_etabli,Dépense 7 : lien avec paiement public non attesté
-1 - L'Houmeau/demande_cfa11cde68aec455,remboursement_non_etabli,Dépense 8 : lien avec paiement public non attesté
-1 - L'Houmeau/demande_cfa11cde68aec455,remboursement_non_etabli,Dépense 10 : lien avec paiement public non attesté
-1 - L'Houmeau/demande_cfa11cde68aec455,remboursement_non_etabli,Dépense 11 : lien avec paiement public non attesté
-1 - L'Houmeau/demande_cfa11cde68aec455,remboursement_non_etabli,Dépense 13 : lien avec paiement public non attesté
-1 - L'Houmeau/demande_cfa11cde68aec455,remboursement_non_etabli,Dépense 14 : lien avec paiement public non attesté
-1 - L'Houmeau/demande_cfa11cde68aec455,montant_non_lisible,Dépense 17
-1 - L'Isle-d'Abeau/demande_60f4a25db4877d7a,avertissement_extraction,"[""Dépense 16 : mention_officielle=True, mais les sources PDF indiquent False.""]"
+1 - L'Houmeau/demande_cfa11cde68aec455,montant_non_lisible,Dépense 9
 1 - L'Étang-Salé/demande_3e030b10e36a2e48,remboursement_non_etabli,Dépense 1 : lien avec paiement public non attesté
 1 - L'Étang-Salé/demande_3e030b10e36a2e48,remboursement_non_etabli,Dépense 2 : lien avec paiement public non attesté
 1 - L'Étang-Salé/demande_3e030b10e36a2e48,remboursement_non_etabli,Dépense 3 : lien avec paiement public non attesté
@@ -264,6 +250,9 @@
 1 - L'Étang-Salé/demande_3e030b10e36a2e48,remboursement_non_etabli,Dépense 11 : lien avec paiement public non attesté
 1 - La Bernardière/demande_7207d82b5095a79c,remboursement_non_etabli,Dépense 1 : lien avec paiement public non attesté
 1 - La Bernardière/demande_7207d82b5095a79c,remboursement_non_etabli,Dépense 2 : lien avec paiement public non attesté
+1 - La Bernardière/demande_7207d82b5095a79c,remboursement_non_etabli,Dépense 3 : lien avec paiement public non attesté
+1 - La Bernardière/demande_7207d82b5095a79c,remboursement_non_etabli,Dépense 4 : lien avec paiement public non attesté
+1 - La Bernardière/demande_7207d82b5095a79c,remboursement_non_etabli,Dépense 5 : lien avec paiement public non attesté
 1 - La Chapelle-sur-Erdre/demande_799cc616fddc7e5f,remboursement_non_etabli,Dépense 1 : lien avec paiement public non attesté
 1 - La Chapelle-sur-Erdre/demande_799cc616fddc7e5f,remboursement_non_etabli,Dépense 2 : lien avec paiement public non attesté
 1 - La Chapelle-sur-Erdre/demande_799cc616fddc7e5f,remboursement_non_etabli,Dépense 3 : lien avec paiement public non attesté
@@ -276,6 +265,15 @@
 1 - La Chapelle-sur-Erdre/demande_799cc616fddc7e5f,remboursement_non_etabli,Dépense 10 : lien avec paiement public non attesté
 1 - La Chapelle-sur-Erdre/demande_799cc616fddc7e5f,remboursement_non_etabli,Dépense 11 : lien avec paiement public non attesté
 1 - La Chapelle-sur-Erdre/demande_799cc616fddc7e5f,remboursement_non_etabli,Dépense 12 : lien avec paiement public non attesté
+1 - La Charité-sur-Loire/demande_200d0082ecbeb199,remboursement_non_etabli,Dépense 1 : lien avec paiement public non attesté
+1 - La Charité-sur-Loire/demande_200d0082ecbeb199,remboursement_non_etabli,Dépense 2 : lien avec paiement public non attesté
+1 - La Charité-sur-Loire/demande_200d0082ecbeb199,remboursement_non_etabli,Dépense 3 : lien avec paiement public non attesté
+1 - La Charité-sur-Loire/demande_200d0082ecbeb199,montant_non_lisible,Dépense 4
+1 - La Charité-sur-Loire/demande_200d0082ecbeb199,remboursement_non_etabli,Dépense 5 : lien avec paiement public non attesté
+1 - La Charité-sur-Loire/demande_200d0082ecbeb199,remboursement_non_etabli,Dépense 6 : lien avec paiement public non attesté
+1 - La Charité-sur-Loire/demande_200d0082ecbeb199,remboursement_non_etabli,Dépense 7 : lien avec paiement public non attesté
+1 - La Charité-sur-Loire/demande_200d0082ecbeb199,remboursement_non_etabli,Dépense 8 : lien avec paiement public non attesté
+1 - La Charité-sur-Loire/demande_200d0082ecbeb199,montant_non_lisible,Dépense 9
 1 - La Ferté-Bernard/demande_4a5bac39702eea76,remboursement_non_etabli,Dépense 1 : lien avec paiement public non attesté
 1 - La Ferté-Bernard/demande_4a5bac39702eea76,remboursement_non_etabli,Dépense 2 : lien avec paiement public non attesté
 1 - La Ferté-Bernard/demande_4a5bac39702eea76,remboursement_non_etabli,Dépense 3 : lien avec paiement public non attesté
@@ -294,10 +292,7 @@
 1 - La Ferté-Bernard/demande_4a5bac39702eea76,remboursement_non_etabli,Dépense 16 : lien avec paiement public non attesté
 1 - La Ferté-Bernard/demande_4a5bac39702eea76,remboursement_non_etabli,Dépense 17 : lien avec paiement public non attesté
 1 - La Ferté-Bernard/demande_4a5bac39702eea76,remboursement_non_etabli,Dépense 18 : lien avec paiement public non attesté
-1 - La Grande-Paroisse/demande_7bdc79d700237edd,remboursement_non_etabli,Dépense 5 : lien avec paiement public non attesté
-1 - La Grande-Paroisse/demande_7bdc79d700237edd,montant_non_lisible,Dépense 8
-1 - La Rochelle 17300-01/demande_65a55d005c734abf,remboursement_non_etabli,Dépense 6 : lien avec paiement public non attesté
-1 - La Rochelle 17300-01/demande_65a55d005c734abf,remboursement_non_etabli,Dépense 7 : lien avec paiement public non attesté
+1 - La Grande-Paroisse/demande_7bdc79d700237edd,remboursement_non_etabli,Dépense 10 : lien avec paiement public non attesté
 1 - La Teste-de-Buch/demande_7e5dfe7ed9c6bd30,remboursement_non_etabli,Dépense 1 : lien avec paiement public non attesté
 1 - La Teste-de-Buch/demande_7e5dfe7ed9c6bd30,remboursement_non_etabli,Dépense 2 : lien avec paiement public non attesté
 1 - La Teste-de-Buch/demande_7e5dfe7ed9c6bd30,remboursement_non_etabli,Dépense 3 : lien avec paiement public non attesté
@@ -317,13 +312,17 @@
 1 - La Teste-de-Buch/demande_7e5dfe7ed9c6bd30,remboursement_non_etabli,Dépense 19 : lien avec paiement public non attesté
 1 - La Teste-de-Buch/demande_7e5dfe7ed9c6bd30,remboursement_non_etabli,Dépense 20 : lien avec paiement public non attesté
 1 - La Teste-de-Buch/demande_7e5dfe7ed9c6bd30,remboursement_non_etabli,Dépense 25 : lien avec paiement public non attesté
-1 - La Teste-de-Buch/demande_7e5dfe7ed9c6bd30,remboursement_non_etabli,Dépense 28 : lien avec paiement public non attesté
 1 - La Teste-de-Buch/demande_7e5dfe7ed9c6bd30,remboursement_non_etabli,Dépense 29 : lien avec paiement public non attesté
 1 - La Teste-de-Buch/demande_7e5dfe7ed9c6bd30,remboursement_non_etabli,Dépense 30 : lien avec paiement public non attesté
 1 - La Teste-de-Buch/demande_7e5dfe7ed9c6bd30,remboursement_non_etabli,Dépense 31 : lien avec paiement public non attesté
-1 - La Teste-de-Buch/demande_7e5dfe7ed9c6bd30,remboursement_non_etabli,Dépense 33 : lien avec paiement public non attesté
+1 - La Teste-de-Buch/demande_7e5dfe7ed9c6bd30,remboursement_non_etabli,Dépense 32 : lien avec paiement public non attesté
 1 - La Teste-de-Buch/demande_7e5dfe7ed9c6bd30,remboursement_non_etabli,Dépense 34 : lien avec paiement public non attesté
-1 - La Teste-de-Buch/demande_7e5dfe7ed9c6bd30,remboursement_non_etabli,Dépense 35 : lien avec paiement public non attesté
+1 - La Teste-de-Buch/demande_7e5dfe7ed9c6bd30,remboursement_non_etabli,Dépense 36 : lien avec paiement public non attesté
+1 - La Teste-de-Buch/demande_7e5dfe7ed9c6bd30,remboursement_non_etabli,Dépense 37 : lien avec paiement public non attesté
+1 - La Teste-de-Buch/demande_7e5dfe7ed9c6bd30,remboursement_non_etabli,Dépense 38 : lien avec paiement public non attesté
+1 - La Teste-de-Buch/demande_7e5dfe7ed9c6bd30,remboursement_non_etabli,Dépense 39 : lien avec paiement public non attesté
+1 - La Teste-de-Buch/demande_7e5dfe7ed9c6bd30,remboursement_non_etabli,Dépense 40 : lien avec paiement public non attesté
+1 - La Teste-de-Buch/demande_7e5dfe7ed9c6bd30,remboursement_non_etabli,Dépense 41 : lien avec paiement public non attesté
 1 - Lannion/demande_cc9afd5ccd374457,montant_non_lisible,Dépense 1
 1 - Lannion/demande_cc9afd5ccd374457,montant_non_lisible,Dépense 2
 1 - Lannion/demande_cc9afd5ccd374457,montant_non_lisible,Dépense 3
@@ -337,28 +336,13 @@
 1 - Lannion/demande_cc9afd5ccd374457,montant_non_lisible,Dépense 11
 1 - Lannion/demande_cc9afd5ccd374457,montant_non_lisible,Dépense 12
 1 - Lannion/demande_cc9afd5ccd374457,montant_non_lisible,Dépense 13
-1 - Le Châtelard/demande_b5ec6d6039d87cb3,montant_non_lisible,Dépense 16
-1 - Le Pellerin/demande_9e4eb9a2408ae3ec,remboursement_non_etabli,Dépense 2 : lien avec paiement public non attesté
-1 - Le Pellerin/demande_9e4eb9a2408ae3ec,remboursement_non_etabli,Dépense 3 : lien avec paiement public non attesté
-1 - Le Pellerin/demande_9e4eb9a2408ae3ec,remboursement_non_etabli,Dépense 4 : lien avec paiement public non attesté
-1 - Le Pellerin/demande_9e4eb9a2408ae3ec,remboursement_non_etabli,Dépense 5 : lien avec paiement public non attesté
-1 - Le Pontet 84092-01/demande_f02475f114404f2c,remboursement_non_etabli,Dépense 15 : lien avec paiement public non attesté
+1 - Le Pontet 84092-01/demande_f02475f114404f2c,montant_non_lisible,Dépense 1
+1 - Le Pontet 84092-01/demande_f02475f114404f2c,montant_non_lisible,Dépense 2
+1 - Le Pontet 84092-01/demande_f02475f114404f2c,montant_non_lisible,Dépense 3
+1 - Le Pontet 84092-01/demande_f02475f114404f2c,montant_non_lisible,Dépense 4
+1 - Le Pontet 84092-01/demande_f02475f114404f2c,remboursement_non_etabli,Dépense 17 : lien avec paiement public non attesté
 1 - Le Pontet 84092-01/demande_f02475f114404f2c,remboursement_non_etabli,Dépense 29 : lien avec paiement public non attesté
-1 - Le Pontet 84092-01/demande_f02475f114404f2c,remboursement_non_etabli,Dépense 30 : lien avec paiement public non attesté
-1 - Le Pontet 84092-01/demande_f02475f114404f2c,remboursement_non_etabli,Dépense 31 : lien avec paiement public non attesté
-1 - Le Pontet 84092-01/demande_f02475f114404f2c,remboursement_non_etabli,Dépense 32 : lien avec paiement public non attesté
-1 - Le Pontet 84092-01/demande_f02475f114404f2c,remboursement_non_etabli,Dépense 33 : lien avec paiement public non attesté
-1 - Le Pontet 84092-01/demande_f02475f114404f2c,remboursement_non_etabli,Dépense 34 : lien avec paiement public non attesté
-1 - Le Pontet 84092-01/demande_f02475f114404f2c,remboursement_non_etabli,Dépense 35 : lien avec paiement public non attesté
-1 - Le Rheu/demande_0de647791c51993a,remboursement_non_etabli,Dépense 1 : lien avec paiement public non attesté
-1 - Le Rheu/demande_0de647791c51993a,remboursement_non_etabli,Dépense 2 : lien avec paiement public non attesté
-1 - Le Rheu/demande_0de647791c51993a,remboursement_non_etabli,Dépense 3 : lien avec paiement public non attesté
-1 - Le Rheu/demande_0de647791c51993a,remboursement_non_etabli,Dépense 4 : lien avec paiement public non attesté
-1 - Le Rheu/demande_0de647791c51993a,remboursement_non_etabli,Dépense 5 : lien avec paiement public non attesté
-1 - Le Vernet 03306-01/demande_2b162fad8a6ccff5,remboursement_non_etabli,Dépense 1 : lien avec paiement public non attesté
-1 - Le Vernet 03306-01/demande_2b162fad8a6ccff5,remboursement_non_etabli,Dépense 3 : lien avec paiement public non attesté
-1 - Le Vernet 03306-01/demande_2b162fad8a6ccff5,remboursement_non_etabli,Dépense 4 : lien avec paiement public non attesté
-1 - Le Vernet 03306-01/demande_2b162fad8a6ccff5,remboursement_non_etabli,Dépense 5 : lien avec paiement public non attesté
+1 - Le Vernet 03306-01/demande_2b162fad8a6ccff5,avertissement_extraction,"[""Dépense 1 : mention_officielle=True, mais les sources PDF indiquent False."", ""Dépense 2 : mention_officielle=True, mais les sources PDF indiquent False."", ""Dépense 3 : mention_officielle=True, mais les sources PDF indiquent False."", ""Dépense 4 : mention_officielle=True, mais les sources PDF indiquent False."", ""Dépense 5 : mention_officielle=True, mais les sources PDF indiquent False.""]"
 1 - Lesparre-Médoc/demande_9613f6491b4a1ffe,montant_non_lisible,Dépense 1
 1 - Lesparre-Médoc/demande_9613f6491b4a1ffe,montant_non_lisible,Dépense 2
 1 - Lesparre-Médoc/demande_9613f6491b4a1ffe,montant_non_lisible,Dépense 3
@@ -372,8 +356,24 @@
 1 - Lesparre-Médoc/demande_9613f6491b4a1ffe,montant_non_lisible,Dépense 11
 1 - Lesparre-Médoc/demande_9613f6491b4a1ffe,montant_non_lisible,Dépense 12
 1 - Lihons/demande_34b7254782508f9f,remboursement_non_etabli,Dépense 1 : lien avec paiement public non attesté
+1 - Lihons/demande_34b7254782508f9f,remboursement_non_etabli,Dépense 3 : lien avec paiement public non attesté
+1 - Lihons/demande_34b7254782508f9f,remboursement_non_etabli,Dépense 4 : lien avec paiement public non attesté
+1 - Lihons/demande_34b7254782508f9f,remboursement_non_etabli,Dépense 5 : lien avec paiement public non attesté
+1 - Lihons/demande_34b7254782508f9f,remboursement_non_etabli,Dépense 6 : lien avec paiement public non attesté
+1 - Lihons/demande_34b7254782508f9f,remboursement_non_etabli,Dépense 7 : lien avec paiement public non attesté
+1 - Lihons/demande_34b7254782508f9f,remboursement_non_etabli,Dépense 8 : lien avec paiement public non attesté
+1 - Lihons/demande_34b7254782508f9f,remboursement_non_etabli,Dépense 12 : lien avec paiement public non attesté
 1 - Lihons/demande_34b7254782508f9f,remboursement_non_etabli,Dépense 13 : lien avec paiement public non attesté
 1 - Lihons/demande_34b7254782508f9f,remboursement_non_etabli,Dépense 14 : lien avec paiement public non attesté
+1 - Lihons/demande_34b7254782508f9f,remboursement_non_etabli,Dépense 15 : lien avec paiement public non attesté
+1 - Loches/demande_cb31d25f0b5a7961,montant_non_lisible,Dépense 1
+1 - Loches/demande_cb31d25f0b5a7961,montant_non_lisible,Dépense 2
+1 - Loches/demande_cb31d25f0b5a7961,montant_non_lisible,Dépense 3
+1 - Lons/demande_460f826da07dc0fe,remboursement_non_etabli,Dépense 9 : lien avec paiement public non attesté
+1 - Lons/demande_460f826da07dc0fe,remboursement_non_etabli,Dépense 10 : lien avec paiement public non attesté
+1 - Lons/demande_460f826da07dc0fe,remboursement_non_etabli,Dépense 11 : lien avec paiement public non attesté
+1 - Lons/demande_460f826da07dc0fe,remboursement_non_etabli,Dépense 12 : lien avec paiement public non attesté
+1 - Louviers/demande_d4409476a59df24c,montant_non_lisible,Dépense 12
 1 - Ludres/demande_d9ae01b65a4cf7b6,remboursement_non_etabli,Dépense 1 : lien avec paiement public non attesté
 1 - Ludres/demande_d9ae01b65a4cf7b6,remboursement_non_etabli,Dépense 2 : lien avec paiement public non attesté
 1 - Ludres/demande_d9ae01b65a4cf7b6,remboursement_non_etabli,Dépense 3 : lien avec paiement public non attesté
@@ -382,23 +382,25 @@
 1 - Ludres/demande_d9ae01b65a4cf7b6,remboursement_non_etabli,Dépense 6 : lien avec paiement public non attesté
 1 - Ludres/demande_d9ae01b65a4cf7b6,remboursement_non_etabli,Dépense 7 : lien avec paiement public non attesté
 1 - Ludres/demande_d9ae01b65a4cf7b6,remboursement_non_etabli,Dépense 8 : lien avec paiement public non attesté
+1 - Lyon - 7e arrondissement/demande_1d7b4dfc1ce8fdb6,remboursement_non_etabli,Dépense 10 : lien avec paiement public non attesté
 1 - Lyon - 7e arrondissement/demande_1d7b4dfc1ce8fdb6,remboursement_non_etabli,Dépense 11 : lien avec paiement public non attesté
 1 - Lyon - 7e arrondissement/demande_1d7b4dfc1ce8fdb6,remboursement_non_etabli,Dépense 12 : lien avec paiement public non attesté
 1 - Lyon - 7e arrondissement/demande_1d7b4dfc1ce8fdb6,remboursement_non_etabli,Dépense 13 : lien avec paiement public non attesté
-1 - Lyon - 7e arrondissement/demande_1d7b4dfc1ce8fdb6,remboursement_non_etabli,Dépense 14 : lien avec paiement public non attesté
 1 - Lyon - 7e arrondissement/demande_1d7b4dfc1ce8fdb6,remboursement_non_etabli,Dépense 15 : lien avec paiement public non attesté
 1 - Lyon - 7e arrondissement/demande_1d7b4dfc1ce8fdb6,montant_non_lisible,Dépense 16
-1 - Mairie de Fontenay-aux-Roses/demande_909e4a80315ed9c9,remboursement_non_etabli,Dépense 1 : lien avec paiement public non attesté
 1 - Mairie de Fontenay-aux-Roses/demande_909e4a80315ed9c9,remboursement_non_etabli,Dépense 2 : lien avec paiement public non attesté
+1 - Mairie de Fontenay-aux-Roses/demande_909e4a80315ed9c9,remboursement_non_etabli,Dépense 3 : lien avec paiement public non attesté
+1 - Mairie de Fontenay-aux-Roses/demande_909e4a80315ed9c9,remboursement_non_etabli,Dépense 4 : lien avec paiement public non attesté
 1 - Mairie de Fontenay-aux-Roses/demande_909e4a80315ed9c9,remboursement_non_etabli,Dépense 5 : lien avec paiement public non attesté
-1 - Mairie de Fontenay-aux-Roses/demande_909e4a80315ed9c9,remboursement_non_etabli,Dépense 6 : lien avec paiement public non attesté
-1 - Mairie de Fontenay-aux-Roses/demande_909e4a80315ed9c9,remboursement_non_etabli,Dépense 7 : lien avec paiement public non attesté
 1 - Mairie de Fontenay-aux-Roses/demande_909e4a80315ed9c9,remboursement_non_etabli,Dépense 8 : lien avec paiement public non attesté
 1 - Mairie de Fontenay-aux-Roses/demande_909e4a80315ed9c9,remboursement_non_etabli,Dépense 9 : lien avec paiement public non attesté
 1 - Mairie de Fontenay-aux-Roses/demande_909e4a80315ed9c9,remboursement_non_etabli,Dépense 10 : lien avec paiement public non attesté
 1 - Mairie de Fontenay-aux-Roses/demande_909e4a80315ed9c9,remboursement_non_etabli,Dépense 11 : lien avec paiement public non attesté
+1 - Mairie de Fontenay-aux-Roses/demande_909e4a80315ed9c9,remboursement_non_etabli,Dépense 12 : lien avec paiement public non attesté
+1 - Mairie de Fontenay-aux-Roses/demande_909e4a80315ed9c9,remboursement_non_etabli,Dépense 13 : lien avec paiement public non attesté
+1 - Mairie de Fontenay-aux-Roses/demande_909e4a80315ed9c9,remboursement_non_etabli,Dépense 14 : lien avec paiement public non attesté
+1 - Mairie de Fontenay-aux-Roses/demande_909e4a80315ed9c9,remboursement_non_etabli,Dépense 15 : lien avec paiement public non attesté
 1 - Mairie de Fontenay-aux-Roses/demande_909e4a80315ed9c9,remboursement_non_etabli,Dépense 16 : lien avec paiement public non attesté
-1 - Mairie de Fontenay-aux-Roses/demande_909e4a80315ed9c9,remboursement_non_etabli,Dépense 17 : lien avec paiement public non attesté
 1 - Mairie de Fontenay-aux-Roses/demande_909e4a80315ed9c9,remboursement_non_etabli,Dépense 18 : lien avec paiement public non attesté
 1 - Mairie de Fontenay-aux-Roses/demande_909e4a80315ed9c9,remboursement_non_etabli,Dépense 19 : lien avec paiement public non attesté
 1 - Mairie de Fontenay-aux-Roses/demande_909e4a80315ed9c9,remboursement_non_etabli,Dépense 20 : lien avec paiement public non attesté
@@ -412,6 +414,7 @@
 1 - Mairie de Fontenay-aux-Roses/demande_909e4a80315ed9c9,remboursement_non_etabli,Dépense 28 : lien avec paiement public non attesté
 1 - Mairie de Fontenay-aux-Roses/demande_909e4a80315ed9c9,remboursement_non_etabli,Dépense 29 : lien avec paiement public non attesté
 1 - Mairie de Fontenay-aux-Roses/demande_909e4a80315ed9c9,remboursement_non_etabli,Dépense 30 : lien avec paiement public non attesté
+1 - Mairie de Fontenay-aux-Roses/demande_909e4a80315ed9c9,remboursement_non_etabli,Dépense 31 : lien avec paiement public non attesté
 1 - Mairie de Fontenay-aux-Roses/demande_909e4a80315ed9c9,remboursement_non_etabli,Dépense 32 : lien avec paiement public non attesté
 1 - Mairie de Fontenay-aux-Roses/demande_909e4a80315ed9c9,remboursement_non_etabli,Dépense 33 : lien avec paiement public non attesté
 1 - Mairie de Fontenay-aux-Roses/demande_909e4a80315ed9c9,remboursement_non_etabli,Dépense 34 : lien avec paiement public non attesté
@@ -419,13 +422,9 @@
 1 - Mairie de Fontenay-aux-Roses/demande_909e4a80315ed9c9,remboursement_non_etabli,Dépense 36 : lien avec paiement public non attesté
 1 - Mairie de Fontenay-aux-Roses/demande_909e4a80315ed9c9,remboursement_non_etabli,Dépense 37 : lien avec paiement public non attesté
 1 - Mairie de Fontenay-aux-Roses/demande_909e4a80315ed9c9,remboursement_non_etabli,Dépense 38 : lien avec paiement public non attesté
-1 - Mairie de Fontenay-aux-Roses/demande_909e4a80315ed9c9,remboursement_non_etabli,Dépense 39 : lien avec paiement public non attesté
-1 - Mairie de Fontenay-aux-Roses/demande_909e4a80315ed9c9,remboursement_non_etabli,Dépense 40 : lien avec paiement public non attesté
-1 - Mairie de Mazamet/demande_18f97c7c57013862,remboursement_non_etabli,Dépense 4 : lien avec paiement public non attesté
-1 - Mairie de Mazamet/demande_18f97c7c57013862,remboursement_non_etabli,Dépense 5 : lien avec paiement public non attesté
+1 - Mairie de Mazamet/demande_18f97c7c57013862,remboursement_non_etabli,Dépense 1 : lien avec paiement public non attesté
+1 - Mairie de Mazamet/demande_18f97c7c57013862,remboursement_non_etabli,Dépense 10 : lien avec paiement public non attesté
 1 - Mairie de Mazamet/demande_18f97c7c57013862,remboursement_non_etabli,Dépense 11 : lien avec paiement public non attesté
-1 - Mairie de Mazamet/demande_18f97c7c57013862,remboursement_non_etabli,Dépense 12 : lien avec paiement public non attesté
-1 - Mairie de Mazamet/demande_18f97c7c57013862,avertissement_extraction,"[""Dépense 1 : mention_officielle=True, mais les sources PDF indiquent False.""]"
 1 - Mairie de Valserhône/demande_a63bd2c411ea82ab,remboursement_non_etabli,Dépense 1 : lien avec paiement public non attesté
 1 - Mairie de Valserhône/demande_a63bd2c411ea82ab,remboursement_non_etabli,Dépense 2 : lien avec paiement public non attesté
 1 - Mairie de Valserhône/demande_a63bd2c411ea82ab,remboursement_non_etabli,Dépense 3 : lien avec paiement public non attesté
@@ -444,31 +443,48 @@
 1 - Mairie de Valserhône/demande_a63bd2c411ea82ab,remboursement_non_etabli,Dépense 16 : lien avec paiement public non attesté
 1 - Mairie de Valserhône/demande_a63bd2c411ea82ab,remboursement_non_etabli,Dépense 17 : lien avec paiement public non attesté
 1 - Mairie de Valserhône/demande_a63bd2c411ea82ab,remboursement_non_etabli,Dépense 18 : lien avec paiement public non attesté
-1 - Mairie de Valserhône/demande_a63bd2c411ea82ab,remboursement_non_etabli,Dépense 19 : lien avec paiement public non attesté
 1 - Marly-le-Roi/demande_9b39ddbec07bc0bb,avertissement_extraction,"[""Dépense 1 : mention_officielle=True, mais les sources PDF indiquent False."", ""Dépense 2 : mention_officielle=True, mais les sources PDF indiquent False."", ""Dépense 3 : mention_officielle=True, mais les sources PDF indiquent False."", ""Dépense 4 : mention_officielle=True, mais les sources PDF indiquent False.""]"
-1 - Marquette-lez-Lille/demande_37f4c157b0e72600,remboursement_non_etabli,Dépense 4 : lien avec paiement public non attesté
 1 - Marquette-lez-Lille/demande_37f4c157b0e72600,remboursement_non_etabli,Dépense 5 : lien avec paiement public non attesté
 1 - Marquette-lez-Lille/demande_37f4c157b0e72600,remboursement_non_etabli,Dépense 6 : lien avec paiement public non attesté
-1 - Marquette-lez-Lille/demande_37f4c157b0e72600,montant_non_lisible,Dépense 8
-1 - Marquette-lez-Lille/demande_37f4c157b0e72600,montant_non_lisible,Dépense 9
-1 - Marquette-lez-Lille/demande_37f4c157b0e72600,montant_non_lisible,Dépense 10
-1 - Marquette-lez-Lille/demande_37f4c157b0e72600,montant_non_lisible,Dépense 17
-1 - Marquette-lez-Lille/demande_37f4c157b0e72600,montant_non_lisible,Dépense 23
-1 - Marquette-lez-Lille/demande_37f4c157b0e72600,avertissement_extraction,"[""Dépense 11 : mention_officielle=True, mais les sources PDF indiquent False."", ""Dépense 12 : mention_officielle=True, mais les sources PDF indiquent False.""]"
+1 - Marquette-lez-Lille/demande_37f4c157b0e72600,avertissement_extraction,"[""Dépense 4 : mention_officielle=True, mais les sources PDF indiquent False."", ""Dépense 7 : mention_officielle=True, mais les sources PDF indiquent False."", ""Dépense 8 : mention_officielle=True, mais les sources PDF indiquent False."", ""Dépense 9 : mention_officielle=True, mais les sources PDF indiquent False."", ""Dépense 10 : mention_officielle=True, mais les sources PDF indiquent False."", ""Dépense 11 : mention_officielle=True, mais les sources PDF indiquent False."", ""Dépense 12 : mention_officielle=True, mais les sources PDF indiquent False."", ""Dépense 13 : mention_officielle=True, mais les sources PDF indiquent False."", ""Dépense 14 : mention_officielle=True, mais les sources PDF indiquent False."", ""Dépense 15 : mention_officielle=True, mais les sources PDF indiquent False."", ""Dépense 16 : mention_officielle=True, mais les sources PDF indiquent False."", ""Dépense 17 : mention_officielle=True, mais les sources PDF indiquent False."", ""Dépense 18 : mention_officielle=True, mais les sources PDF indiquent False."", ""Dépense 19 : mention_officielle=True, mais les sources PDF indiquent False.""]"
 1 - Mayenne/demande_88f9ebc62b1919d3,remboursement_non_etabli,Dépense 1 : lien avec paiement public non attesté
+1 - Mayenne/demande_88f9ebc62b1919d3,remboursement_non_etabli,Dépense 2 : lien avec paiement public non attesté
+1 - Mayenne/demande_88f9ebc62b1919d3,remboursement_non_etabli,Dépense 3 : lien avec paiement public non attesté
+1 - Mayenne/demande_88f9ebc62b1919d3,remboursement_non_etabli,Dépense 4 : lien avec paiement public non attesté
 1 - Mayenne/demande_88f9ebc62b1919d3,remboursement_non_etabli,Dépense 5 : lien avec paiement public non attesté
 1 - Mayenne/demande_88f9ebc62b1919d3,remboursement_non_etabli,Dépense 6 : lien avec paiement public non attesté
 1 - Mayenne/demande_88f9ebc62b1919d3,remboursement_non_etabli,Dépense 7 : lien avec paiement public non attesté
 1 - Mazan/demande_1633e1a5adf755dc,remboursement_non_etabli,Dépense 1 : lien avec paiement public non attesté
-1 - Melun/demande_4dfa0755ac98b572,remboursement_non_etabli,Dépense 1 : lien avec paiement public non attesté
+1 - Mazan/demande_1633e1a5adf755dc,remboursement_non_etabli,Dépense 2 : lien avec paiement public non attesté
+1 - Melun/demande_4dfa0755ac98b572,avertissement_extraction,"[""Dépense 1 : mention_officielle=True, mais les sources PDF indiquent False.""]"
+1 - Migennes/demande_30c8b504ff08aed0,montant_non_lisible,Dépense 1
+1 - Migennes/demande_30c8b504ff08aed0,montant_non_lisible,Dépense 2
+1 - Migennes/demande_30c8b504ff08aed0,montant_non_lisible,Dépense 3
+1 - Migennes/demande_30c8b504ff08aed0,montant_non_lisible,Dépense 4
+1 - Migennes/demande_30c8b504ff08aed0,montant_non_lisible,Dépense 5
+1 - Migennes/demande_30c8b504ff08aed0,montant_non_lisible,Dépense 6
+1 - Migennes/demande_30c8b504ff08aed0,montant_non_lisible,Dépense 7
+1 - Migennes/demande_30c8b504ff08aed0,montant_non_lisible,Dépense 8
+1 - Migennes/demande_30c8b504ff08aed0,montant_non_lisible,Dépense 9
+1 - Migennes/demande_30c8b504ff08aed0,montant_non_lisible,Dépense 10
+1 - Migennes/demande_30c8b504ff08aed0,montant_non_lisible,Dépense 11
+1 - Migennes/demande_30c8b504ff08aed0,montant_non_lisible,Dépense 12
+1 - Migennes/demande_30c8b504ff08aed0,montant_non_lisible,Dépense 13
+1 - Migennes/demande_30c8b504ff08aed0,montant_non_lisible,Dépense 14
+1 - Migennes/demande_30c8b504ff08aed0,montant_non_lisible,Dépense 15
+1 - Migennes/demande_30c8b504ff08aed0,montant_non_lisible,Dépense 16
+1 - Migennes/demande_30c8b504ff08aed0,montant_non_lisible,Dépense 17
+1 - Migennes/demande_30c8b504ff08aed0,montant_non_lisible,Dépense 18
+1 - Migennes/demande_30c8b504ff08aed0,montant_non_lisible,Dépense 19
+1 - Migennes/demande_30c8b504ff08aed0,montant_non_lisible,Dépense 20
+1 - Migennes/demande_30c8b504ff08aed0,montant_non_lisible,Dépense 21
+1 - Migennes/demande_30c8b504ff08aed0,montant_non_lisible,Dépense 22
+1 - Migennes/demande_30c8b504ff08aed0,montant_non_lisible,Dépense 23
+1 - Migennes/demande_30c8b504ff08aed0,montant_non_lisible,Dépense 24
 1 - Mios/demande_cb666ea44f90b332,remboursement_non_etabli,Dépense 1 : lien avec paiement public non attesté
 1 - Mios/demande_cb666ea44f90b332,remboursement_non_etabli,Dépense 2 : lien avec paiement public non attesté
 1 - Mios/demande_cb666ea44f90b332,remboursement_non_etabli,Dépense 3 : lien avec paiement public non attesté
 1 - Mios/demande_cb666ea44f90b332,remboursement_non_etabli,Dépense 4 : lien avec paiement public non attesté
-1 - Miribel 01249-01/demande_f33b71214bf19e1a,remboursement_non_etabli,Dépense 1 : lien avec paiement public non attesté
-1 - Miribel 01249-01/demande_f33b71214bf19e1a,remboursement_non_etabli,Dépense 2 : lien avec paiement public non attesté
-1 - Miribel 01249-01/demande_f33b71214bf19e1a,remboursement_non_etabli,Dépense 3 : lien avec paiement public non attesté
-1 - Miribel 01249-01/demande_f33b71214bf19e1a,remboursement_non_etabli,Dépense 4 : lien avec paiement public non attesté
 1 - Miribel 01249-01/demande_f33b71214bf19e1a,remboursement_non_etabli,Dépense 5 : lien avec paiement public non attesté
 1 - Mondeville 14437-01/demande_ac368801edc6f3ce,remboursement_non_etabli,Dépense 1 : lien avec paiement public non attesté
 1 - Mondeville 14437-01/demande_ac368801edc6f3ce,remboursement_non_etabli,Dépense 2 : lien avec paiement public non attesté
@@ -476,69 +492,64 @@
 1 - Mondeville 14437-01/demande_ac368801edc6f3ce,remboursement_non_etabli,Dépense 4 : lien avec paiement public non attesté
 1 - Mondeville 14437-01/demande_ac368801edc6f3ce,remboursement_non_etabli,Dépense 5 : lien avec paiement public non attesté
 1 - Mondeville 14437-01/demande_ac368801edc6f3ce,remboursement_non_etabli,Dépense 6 : lien avec paiement public non attesté
-1 - Montreuil-Juigné/demande_06f9f19272a786de,remboursement_non_etabli,Dépense 2 : lien avec paiement public non attesté
+1 - Mondeville 14437-01/demande_ac368801edc6f3ce,remboursement_non_etabli,Dépense 7 : lien avec paiement public non attesté
+1 - Mondeville 14437-01/demande_ac368801edc6f3ce,remboursement_non_etabli,Dépense 8 : lien avec paiement public non attesté
 1 - Montreuil-Juigné/demande_06f9f19272a786de,remboursement_non_etabli,Dépense 8 : lien avec paiement public non attesté
 1 - Montreuil-Juigné/demande_06f9f19272a786de,remboursement_non_etabli,Dépense 9 : lien avec paiement public non attesté
-1 - Montreuil-Juigné/demande_06f9f19272a786de,remboursement_non_etabli,Dépense 13 : lien avec paiement public non attesté
-1 - Montreuil-Juigné/demande_06f9f19272a786de,remboursement_non_etabli,Dépense 14 : lien avec paiement public non attesté
-1 - Moret-Loing-et-Orvanne/demande_0706ed7880ee2e8d,remboursement_non_etabli,Dépense 1 : lien avec paiement public non attesté
-1 - Moret-Loing-et-Orvanne/demande_0706ed7880ee2e8d,remboursement_non_etabli,Dépense 2 : lien avec paiement public non attesté
-1 - Moret-Loing-et-Orvanne/demande_0706ed7880ee2e8d,remboursement_non_etabli,Dépense 3 : lien avec paiement public non attesté
-1 - Moret-Loing-et-Orvanne/demande_0706ed7880ee2e8d,remboursement_non_etabli,Dépense 4 : lien avec paiement public non attesté
-1 - Moret-Loing-et-Orvanne/demande_0706ed7880ee2e8d,remboursement_non_etabli,Dépense 5 : lien avec paiement public non attesté
-1 - Moret-Loing-et-Orvanne/demande_0706ed7880ee2e8d,remboursement_non_etabli,Dépense 6 : lien avec paiement public non attesté
 1 - Moret-Loing-et-Orvanne/demande_0706ed7880ee2e8d,remboursement_non_etabli,Dépense 7 : lien avec paiement public non attesté
-1 - Moret-Loing-et-Orvanne/demande_0706ed7880ee2e8d,remboursement_non_etabli,Dépense 8 : lien avec paiement public non attesté
-1 - Moret-Loing-et-Orvanne/demande_0706ed7880ee2e8d,remboursement_non_etabli,Dépense 9 : lien avec paiement public non attesté
-1 - Moret-Loing-et-Orvanne/demande_0706ed7880ee2e8d,remboursement_non_etabli,Dépense 10 : lien avec paiement public non attesté
+1 - Murviel-lès-Béziers/demande_84a3126ebc007542,remboursement_non_etabli,Dépense 5 : lien avec paiement public non attesté
 1 - Narbonne/demande_d9d3915d208f35b8,remboursement_non_etabli,Dépense 1 : lien avec paiement public non attesté
 1 - Narbonne/demande_d9d3915d208f35b8,remboursement_non_etabli,Dépense 2 : lien avec paiement public non attesté
 1 - Narbonne/demande_d9d3915d208f35b8,remboursement_non_etabli,Dépense 3 : lien avec paiement public non attesté
+1 - Narbonne/demande_d9d3915d208f35b8,remboursement_non_etabli,Dépense 4 : lien avec paiement public non attesté
+1 - Narbonne/demande_d9d3915d208f35b8,remboursement_non_etabli,Dépense 5 : lien avec paiement public non attesté
+1 - Narbonne/demande_d9d3915d208f35b8,remboursement_non_etabli,Dépense 6 : lien avec paiement public non attesté
+1 - Narbonne/demande_d9d3915d208f35b8,remboursement_non_etabli,Dépense 7 : lien avec paiement public non attesté
+1 - Narbonne/demande_d9d3915d208f35b8,remboursement_non_etabli,Dépense 8 : lien avec paiement public non attesté
+1 - Narbonne/demande_d9d3915d208f35b8,remboursement_non_etabli,Dépense 25 : lien avec paiement public non attesté
+1 - Narbonne/demande_d9d3915d208f35b8,remboursement_non_etabli,Dépense 43 : lien avec paiement public non attesté
 1 - Nevers/demande_19f532ffe3d5a733,remboursement_non_etabli,Dépense 3 : lien avec paiement public non attesté
-1 - Nevers/demande_19f532ffe3d5a733,montant_non_lisible,Dépense 18
-1 - Nevers/demande_19f532ffe3d5a733,montant_non_lisible,Dépense 35
-1 - Obernai/demande_ad543aba5d931a25,remboursement_non_etabli,Dépense 1 : lien avec paiement public non attesté
-1 - Obernai/demande_ad543aba5d931a25,remboursement_non_etabli,Dépense 2 : lien avec paiement public non attesté
-1 - Obernai/demande_ad543aba5d931a25,montant_non_lisible,Dépense 4
-1 - Obernai/demande_ad543aba5d931a25,montant_non_lisible,Dépense 5
-1 - Obernai/demande_ad543aba5d931a25,montant_non_lisible,Dépense 6
-1 - Obernai/demande_ad543aba5d931a25,montant_non_lisible,Dépense 10
-1 - Obernai/demande_ad543aba5d931a25,montant_non_lisible,Dépense 11
-1 - Obernai/demande_ad543aba5d931a25,montant_non_lisible,Dépense 12
-1 - Obernai/demande_ad543aba5d931a25,montant_non_lisible,Dépense 13
-1 - Orcines/demande_19bbed1494769f15,remboursement_non_etabli,Dépense 4 : lien avec paiement public non attesté
+1 - Nevers/demande_19f532ffe3d5a733,remboursement_non_etabli,Dépense 48 : lien avec paiement public non attesté
+1 - Nevers/demande_19f532ffe3d5a733,avertissement_extraction,"[""Dépense 6 : mention_officielle=True, mais les sources PDF indiquent False.""]"
+1 - Noeux-les-Mines/demande_83a00e775d3f21d1,remboursement_non_etabli,Dépense 3 : lien avec paiement public non attesté
+1 - Noeux-les-Mines/demande_83a00e775d3f21d1,remboursement_non_etabli,Dépense 4 : lien avec paiement public non attesté
+1 - Noeux-les-Mines/demande_83a00e775d3f21d1,remboursement_non_etabli,Dépense 5 : lien avec paiement public non attesté
+1 - Noeux-les-Mines/demande_83a00e775d3f21d1,remboursement_non_etabli,Dépense 6 : lien avec paiement public non attesté
+1 - Noeux-les-Mines/demande_83a00e775d3f21d1,remboursement_non_etabli,Dépense 7 : lien avec paiement public non attesté
+1 - Noeux-les-Mines/demande_83a00e775d3f21d1,remboursement_non_etabli,Dépense 8 : lien avec paiement public non attesté
+1 - Noeux-les-Mines/demande_83a00e775d3f21d1,remboursement_non_etabli,Dépense 9 : lien avec paiement public non attesté
+1 - Obernai/demande_ad543aba5d931a25,remboursement_non_etabli,Dépense 4 : lien avec paiement public non attesté
+1 - Orcines/demande_19bbed1494769f15,remboursement_non_etabli,Dépense 11 : lien avec paiement public non attesté
 1 - Orcines/demande_19bbed1494769f15,remboursement_non_etabli,Dépense 12 : lien avec paiement public non attesté
-1 - Orly/demande_058d6c5ea0da0e27,montant_non_lisible,Dépense 6
-1 - Orvault/demande_15c1ec883fe77ba1,remboursement_non_etabli,Dépense 10 : lien avec paiement public non attesté
-1 - Orvault/demande_15c1ec883fe77ba1,montant_non_lisible,Dépense 12
-1 - Orvault/demande_15c1ec883fe77ba1,montant_non_lisible,Dépense 17
+1 - Orly/demande_058d6c5ea0da0e27,remboursement_non_etabli,Dépense 1 : lien avec paiement public non attesté
+1 - Orly/demande_058d6c5ea0da0e27,remboursement_non_etabli,Dépense 2 : lien avec paiement public non attesté
+1 - Orly/demande_058d6c5ea0da0e27,remboursement_non_etabli,Dépense 3 : lien avec paiement public non attesté
+1 - Orly/demande_058d6c5ea0da0e27,remboursement_non_etabli,Dépense 4 : lien avec paiement public non attesté
+1 - Orly/demande_058d6c5ea0da0e27,remboursement_non_etabli,Dépense 5 : lien avec paiement public non attesté
+1 - Orly/demande_058d6c5ea0da0e27,remboursement_non_etabli,Dépense 6 : lien avec paiement public non attesté
+1 - Orly/demande_058d6c5ea0da0e27,remboursement_non_etabli,Dépense 7 : lien avec paiement public non attesté
+1 - Orly/demande_058d6c5ea0da0e27,remboursement_non_etabli,Dépense 8 : lien avec paiement public non attesté
+1 - Orly/demande_058d6c5ea0da0e27,remboursement_non_etabli,Dépense 9 : lien avec paiement public non attesté
+1 - Orly/demande_058d6c5ea0da0e27,remboursement_non_etabli,Dépense 10 : lien avec paiement public non attesté
+1 - Orly/demande_058d6c5ea0da0e27,remboursement_non_etabli,Dépense 11 : lien avec paiement public non attesté
+1 - Orly/demande_058d6c5ea0da0e27,remboursement_non_etabli,Dépense 12 : lien avec paiement public non attesté
+1 - Orly/demande_058d6c5ea0da0e27,remboursement_non_etabli,Dépense 13 : lien avec paiement public non attesté
+1 - Orvault/demande_15c1ec883fe77ba1,remboursement_non_etabli,Dépense 5 : lien avec paiement public non attesté
+1 - Orvault/demande_15c1ec883fe77ba1,remboursement_non_etabli,Dépense 9 : lien avec paiement public non attesté
+1 - Orvault/demande_15c1ec883fe77ba1,remboursement_non_etabli,Dépense 12 : lien avec paiement public non attesté
 1 - Orvault/demande_15c1ec883fe77ba1,remboursement_non_etabli,Dépense 22 : lien avec paiement public non attesté
-1 - Orvault/demande_15c1ec883fe77ba1,remboursement_non_etabli,Dépense 23 : lien avec paiement public non attesté
-1 - Parempuyre/demande_850a5a4ed3209a6a,remboursement_non_etabli,Dépense 2 : lien avec paiement public non attesté
-1 - Parempuyre/demande_850a5a4ed3209a6a,remboursement_non_etabli,Dépense 3 : lien avec paiement public non attesté
-1 - Parempuyre/demande_850a5a4ed3209a6a,remboursement_non_etabli,Dépense 4 : lien avec paiement public non attesté
-1 - Parempuyre/demande_850a5a4ed3209a6a,remboursement_non_etabli,Dépense 5 : lien avec paiement public non attesté
-1 - Parempuyre/demande_850a5a4ed3209a6a,remboursement_non_etabli,Dépense 7 : lien avec paiement public non attesté
-1 - Parempuyre/demande_850a5a4ed3209a6a,montant_non_lisible,Dépense 8
-1 - Parempuyre/demande_850a5a4ed3209a6a,remboursement_non_etabli,Dépense 8 : lien avec paiement public non attesté
 1 - Parempuyre/demande_850a5a4ed3209a6a,remboursement_non_etabli,Dépense 9 : lien avec paiement public non attesté
 1 - Parempuyre/demande_850a5a4ed3209a6a,remboursement_non_etabli,Dépense 10 : lien avec paiement public non attesté
 1 - Parempuyre/demande_850a5a4ed3209a6a,remboursement_non_etabli,Dépense 11 : lien avec paiement public non attesté
 1 - Parempuyre/demande_850a5a4ed3209a6a,remboursement_non_etabli,Dépense 12 : lien avec paiement public non attesté
 1 - Parempuyre/demande_850a5a4ed3209a6a,remboursement_non_etabli,Dépense 13 : lien avec paiement public non attesté
-1 - Plabennec/demande_ec9437c5f5184026,remboursement_non_etabli,Dépense 14 : lien avec paiement public non attesté
-1 - Plabennec/demande_ec9437c5f5184026,remboursement_non_etabli,Dépense 15 : lien avec paiement public non attesté
-1 - Plabennec/demande_ec9437c5f5184026,remboursement_non_etabli,Dépense 16 : lien avec paiement public non attesté
-1 - Plabennec/demande_ec9437c5f5184026,remboursement_non_etabli,Dépense 17 : lien avec paiement public non attesté
-1 - Plabennec/demande_ec9437c5f5184026,montant_non_lisible,Dépense 19
-1 - Plabennec/demande_ec9437c5f5184026,montant_non_lisible,Dépense 20
+1 - Plabennec/demande_ec9437c5f5184026,montant_non_lisible,Dépense 10
 1 - Plaisir/demande_a237aded14b5ebfe,remboursement_non_etabli,Dépense 3 : lien avec paiement public non attesté
-1 - Pontault-Combault/demande_2205bf132df2b3d3,montant_non_lisible,Dépense 1
-1 - Pontault-Combault/demande_2205bf132df2b3d3,montant_non_lisible,Dépense 2
-1 - Pontault-Combault/demande_2205bf132df2b3d3,montant_non_lisible,Dépense 3
-1 - Pontault-Combault/demande_2205bf132df2b3d3,montant_non_lisible,Dépense 4
-1 - Pontault-Combault/demande_2205bf132df2b3d3,montant_non_lisible,Dépense 5
-1 - Pontault-Combault/demande_2205bf132df2b3d3,montant_non_lisible,Dépense 6
+1 - Plaisir/demande_a237aded14b5ebfe,remboursement_non_etabli,Dépense 6 : lien avec paiement public non attesté
+1 - Plaisir/demande_a237aded14b5ebfe,remboursement_non_etabli,Dépense 7 : lien avec paiement public non attesté
+1 - Pléboulle/demande_3199e40fc5437ae5,montant_non_lisible,Dépense 1
+1 - Pléboulle/demande_3199e40fc5437ae5,montant_non_lisible,Dépense 2
+1 - Pléboulle/demande_3199e40fc5437ae5,montant_non_lisible,Dépense 3
 1 - Pontivy/demande_05c9eeb8f9fbfdda,remboursement_non_etabli,Dépense 1 : lien avec paiement public non attesté
 1 - Pontivy/demande_05c9eeb8f9fbfdda,avertissement_extraction,"[""Dépense 2 : mention_officielle=True, mais les sources PDF indiquent False."", ""Dépense 3 : mention_officielle=True, mais les sources PDF indiquent False."", ""Dépense 4 : mention_officielle=True, mais les sources PDF indiquent False."", ""Dépense 5 : mention_officielle=True, mais les sources PDF indiquent False."", ""Dépense 6 : mention_officielle=True, mais les sources PDF indiquent False."", ""Dépense 7 : mention_officielle=True, mais les sources PDF indiquent False.""]"
 1 - Porto-Vecchio/demande_7508478b509e5929,montant_non_lisible,Dépense 1
@@ -564,12 +575,12 @@
 1 - Porto-Vecchio/demande_7508478b509e5929,montant_non_lisible,Dépense 21
 1 - Porto-Vecchio/demande_7508478b509e5929,montant_non_lisible,Dépense 22
 1 - Porto-Vecchio/demande_7508478b509e5929,montant_non_lisible,Dépense 23
-1 - Publier/demande_68572398a8628076,remboursement_non_etabli,Dépense 16 : lien avec paiement public non attesté
-1 - Publier/demande_68572398a8628076,remboursement_non_etabli,Dépense 17 : lien avec paiement public non attesté
 1 - Publier/demande_68572398a8628076,remboursement_non_etabli,Dépense 18 : lien avec paiement public non attesté
 1 - Publier/demande_68572398a8628076,remboursement_non_etabli,Dépense 19 : lien avec paiement public non attesté
 1 - Publier/demande_68572398a8628076,remboursement_non_etabli,Dépense 20 : lien avec paiement public non attesté
-1 - Riedisheim/demande_f25394317a83edce,remboursement_non_etabli,Dépense 1 : lien avec paiement public non attesté
+1 - Publier/demande_68572398a8628076,remboursement_non_etabli,Dépense 21 : lien avec paiement public non attesté
+1 - Publier/demande_68572398a8628076,remboursement_non_etabli,Dépense 22 : lien avec paiement public non attesté
+1 - Riedisheim/demande_f25394317a83edce,avertissement_extraction,"[""Dépense 1 : mention_officielle=True, mais les sources PDF indiquent False.""]"
 1 - Romilly-sur-Seine/demande_2d6b1d1e75a7b648,montant_non_lisible,Dépense 1
 1 - Romilly-sur-Seine/demande_2d6b1d1e75a7b648,montant_non_lisible,Dépense 2
 1 - Romilly-sur-Seine/demande_2d6b1d1e75a7b648,montant_non_lisible,Dépense 3
