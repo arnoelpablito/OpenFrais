@@ -76,23 +76,11 @@ a.coverage-card:hover { border-color: var(--coverage-color); background: #f0f3f8
 .team-role { display: block; font-size: 12px; color: var(--muted); margin-top: 2px; }
 .political-badge { display: inline-block; width: fit-content; max-width: 100%; padding: 4px 8px; font-size: 13px; font-weight: 500; line-height: 1.45; }
 .political-team > .political-badge { grid-column: 2; }
-.tabs { position: fixed; top: 250px; left: 28px; width: var(--sidebar); z-index: 15; display: flex !important; flex-direction: column !important; align-items: stretch; gap: 8px; background: #fff; border: 0 !important; }
-.tab { flex: 0 0 auto !important; padding: 4px 0 !important; text-align: left !important; font-family: "Archivo", Arial, sans-serif !important; font-size: 15px; background: transparent !important; color: var(--link) !important; border: 0 !important; text-decoration: underline; text-underline-offset: 3px; }
-.tab-selected { color: var(--ink) !important; font-weight: 500; text-decoration: none; }
-.tab-selected::before { content: "→ "; }
 .tab-panel { padding-top: 8px; }
 .table-summary { margin: 0 0 14px; font-size: 13px; }
 .table-toolbar h3 { flex: 1; margin: 0; }
 .table-year-filter { display: inline-flex; align-items: center; gap: 9px; font-size: 13px; }
 .table-year-picker { width: 185px; font-size: 13px; }
-.table-scroll { width: 100%; overflow-x: auto; margin: 14px 0; }
-.recap-table { width: 100%; min-width: 900px; border-collapse: collapse; font-size: 13px; }
-.recap-table th, .recap-table td { padding: 11px 12px; border-bottom: 1px solid #e4e6ea; vertical-align: top; white-space: normal; overflow-wrap: anywhere; text-align: left; }
-.recap-table thead th { min-width: 115px; background: #f5f5f5; font-weight: 500; }
-.recap-table tbody tr:nth-child(even) { background: #fafafa; }
-.recap-table .recap-amount { text-align: right; font-variant-numeric: tabular-nums; }
-.recap-table tfoot th, .recap-table tfoot td { border-top: 2px solid #b8bec8; font-weight: 600; }
-.recap-table td:last-child, .recap-table th:last-child { min-width: 200px; }
 .table-toolbar { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; margin-bottom: 15px; font-size: 14px; }
 .button, .button-secondary { display: inline-block; width: fit-content; padding: 3px 0; border: 0; border-radius: 0; background: transparent; color: var(--link); font-size: 14px; font-weight: 400; line-height: 1.5; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
 .button:hover, .button-secondary:hover { color: #111; background: transparent; }
@@ -134,20 +122,12 @@ a.coverage-card:hover { border-color: var(--coverage-color); background: #f0f3f8
 .fact dt { font-size: 12px; color: var(--muted); margin-bottom: 4px; }
 .fact dd { font-size: 15px; margin: 0; overflow-wrap: anywhere; white-space: pre-wrap; }
 .expense-facts { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-.metrics { display: flex; flex-wrap: wrap; gap: 20px 35px; margin: 20px 0 30px; }
-.metric-label, .metric-note { font-size: 13px; color: var(--muted); margin: 0; }
-.metric-value { font-size: 22px; font-weight: 500; }
-.mandate-role { color: var(--muted); font-size: 13px; }
 .request-card { padding: 0; margin-bottom: 20px; border: 0; }
 .request-card summary { padding: 10px 0; color: var(--link); font-size: 15px; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
 .request-body { padding: 12px 0; }
 .request-card summary > span:first-child { margin-right: 12px; }
-.badge, .document-pages { color: var(--muted); font-size: 12px; }
-.document-list { list-style: none; margin: 18px 0; padding: 0; }
-.document-row { display: flex; flex-wrap: wrap; align-items: baseline; gap: 12px; padding: 10px 0; font-size: 14px; }
 .document-name, .document-link { flex: 1 1 220px; overflow-wrap: anywhere; }
 .reference-list { padding-left: 20px; }
-.indicator-search { max-width: 520px; }
 .method-page { max-width: 900px; }
 .method-page h1 { margin-bottom: 32px; }
 .site-footer { width: calc(100% - var(--content-start) - 36px); max-width: 1280px; margin: 0 36px 0 var(--content-start); padding: 15px 0 26px; border: 0; color: var(--muted); font-size: 12px; }
@@ -164,11 +144,12 @@ a.coverage-card:hover { border-color: var(--coverage-color); background: #f0f3f8
     .page-shell { width: auto; margin: 0 18px; padding: 0 0 35px; }
     .hero h1 { font-size: 23px; }
     .political-teams { display: grid; gap: 20px; }
-    .tabs { position: static; width: auto; flex-direction: row !important; flex-wrap: wrap !important; gap: 12px 24px; margin-bottom: 20px; z-index: auto; }
-    .tab { min-width: 0 !important; }
-    .tab-selected::before { content: ""; }
     .table-toolbar { align-items: flex-start; flex-direction: column; gap: 10px; }
     .facts { grid-template-columns: 1fr; }
     #france-map { height: 440px !important; }
     .site-footer { width: auto; margin: 0 18px; }
 }
+
+.button.details-button { max-width: 100%; padding: 12px 18px; border: 1px solid var(--link); background: var(--link); color: #fff; font-weight: 500; text-decoration: none; text-align: left; white-space: normal; }
+.button.details-button:hover { background: #10399d; color: #fff; }
+.details-back { margin-bottom: 24px; }
