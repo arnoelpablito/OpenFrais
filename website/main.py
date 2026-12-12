@@ -525,19 +525,11 @@ def expenses(city_id):
     return df
 
 
-def filtered_expenses(city_id, years=None, categories=None, keyword="", mandates=None):
+def filtered_expenses(city_id, year="all"):
     df = expenses(city_id)
-    if years:
-        df = df[df["annee"].isin(years)]
-    if categories:
-        df = df[df["categorie"].isin(categories)]
-    if mandates:
-        df = df[df["periode_reference_code"].isin(mandates)]
-    if text(keyword, "") and not df.empty:
-        columns = ["categorie", "libelle", "fournisseur", "nom_officiel_api", "libelle_naf_api", "beneficiaire", "motif", "source_pdf", "maire_reference", "nuance_reference_label"]
-        combined = df[columns].fillna("").astype(str).agg(" ".join, axis=1)
-        df = df.loc[combined.str.contains(keyword.strip(), case=False, regex=False)]
-    return df
+    if year in (None, "", "all"): return df
+    if year == "undated": return df.loc[df["annee"].isna()]
+    return df.loc[df["annee"].eq(number(year)).fillna(False)]
 
 
 def supplier_catalog():
@@ -683,11 +675,10 @@ def expense_year_chart(df, city_id=None):
     return fig
 
 
-def expenses_recap(df, city_id, years=None, mandates=None):
+def expenses_recap(df, city_id):
     annual = yearly_coverage(requests_for_city(city_id), expenses(city_id))
     coverage = {r["year"]: r["label"] for r in annual}
-    all_years = sorted(set(df["annee"].dropna().astype(int)) | {r["year"] for r in annual if
-        (not years or r["year"] in years) and (not mandates or ("2020" if r["year"] < 2026 else "2026") in mandates)})
+    all_years = sorted(set(df["annee"].dropna().astype(int)) | set(coverage))
     categories = list(EXPENSE_CATEGORIES) + sorted(set(df["categorie"]) - set(EXPENSE_CATEGORIES))
     headers = [html.Th("Année", scope="col")]
     headers += [html.Th(category_meta(c)[0] + " (€)", scope="col", style={"borderTop": "3px solid " + category_meta(c)[1]}) for c in categories]
@@ -704,12 +695,12 @@ def expenses_recap(df, city_id, years=None, mandates=None):
         rows.append(html.Tr(cells))
     totals = [df.loc[df["categorie"].eq(c), "montant_affiche_eur"].sum(min_count=1) for c in categories]
     totals.append(df["montant_affiche_eur"].sum(min_count=1))
-    footer = [html.Th("Total de la sélection", scope="row")]
+    footer = [html.Th("Total documenté", scope="row")]
     footer += [html.Td(euros(v) if pd.notna(v) else "Non disponible", className="recap-amount") for v in totals]
-    footer += [html.Td(integer(df["montant_affiche_eur"].isna().sum())), html.Td("Selon les filtres actifs")]
+    footer += [html.Td(integer(df["montant_affiche_eur"].isna().sum())), html.Td("Toutes les années renseignées")]
     return section("Récapitulatif par année et catégorie", [
         html.Div(html.Table([html.Thead(html.Tr(headers)), html.Tbody(rows), html.Tfoot(html.Tr(footer))], className="recap-table"), className="table-scroll"),
-        html.P("Les montants suivent les filtres actifs. « Non disponible » ne signifie pas zéro. Les lignes sans date restent séparées. L'état de la réponse décrit les sources de l'année, pour leur périmètre déclaré.", className="section-note")])
+        html.P("Ce récapitulatif porte sur toutes les dépenses documentées. « Non disponible » ne signifie pas zéro. Les lignes sans date restent séparées. L'état de la réponse décrit les sources de l'année, pour leur périmètre déclaré.", className="section-note")])
 
 
 def safe_pdf(value):
@@ -958,13 +949,6 @@ def serve_layout():
                             style={"cursor": "pointer"}, **{"aria-controls": "panel-details", "aria-pressed": "false"})
                     ], id="tabs", className="tabs", **{"aria-label": "Rubriques de la commune"}),
                     html.Div([
-                            html.Div([html.Label("Période", className="field-label"), dcc.Dropdown(id="mandates", options=[{"label": v, "value": k} for k, v in REFERENCE_LABELS.items()], value=[], multi=True, placeholder="Toutes")]),
-                            html.Div([html.Label("Années", className="field-label"), dcc.Dropdown(id="years", options=[], value=[], multi=True, placeholder="Toutes")]),
-                            html.Div([html.Label("Catégories", className="field-label"), dcc.Dropdown(id="categories", options=[], value=[], multi=True, placeholder="Toutes")]),
-                            html.Div([html.Label("Recherche", className="field-label"), dcc.Input(id="keyword", value="", type="text", debounce=0.3, placeholder="Établissement, activité, dépense…", className="text-input")])
-                    ], className="filters"),
-                    html.Div(id="expense-summary", className="selection-summary"),
-                    html.Div([
                         section("Dépenses par année et catégorie", [
                             dcc.Loading(dcc.Graph(id="year-chart", figure=empty_figure().update_layout(height=430), responsive=True,
                                 style={"height": "430px", "minHeight": "430px", "width": "100%"}, config={"displayModeBar": False}), type="circle", color=COLOR),
@@ -972,7 +956,15 @@ def serve_layout():
                     ], id="panel-expenses", className="tab-panel"),
                     html.Div([
                         html.Div(id="expense-recap"),
-                        html.Div([html.H3("Toutes les dépenses de la sélection"), html.Button("Exporter · CSV", id="export-expenses", className="button", disabled=True)], className="table-toolbar"),
+                        html.Div([
+                            html.H3("Dépenses détaillées"),
+                            html.Div([html.Label("Année", htmlFor="table-year"),
+                                dcc.Dropdown(id="table-year", options=[{"label": "Toutes les années", "value": "all"}], value="all",
+                                    clearable=False, searchable=False, className="table-year-picker")
+                            ], id="table-year-filter", className="table-year-filter", hidden=True),
+                            html.Button("Exporter le tableau · CSV", id="export-expenses", className="button", disabled=True)
+                        ], className="table-toolbar"),
+                        html.Div(id="expense-summary", className="table-summary"),
                         dcc.Loading(grid(pd.DataFrame(), EXPENSE_COLUMNS, "expense-table", selectable=True), type="circle", color=COLOR),
                         html.P("Cliquez sur une dépense : son intitulé complet, ses références et ses sources s'affichent sous le tableau.", className="section-note"),
                         html.Div(id="expense-detail"),
@@ -1057,10 +1049,10 @@ def change_page(method_clicks, home_clicks, city_id):
 
 
 @app.callback(Output("city-summary", "children"), Output("city-content", "hidden"), Output("landing", "hidden"),
-    Output("years", "options"), Output("years", "value"), Output("categories", "options"), Output("categories", "value"),
-    Output("keyword", "value"), Output("city-error", "children"), Output("hero-copy", "hidden"), Input("active-city", "data"))
+    Output("table-year", "options"), Output("table-year", "value"), Output("table-year-filter", "hidden"),
+    Output("city-error", "children"), Output("hero-copy", "hidden"), Input("active-city", "data"))
 def update_city(city_id):
-    initial = [[], True, False, [], [], [], [], "", [], False]
+    initial = [[], True, False, [{"label": "Toutes les années", "value": "all"}], "all", True, [], False]
     if city_id is None: return initial
     try:
         cities = query("SELECT * FROM communes WHERE commune_id = ?", (city_id,))
@@ -1079,13 +1071,12 @@ def update_city(city_id):
             html.P(f"Le total comprend {undated} dépense(s) sans année identifiée.", className="section-note") if undated else None,
             election_summary(city), coverage_view(city, annual, demandes)
         ], className="city-summary")
-        all_years = set(df["annee"].dropna().astype(int)) | {r["year"] for r in annual}
-        years = [{"label": str(y), "value": y} for y in sorted(all_years, reverse=True)]
-        categories = [{"label": category_meta(c)[0], "value": c} for c in sorted(df["categorie"].unique())]
-        return [summary, False, True, years, [], categories, [], "", [], True]
+        years = [{"label": str(y), "value": y} for y in sorted(set(df["annee"].dropna().astype(int)), reverse=True)]
+        if df["annee"].isna().any(): years.append({"label": "Sans année renseignée", "value": "undated"})
+        return [summary, False, True, [{"label": "Toutes les années", "value": "all"}, *years], "all", len(years) < 2, [], True]
     except DATA_ERRORS:
         LOGGER.exception("Commune indisponible")
-        initial[8] = message("Les données de cette commune sont indisponibles.", "error")
+        initial[6] = message("Les données de cette commune sont indisponibles.", "error")
         return initial
 
 
@@ -1153,44 +1144,45 @@ def update_details(city_id):
         return message("Impossible de charger les détails.", "error"), True
 
 
-@app.callback(Output("mandates", "value"), Input("active-city", "data"))
-def reset_mandates(city_id):
-    return []
-
-
-def empty_expenses_message(city_id, years, categories, keyword, mandates):
-    if categories or text(keyword, ""):
-        return "Aucune ligne de dépense ne correspond aux filtres. Cela n'établit pas une absence de frais."
+def empty_expenses_message(city_id, year="all"):
     demandes = requests_for_city(city_id)
     annual = yearly_coverage(demandes, expenses(city_id))
-    selected = [r for r in annual if (not years or r["year"] in years) and
-        (not mandates or ("2020" if r["year"] < 2026 else "2026") in mandates)]
+    selected = [r for r in annual if year in (None, "", "all") or r["year"] == number(year)]
     absent_years = [r["year"] for r in selected if r["full_absence"]]
     if absent_years:
         label = "Aucune note de frais déclarée pour " + years_label(absent_years) + " dans le périmètre des réponses reçues."
-        if len(absent_years) < len(selected): label += " Les autres années de la sélection ne sont pas validées comme sans frais."
+        if len(absent_years) < len(selected): label += " Les autres années ne sont pas validées comme sans frais."
         return label
-    return "Aucun montant disponible pour cette sélection. Consultez la frise et les déclarations de la commune pour connaître l'état des réponses."
+    return "Aucun montant disponible pour cette période. Consultez la frise et les déclarations de la commune pour connaître l'état des réponses."
 
 
 @app.callback(Output("expense-table", "rowData"), Output("expense-table", "selectedRows"), Output("expense-summary", "children"),
-    Output("year-chart", "figure"), Output("export-expenses", "disabled"), Output("expense-recap", "children"), Output("year-chart-note", "children"),
-    Input("active-city", "data"), Input("years", "value"), Input("categories", "value"), Input("keyword", "value"), Input("mandates", "value"))
-def update_expenses(city_id, years, categories, keyword, mandates=None):
-    if city_id is None: return [], [], "", empty_figure().update_layout(height=430), True, [], ""
+    Output("export-expenses", "disabled"), Input("active-city", "data"), Input("table-year", "value"))
+def update_expenses(city_id, year="all"):
+    if city_id is None: return [], [], "", True
     try:
-        df = filtered_expenses(city_id, years, categories, keyword, mandates)
-        year_fig = expense_year_chart(df, city_id)
-        summary = f"{integer(len(df))} dépense(s) · {euros(df['montant_affiche_eur'].sum(min_count=1))} dans la sélection" if not df.empty else empty_expenses_message(city_id, years, categories, keyword, mandates)
+        df = filtered_expenses(city_id, year)
+        summary = f"{integer(len(df))} dépense(s) · {euros(df['montant_affiche_eur'].sum(min_count=1))} dans le tableau" if not df.empty else empty_expenses_message(city_id, year)
         displayed = df[["depense_id", "commune_id", "nuance_reference", *[field for field, _ in EXPENSE_COLUMNS]]]
+        return records(displayed), [], summary, df.empty
+    except DATA_ERRORS:
+        LOGGER.exception("Dépenses indisponibles")
+        return [], [], message("Impossible de charger les dépenses.", "error"), True
+
+
+@app.callback(Output("year-chart", "figure"), Output("expense-recap", "children"), Output("year-chart-note", "children"), Input("active-city", "data"))
+def update_overview(city_id):
+    if city_id is None: return empty_figure().update_layout(height=430), [], ""
+    try:
+        df = expenses(city_id)
         undated = df.loc[df["annee"].isna(), "montant_affiche_eur"]
         note = "Chaque couleur représente une catégorie de frais documentés ; les repas sont en jaune. Les catégories absentes ne sont pas assimilées à zéro dépense réelle."
         if undated.notna().any(): note += f" {euros(undated.sum(min_count=1))} sans année identifiée sont inclus dans le total et le récapitulatif, mais pas dans les barres annuelles."
         if df["montant_affiche_eur"].isna().any(): note += f" {integer(df['montant_affiche_eur'].isna().sum())} ligne(s) sans montant ne sont pas chiffrées dans le graphique."
-        return records(displayed), [], summary, year_fig, df.empty, expenses_recap(df, city_id, years, mandates), note
+        return expense_year_chart(df, city_id), expenses_recap(df, city_id), note
     except DATA_ERRORS:
         LOGGER.exception("Dépenses indisponibles")
-        return [], [], message("Impossible de charger les dépenses.", "error"), empty_figure().update_layout(height=430), True, [], ""
+        return empty_figure("Impossible de charger les dépenses.").update_layout(height=430), [], ""
 
 
 @app.callback(Output("expense-detail", "children"), Input("active-expense", "data"), Input("active-city", "data"))
@@ -1256,12 +1248,12 @@ def csv_download(df, prefix, city_id):
 
 @app.callback(
     Output("expenses-download", "data"), Input("export-expenses", "n_clicks"),
-    State("active-city", "data"), State("years", "value"), State("categories", "value"), State("keyword", "value"), State("mandates", "value"), prevent_initial_call=True
+    State("active-city", "data"), State("table-year", "value"), prevent_initial_call=True
 )
-def export_expenses(clicks, city_id, years, categories, keyword, mandates=None):
+def export_expenses(clicks, city_id, year="all"):
     if not clicks or city_id is None:
         raise PreventUpdate
-    return csv_download(filtered_expenses(city_id, years, categories, keyword, mandates), "depenses", city_id)
+    return csv_download(filtered_expenses(city_id, year), "depenses", city_id)
 
 
 @app.callback(Output("suppliers-download", "data"), Input("export-suppliers", "n_clicks"), State("active-city", "data"), prevent_initial_call=True)
