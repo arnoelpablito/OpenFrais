@@ -662,9 +662,12 @@ def serve_layout():
                 ], id="landing"),
                 html.Div(id="city-error"), html.Div(id="city-summary"),
                 html.Div([
-                    dcc.Tabs(id="tabs", value="expenses", className="tabs", children=[
-                        dcc.Tab(label="Dépenses", value="expenses", className="tab", selected_className="tab-selected"),
-                        dcc.Tab(label="Détails et sources", value="details", className="tab", selected_className="tab-selected")]),
+                    html.Nav([
+                        html.Button("Dépenses", id="show-expenses", n_clicks=0, type="button", className="tab tab-selected",
+                            style={"cursor": "pointer"}, **{"aria-controls": "panel-expenses", "aria-pressed": "true"}),
+                        html.Button("Détails et sources", id="show-details", n_clicks=0, type="button", className="tab",
+                            style={"cursor": "pointer"}, **{"aria-controls": "panel-details", "aria-pressed": "false"})
+                    ], id="tabs", className="tabs", **{"aria-label": "Rubriques de la commune"}),
                     html.Div([
                         html.Div([
                             html.Div([html.Label("Période", className="field-label"), dcc.Dropdown(id="mandates", options=[{"label": v, "value": k} for k, v in REFERENCE_LABELS.items()], value=[], multi=True, placeholder="Toutes")]),
@@ -688,6 +691,7 @@ def serve_layout():
             ], id="explore-page"),
             html.Div(methodology(), id="method-page", className="method-page", hidden=True),
             dcc.Download(id="expenses-download"), dcc.Download(id="suppliers-download"),
+            dcc.Store(id="active-tab", data="expenses"),
             dcc.Store(id="active-expense", data=None), dcc.Store(id="active-city", data=None)
         ], className="page-shell"),
         html.Footer(html.P("OpenFrais · Données publiques issues des demandes MaDada."), className="site-footer")
@@ -779,25 +783,36 @@ def update_city(city_id):
         return initial
 
 
-@app.callback(Output("panel-expenses", "hidden"), Output("panel-details", "hidden"), Input("tabs", "value"))
+@app.callback(Output("panel-expenses", "hidden"), Output("panel-details", "hidden"),
+    Output("show-expenses", "className"), Output("show-details", "className"),
+    Output("show-expenses", "aria-pressed"), Output("show-details", "aria-pressed"), Input("active-tab", "data"))
 def change_tab(active):
-    return active != "expenses", active != "details"
+    if active not in ("expenses", "details"): raise PreventUpdate
+    details = active == "details"
+    expense_class = "tab" if details else "tab tab-selected"
+    detail_class = "tab tab-selected" if details else "tab"
+    return details, not details, expense_class, detail_class, "false" if details else "true", "true" if details else "false"
 
 
-@app.callback(Output("tabs", "value"), Output("active-expense", "data"),
-    Input("expense-table", "cellClicked"), Input("return-home", "n_clicks"), Input("active-city", "data"), prevent_initial_call=True)
-def open_expense_details(clicked, home_clicks, city_id):
+@app.callback(Output("active-tab", "data"), Output("active-expense", "data"),
+    Input("expense-table", "cellClicked"), Input("return-home", "n_clicks"), Input("active-city", "data"),
+    Input("show-expenses", "n_clicks"), Input("show-details", "n_clicks"), prevent_initial_call=True)
+def open_expense_details(clicked, home_clicks, city_id, expenses_clicks, details_clicks):
+    """Seuls les clics explicites changent d'onglet ; les graphiques ne participent pas à la navigation."""
     triggers = ctx.triggered_prop_ids
-    if "return-home.n_clicks" in triggers: return "expenses", None
+    if "return-home.n_clicks" in triggers and home_clicks: return "expenses", None
     if "active-city.data" in triggers: return no_update, None
-    if "expense-table.cellClicked" not in triggers or not clicked or city_id is None: raise PreventUpdate
+    if city_id is None: raise PreventUpdate
+    if "show-expenses.n_clicks" in triggers and expenses_clicks: return "expenses", no_update
+    if "show-details.n_clicks" in triggers and details_clicks: return "details", no_update
+    if "expense-table.cellClicked" not in triggers or not clicked: raise PreventUpdate
     expense_id = text(clicked.get("rowId"), "")
     rows = query("SELECT depense_id FROM depenses WHERE depense_id = ? AND commune_id = ?", (expense_id, city_id))
     if not rows.empty: return "details", {"commune_id": str(city_id), "depense_id": expense_id}
     raise PreventUpdate
 
 
-@app.callback(Output("details-content", "children"), Output("export-suppliers", "disabled"), Input("active-city", "data"), Input("tabs", "value"))
+@app.callback(Output("details-content", "children"), Output("export-suppliers", "disabled"), Input("active-city", "data"), Input("active-tab", "data"))
 def update_details(city_id, tab):
     if city_id is None or tab != "details": return [], True
     try:
