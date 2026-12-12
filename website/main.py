@@ -7,14 +7,17 @@ Depuis la racine du dépôt OpenFrais :
 Render : conserver la racine du dépôt comme répertoire de travail.
     gunicorn website.main:server --bind 0.0.0.0:$PORT
 
-La base est lue sans modification. La carte utilise les centres de communes de geo.api.gouv.fr.
+La base et data/final/statuts_demandes.csv (facultatif) sont lus sans modification.
+La carte utilise les centres de communes de geo.api.gouv.fr.
 Les chemins sont fixes et relatifs à la racine du dépôt.
 """
 
 from contextlib import closing
+from datetime import date, datetime
 from functools import lru_cache
-from urllib.parse import quote, urlparse
+from urllib.parse import quote, urlencode, urlparse
 from urllib.request import urlopen
+from zoneinfo import ZoneInfo
 import json
 import logging
 import os
@@ -25,11 +28,12 @@ import time
 import dash_ag_grid as dag
 import pandas as pd
 import plotly.graph_objects as go
-from dash import Dash, Input, Output, State, ctx, dcc, html, no_update
+from dash import Dash, Input, Output, State, ctx, dcc, html
 from dash.exceptions import PreventUpdate
-from flask import abort, jsonify, request, send_file
+from flask import abort, jsonify, redirect, request, send_file
 
 DB_FILE = "data/final/openfrais.db"
+STATUS_FILE = "data/final/statuts_demandes.csv"
 DEMANDES_DIR = "data/madada/demandes"
 GITHUB_URL = "https://github.com/arnoelpablito/OpenFrais"
 LOGGER = logging.getLogger(__name__)
@@ -38,6 +42,13 @@ FONT = "Archivo, Arial, sans-serif"
 REFERENCE_LABELS = {"2020": "2020–2025", "2026": "Depuis 2026", "avant2020": "Avant 2020",
                     "mixte": "Période mixte", "indetermine": "Date inconnue"}
 DATA_ERRORS = (OSError, sqlite3.Error, pd.errors.DatabaseError)
+COVERAGE_START = 2020
+REQUEST_POPULATION_MIN = 20_000
+ABSENCE_STATUS = "absence_explicitement_indiquee"
+EXPENSE_CATEGORIES = {
+    "repas": ("Repas", "#e9bf29"), "transport": ("Transport", "#3e7dba"),
+    "hebergement": ("Hébergement", "#9470b4"), "autre": ("Autres frais", "#87929c")
+}
 EXPENSE_COLUMNS = [
     ("date_ou_periode", "Date"), ("libelle_affiche", "Dépense"), ("montant_affiche_eur", "Montant (€)"),
     ("fournisseur_affiche", "Établissement"), ("type_etablissement", "Type d'établissement"),
@@ -114,7 +125,7 @@ def integer(value, default="—"):
 
 def euros(value):
     value = number(value)
-    return f"{float(value):,.2f} €".replace(",", " ").replace(".", ",") if pd.notna(value) else "—"
+    return f"{float(value):,.2f} €".replace(",", " ").replace(".", ",") if pd.notna(value) else "Montant non disponible"
 
 
 def percentage(value):
@@ -146,6 +157,169 @@ def period_label(df):
     if not years: return "Années non renseignées"
     span = str(years[0]) if len(years) == 1 else f"{years[0]}–{years[-1]}"
     return f"sur {len(years)} année{'s' if len(years) > 1 else ''} renseignée{'s' if len(years) > 1 else ''} · {span}"
+
+
+def today_paris():
+    return datetime.now(ZoneInfo("Europe/Paris")).date()
+
+
+def period_intervals(value):
+    """Lit uniquement les intervalles datés ; ne transforme pas les trous en couverture."""
+    if isinstance(value, str):
+        try: value = json.loads(value)
+        except ValueError: return []
+    items = value if isinstance(value, list) else [value]
+    result = []
+    for item in items:
+        if not isinstance(item, dict): continue
+        start, end = text(item.get("debut"), ""), text(item.get("fin"), "")
+        if not all(re.fullmatch(r"\d{4}-\d{2}-\d{2}", v) for v in (start, end)): continue
+        try: start, end = date.fromisoformat(start), date.fromisoformat(end)
+        except ValueError: continue
+        if start <= end: result.append((start, end))
+    return result
+
+
+def merge_intervals(intervals):
+    merged = []
+    for start, end in sorted(intervals):
+        if merged and (start - merged[-1][1]).days <= 1:
+            merged[-1] = (merged[-1][0], max(end, merged[-1][1]))
+        else: merged.append((start, end))
+    return merged
+
+
+def clip_intervals(intervals, start, end):
+    return merge_intervals([(max(a, start), min(b, end)) for a, b in intervals if a <= end and b >= start])
+
+
+def intervals_label(intervals):
+    return "; ".join(f"{a:%d/%m/%Y} – {b:%d/%m/%Y}" for a, b in intervals) or "Dates non précisées"
+
+
+def financial_requests(demandes):
+    result = []
+    for row in demandes.to_dict("records"):
+        subject = " ".join(text(row.get(k), "") for k in ("titre", "objet_demande"))
+        if row.get("statut") not in (ABSENCE_STATUS, "depenses_documentees") and not re.search(r"\b(frais|d[ée]penses|remboursements?|justificatifs?)\b", subject, re.I): continue
+        result.append({**row, "requested": period_intervals(row.get("periode_demandee")),
+            "received": period_intervals(row.get("periodes_recues"))})
+    return result
+
+
+def yearly_coverage(demandes, df, today=None):
+    """Sépare l'état de la demande, les pièces datées et les déclarations d'absence."""
+    today = today or today_paris()
+    requests = financial_requests(demandes)
+    result = []
+    for year in range(COVERAGE_START, today.year + 1):
+        start, end = date(year, 1, 1), date(year, 12, 31)
+        elapsed_end = min(end, today)
+        rows = df.loc[pd.to_numeric(df["annee"], errors="coerce").eq(year)]
+        expense_requests = set(rows["demande_id"]) if "demande_id" in rows else set()
+        related = [r for r in requests if clip_intervals(r["requested"] + r["received"], start, elapsed_end) or r.get("demande_id") in expense_requests]
+        uncertain = [r for r in requests if not r["requested"] and not r["received"] and r not in related]
+        absences = [r for r in related if r.get("statut") == ABSENCE_STATUS and
+            (not r["received"] or clip_intervals(r["received"], start, elapsed_end))]
+        documents = [r for r in related if r.get("statut") == "depenses_documentees" and
+            (clip_intervals(r["received"], start, elapsed_end) or r.get("demande_id") in expense_requests)]
+        received = clip_intervals([p for r in absences + documents for p in r["received"]], start, elapsed_end)
+        full = lambda r: end <= today and clip_intervals(r["received"], start, end) == [(start, end)]
+        full_absence = any(full(r) for r in absences)
+        full_documents = any(full(r) for r in documents)
+        if absences and (documents or not rows.empty):
+            state, label, detail = "review", "Réponses à rapprocher", "Des pièces et une déclaration d'absence coexistent ; leurs périmètres peuvent différer."
+        elif full_absence:
+            state, label, detail = "absence", "Aboutie · absence déclarée", "La commune déclare n'avoir aucune note de frais dans le périmètre de la réponse pour cette année."
+        elif absences:
+            state = "partial" if received else "uncertain"
+            label = "Absence déclarée · partielle" if received else "Absence déclarée · dates à préciser"
+            detail = "La déclaration ne couvre pas une année entière datée. Les autres périodes restent inconnues."
+        elif full_documents:
+            state, label, detail = "received", "Réponse couvrant l'année", "Des pièces couvrent cette année dans le périmètre renseigné ; leur exhaustivité n'est pas certifiée."
+        elif documents or not rows.empty:
+            state, label, detail = "partial", "Documents reçus · partiels", "Des dépenses sont documentées, sans couverture établie de l'année entière."
+        elif related:
+            state = "pending"
+            to_analyze = any(r.get("statut_suivi") == "a_analyser" or r.get("categorie_madada") in ("aboutie", "partiellement_aboutie") for r in related)
+            label = "Réponse à analyser" if to_analyze else "Sans résultat exploitable"
+            detail = "Une réponse est signalée dans le suivi MaDada ; sa couverture annuelle n'est pas encore vérifiée." if to_analyze else "Une demande est recensée pour cette période ; aucun résultat exploitable n'est enregistré."
+        elif uncertain:
+            state, label, detail = "uncertain", "Période à préciser", "Une demande existe, mais ses dates ne permettent pas de la rattacher à cette année."
+        else:
+            state, label, detail = "missing", "Aucune demande recensée", "Aucune demande concernant cette année n'est recensée dans les données disponibles."
+        sources = related or uncertain
+        source_url = next((r["url_demande"] for r in sources if valid_madada_request(r.get("url_demande"))), None)
+        total = pd.to_numeric(rows["montant_affiche_eur"], errors="coerce").sum(min_count=1)
+        result.append({"year": year, "state": state, "label": label, "detail": detail, "received": received,
+            "full_absence": state == "absence", "source_url": source_url, "sources": sources,
+            "total": total, "current": year == today.year})
+    return result
+
+
+def years_label(years):
+    groups = []
+    for year in sorted(set(years)):
+        if groups and year == groups[-1][-1] + 1: groups[-1].append(year)
+        else: groups.append([year])
+    return ", ".join(str(g[0]) if len(g) == 1 else f"{g[0]}–{g[-1]}" for g in groups)
+
+
+def amount_headline(df, annual, demandes):
+    total = df["montant_affiche_eur"].sum(min_count=1)
+    if pd.notna(total): return euros(total), "de frais documentés", None
+    absent_years = [r["year"] for r in annual if r["full_absence"]]
+    if df.empty and absent_years:
+        return "Aucune note de frais déclarée", "", f"Demande aboutie pour {years_label(absent_years)} : la commune déclare n'avoir aucune note de frais dans le périmètre de la réponse. Les autres années restent à examiner."
+    if df.empty and any(r.get("statut") == ABSENCE_STATUS for r in financial_requests(demandes)):
+        return "Absence de notes de frais déclarée", "", "La déclaration porte sur le périmètre décrit dans la réponse. Sa couverture annuelle complète n'est pas établie ; voir les périodes ci-dessous."
+    return "Montant non disponible", "", "Les données disponibles ne permettent pas de chiffrer les frais. Cela ne permet pas de conclure à une absence de dépenses."
+
+
+def coverage_view(city, annual, demandes):
+    population = number(city.get("population"))
+    actionable = pd.notna(population) and population >= REQUEST_POPULATION_MIN
+    cards = []
+    for item in annual:
+        year, state = item["year"], item["state"]
+        length = (date(year + 1, 1, 1) - date(year, 1, 1)).days
+        segments = [html.Span(style={"left": f"{100 * (a - date(year, 1, 1)).days / length:.3f}%",
+            "width": f"{100 * ((b - a).days + 1) / length:.3f}%"}) for a, b in item["received"]]
+        content = [html.Span(str(year) + (" · en cours" if item["current"] else ""), className="coverage-year"),
+            html.Span(item["label"], className="coverage-label"),
+            html.Div(segments, className="coverage-track", **{"aria-hidden": "true"}),
+            html.Span(euros(item["total"]) + " documentés" if pd.notna(item["total"]) else
+                "Aucune note déclarée" if item["full_absence"] else "Montant non disponible", className="coverage-amount")]
+        title = item["detail"] + " Périodes de réponse datées : " + intervals_label(item["received"])
+        props = {"className": "coverage-card coverage-" + state, "title": title}
+        if actionable and state not in ("absence", "received"):
+            label = "Consulter / poursuivre ↗" if item["source_url"] else "Préparer une demande ↗"
+            content.append(html.Span(label, className="coverage-action"))
+            href = "/madada/" + quote(str(city["commune_id"]), safe="") + "/" + str(year)
+            card = html.A(content, href=href, target="_blank", rel="noopener noreferrer",
+                **props, **{"aria-label": f"{year} : {item['label']}. {label} sur MaDada pour {text(city.get('nom'))}."})
+        else: card = html.Div(content, **props)
+        cards.append(html.Li(card))
+    notes = []
+    for row in financial_requests(demandes):
+        content = [html.Strong(text(row.get("titre"), "Demande de notes de frais")),
+            html.P("Période demandée : " + intervals_label(row["requested"])),
+            html.P("Périodes de réponse datées : " + intervals_label(row["received"])),
+            html.P(text(row.get("couverture_pdf"), "Le périmètre de la réponse n'est pas précisé."))]
+        if text(row.get("statut_madada"), ""): content.append(html.P("Suivi MaDada enregistré : " + text(row["statut_madada"])))
+        if valid_madada_request(row.get("url_demande")): content.append(external_link("Lire la réponse sur MaDada ↗", row["url_demande"]))
+        notes.append(html.Li(content))
+    action_note = "Cliquez sur une année à compléter pour consulter la demande existante ou en préparer une sur MaDada."
+    if not actionable:
+        action_note = "Les liens pour poursuivre ou créer une demande sont proposés uniquement à partir de 20 000 habitants."
+        if pd.isna(population): action_note += " La population de cette commune n'est pas renseignée."
+    return section("Les réponses, année par année", [
+        html.P("Depuis 2020 · une absence de montant reste une information inconnue, sauf déclaration explicite de la commune.", className="section-note"),
+        html.Ul(cards, className="coverage-grid"),
+        html.P("La bande colorée représente uniquement les périodes datées des réponses. Une réponse partielle ne valide pas toute l'année. « Aucune demande recensée » décrit la base consultée, sans certifier l'absence de toute demande sur MaDada.", className="section-note"),
+        html.P(action_note, className="section-note"),
+        html.Details([html.Summary("Lire les périodes et les déclarations utilisées"), html.Ul(notes, className="coverage-sources")], className="request-card") if notes else None
+    ])
 
 def mayor_for_city(city):
     code = text(city.get("code_insee"), "")
@@ -233,6 +407,26 @@ def valid_madada(value):
         return False
 
 
+def valid_madada_request(value):
+    return valid_madada(value) and bool(re.fullmatch(r"/request/[A-Za-z0-9_-]+/?", urlparse(value).path))
+
+
+@lru_cache(maxsize=256)
+def madada_authority(request_url, day):
+    """Résout le destinataire au clic, sans inventer un identifiant à partir du nom de ville."""
+    if not valid_madada_request(request_url): return None
+    parsed = urlparse(request_url)
+    url = "https://madada.fr" + parsed.path.rstrip("/") + ".json"
+    try:
+        with urlopen(url, timeout=5) as response:
+            data = json.loads(response.read(1_000_000))
+        slug = (data.get("public_body") or {}).get("url_name") if isinstance(data, dict) else None
+        return slug if isinstance(slug, str) and re.fullmatch(r"[A-Za-z0-9_-]+", slug) else None
+    except (OSError, ValueError, TypeError, AttributeError):
+        LOGGER.warning("Destinataire MaDada indisponible pour la préparation d'une demande")
+        return None
+
+
 def external_link(label, url, class_name="button button-secondary"):
     return html.A(label, href=url, target="_blank", rel="noopener noreferrer", className=class_name)
 
@@ -247,6 +441,52 @@ def read_sql(sql, params, version):
 def query(sql, params=()):
     stat = os.stat(DB_FILE)
     return read_sql(sql, tuple(params), (DB_FILE, stat.st_mtime_ns, stat.st_size)).copy()
+
+
+@lru_cache(maxsize=4)
+def read_status_csv(version):
+    columns = {"request_url", "request_slug", "titre", "organisation", "statut_site", "statut_madada", "categorie_madada", "dossier_commune"}
+    return pd.read_csv(STATUS_FILE, dtype=str, usecols=lambda c: c in columns, encoding="utf-8-sig").fillna("")
+
+
+def requests_for_city(city_id):
+    """Rattache le suivi par dossier ou autorité reliée à une URL connue, jamais par nom de ville seul."""
+    demandes = query("SELECT * FROM demandes WHERE commune_id = ? ORDER BY demande_id", (city_id,))
+    dossiers = {text(v, "") for v in demandes.get("dossier_commune", [])} - {""}
+    if not dossiers: return demandes
+    try:
+        stat = os.stat(STATUS_FILE)
+        suivi = read_status_csv((STATUS_FILE, stat.st_mtime_ns, stat.st_size))
+    except FileNotFoundError: return demandes
+    except (OSError, ValueError, pd.errors.ParserError):
+        LOGGER.warning("Fichier de suivi des demandes indisponible")
+        return demandes
+    if not {"request_url", "dossier_commune", "titre"} <= set(suivi.columns): return demandes
+    known_urls = {text(v, "").rstrip("/") for v in demandes["url_demande"]} - {""}
+    anchors = suivi.loc[suivi["request_url"].str.rstrip("/").isin(known_urls)]
+    dossiers.update(v for v in anchors["dossier_commune"] if v)
+    matches = suivi["dossier_commune"].isin(dossiers)
+    if "organisation" in suivi:
+        authorities = {v for v in anchors["organisation"] if v}
+        matches |= suivi["organisation"].isin(authorities)
+    suivi = suivi.loc[matches].copy()
+    suivi["request_url"] = suivi["request_url"].str.rstrip("/")
+    suivi = suivi.loc[suivi["request_url"].map(valid_madada_request)].drop_duplicates("request_url")
+    if suivi.empty: return demandes
+    by_url = {r["request_url"]: r for r in suivi.to_dict("records")}
+    rows, known = [], set()
+    for row in demandes.to_dict("records"):
+        url = text(row.get("url_demande"), "").rstrip("/")
+        known.add(url)
+        extra = by_url.get(url, {})
+        rows.append({**row, "statut_suivi": extra.get("statut_site"), "statut_madada": extra.get("statut_madada"), "categorie_madada": extra.get("categorie_madada")})
+    for url, row in by_url.items():
+        if url in known: continue
+        rows.append({"demande_id": "suivi/" + urlparse(url).path.rsplit("/", 1)[-1], "commune_id": str(city_id),
+            "dossier_commune": row["dossier_commune"], "url_demande": url, "titre": row["titre"],
+            "statut": "indetermine", "statut_suivi": row.get("statut_site"), "statut_madada": row.get("statut_madada"),
+            "categorie_madada": row.get("categorie_madada"), "periode_demandee": None, "periodes_recues": "[]"})
+    return pd.DataFrame(rows)
 
 
 def expenses(city_id):
@@ -336,8 +576,9 @@ def column_definitions(columns):
     definitions = []
     for field, label in columns:
         col = {"field": field, "headerName": label, "tooltipField": field}
-        if field in ("montant_eur", "montant_commune_eur", "montant_affiche_eur", "montant_documente_eur", "valeur", "pourcentage_voix", "voix", "sieges_cm", "nb_depenses"):
-            col.update({"type": "numericColumn", "minWidth": 190, "valueFormatter": {"function": "params.value == null ? '—' : Number(params.value).toLocaleString('fr-FR', {maximumFractionDigits: 2})"}})
+        if field.startswith("montant_") or field in ("valeur", "pourcentage_voix", "voix", "sieges_cm", "nb_depenses"):
+            missing = "Montant non disponible" if field.startswith("montant_") else "Non renseigné"
+            col.update({"type": "numericColumn", "minWidth": 190, "valueFormatter": {"function": "params.value == null ? " + json.dumps(missing, ensure_ascii=False) + " : Number(params.value).toLocaleString('fr-FR', {maximumFractionDigits: 2})"}})
         if field in ("libelle", "motif", "source_pdf", "nom_extrait", "nom_affiche", "libelle_naf_api", "equipe_reference", "libelle_affiche", "type_etablissement", "maire_reference"):
             col["minWidth"] = 240
         if field == "nuance_reference_label":
@@ -356,6 +597,7 @@ def grid(df, columns, grid_id=None, selectable=False):
         "theme": {"function": "themeQuartz.withParams({fontFamily:'Archivo, Arial, sans-serif',fontSize:14,backgroundColor:'#ffffff',foregroundColor:'#202020',accentColor:'#164acb',headerBackgroundColor:'#f5f5f5',headerTextColor:'#202020',borderColor:'transparent',wrapperBorderRadius:0,rowHeight:48,headerHeight:54})"},
         "pagination": True, "paginationPageSize": 20,
         "paginationPageSizeSelector": [20, 50, 100], "animateRows": False,
+        "domLayout": "autoHeight", "enableCellTextSelection": True, "ensureDomOrder": True,
         "localeText": {"noRowsToShow": "Aucune ligne à afficher", "page": "Page", "to": "à", "of": "sur", "pageSizeSelectorLabel": "Lignes par page :"}
     }
     props = {"id": grid_id} if grid_id else {}
@@ -364,8 +606,9 @@ def grid(df, columns, grid_id=None, selectable=False):
         props.update({"selectedRows": [], "getRowId": "params.data.depense_id"})
     return dag.AgGrid(
         rowData=records(df), columnDefs=column_definitions(columns),
-        defaultColDef={"sortable": True, "resizable": True, "filter": False, "minWidth": 145, "flex": 1},
-        dashGridOptions=options, className="data-grid", style={"height": 475, "width": "100%"}, **props
+        defaultColDef={"sortable": True, "resizable": True, "filter": False, "minWidth": 145, "flex": 1,
+            "wrapText": True, "autoHeight": True, "wrapHeaderText": True, "autoHeaderHeight": True},
+        dashGridOptions=options, className="data-grid", style={"height": None, "width": "100%"}, **props
     )
 
 
@@ -382,10 +625,13 @@ def fact(label, value):
 
 
 def section(title, content, subtitle=None):
-    return html.Section([html.H3(title), html.P(subtitle, className="section-note") if subtitle else None, content], className="section-card")
+    children = [html.H3(title)]
+    if subtitle: children.append(html.P(subtitle, className="section-note"))
+    children.extend(content if isinstance(content, (list, tuple)) else [content])
+    return html.Section(children, className="section-card")
 
 
-def empty_figure(label="Aucun montant renseigné pour cette sélection."):
+def empty_figure(label="Aucun montant disponible pour cette sélection."):
     fig = go.Figure()
     fig.add_annotation(text=label, x=0.5, y=0.5, xref="paper", yref="paper", showarrow=False, font={"color": "#656158", "size": 13})
     fig.update_xaxes(visible=False)
@@ -403,25 +649,67 @@ def chart_style(fig):
     return fig
 
 
-def expense_charts(df):
-    data = df.dropna(subset=["montant_affiche_eur"])
+def category_meta(value):
+    category = text(value, "Non classée")
+    fallback = ["#46968c", "#b36a62", "#6574a1", "#9e7c39"]
+    return EXPENSE_CATEGORIES.get(category, (category, fallback[sum(map(ord, category)) % len(fallback)]))
+
+
+def expense_year_chart(df, city_id=None):
+    data = df.dropna(subset=["montant_affiche_eur", "annee"])
     if data.empty:
-        return empty_figure(), empty_figure()
-    categories = data.groupby("categorie")["montant_affiche_eur"].sum().sort_values().tail(12)
-    category_fig = go.Figure(go.Bar(x=categories.values, y=categories.index, orientation="h", marker_color=COLOR,
-        hovertemplate="%{y}<br>%{x:,.2f} €<extra></extra>"))
-    category_fig.update_xaxes(title="Montants documentés (€)")
-    category_fig.update_yaxes(automargin=True)
-    annual = data.dropna(subset=["annee"]).groupby("annee")["montant_affiche_eur"].sum().sort_index()
-    if annual.empty:
-        year_fig = empty_figure("Dates insuffisamment renseignées.")
-    else:
-        year_fig = go.Figure(go.Bar(x=annual.index.astype(str), y=annual.values, marker_color=COLOR,
-            hovertemplate="%{x}<br>%{y:,.2f} €<extra></extra>"))
-        year_fig.update_xaxes(type="category", title="Année")
-        year_fig.update_yaxes(title="Montants documentés (€)")
-        chart_style(year_fig)
-    return chart_style(category_fig), year_fig
+        label = "Dates insuffisamment renseignées pour le graphique annuel." if df["montant_affiche_eur"].notna().any() else "Aucun montant disponible.<br>Consultez le suivi annuel des réponses."
+        return empty_figure(label).update_layout(height=430, uirevision=str(city_id))
+    years = sorted(data["annee"].astype(int).unique())
+    totals = data.groupby("annee")["montant_affiche_eur"].sum()
+    negative = data.groupby("annee")["montant_affiche_eur"].min().lt(0)
+    categories = [c for c in EXPENSE_CATEGORIES if c in set(data["categorie"])]
+    categories += sorted(set(data["categorie"]) - set(categories))
+    fig = go.Figure()
+    for category in categories:
+        label, color = category_meta(category)
+        amounts = data.loc[data["categorie"].eq(category)].groupby("annee")["montant_affiche_eur"].sum().reindex(years)
+        custom = [[euros(totals.loc[y]), f"{100 * value / totals.loc[y]:.1f}".replace(".", ",") + " % du total documenté"
+            if pd.notna(value) and totals.loc[y] > 0 and not negative.loc[y] else "Part non calculée"] for y, value in amounts.items()]
+        fig.add_trace(go.Bar(x=[str(y) for y in years], y=amounts, name=label, legendgroup=category,
+            marker={"color": color, "line": {"color": "#ffffff", "width": 1}}, customdata=custom,
+            hovertemplate="<b>%{x} · " + label + "</b><br>%{y:,.2f} € documentés<br>%{customdata[1]}<br>Total annuel documenté : %{customdata[0]}<extra></extra>"))
+    chart_style(fig)
+    fig.update_layout(barmode="relative", height=430, hovermode="closest", bargap=0.25, uirevision=str(city_id),
+        meta={"commune_id": str(city_id)}, legend={"orientation": "h", "x": 0, "y": 1.12, "xanchor": "left", "yanchor": "bottom"},
+        margin={"l": 65, "r": 20, "t": 75, "b": 55})
+    fig.update_xaxes(type="category", title="Année", categoryorder="array", categoryarray=[str(y) for y in years])
+    fig.update_yaxes(title="Montants documentés (€)", rangemode="tozero")
+    return fig
+
+
+def expenses_recap(df, city_id, years=None, mandates=None):
+    annual = yearly_coverage(requests_for_city(city_id), expenses(city_id))
+    coverage = {r["year"]: r["label"] for r in annual}
+    all_years = sorted(set(df["annee"].dropna().astype(int)) | {r["year"] for r in annual if
+        (not years or r["year"] in years) and (not mandates or ("2020" if r["year"] < 2026 else "2026") in mandates)})
+    categories = list(EXPENSE_CATEGORIES) + sorted(set(df["categorie"]) - set(EXPENSE_CATEGORIES))
+    headers = [html.Th("Année", scope="col")]
+    headers += [html.Th(category_meta(c)[0] + " (€)", scope="col", style={"borderTop": "3px solid " + category_meta(c)[1]}) for c in categories]
+    headers += [html.Th("Total documenté (€)", scope="col"), html.Th("Lignes sans montant", scope="col"), html.Th("État de la réponse", scope="col")]
+    rows = []
+    for year in [*all_years, *([None] if df["annee"].isna().any() else [])]:
+        subset = df.loc[df["annee"].eq(year).fillna(False)] if year is not None else df.loc[df["annee"].isna()]
+        values = [subset.loc[subset["categorie"].eq(c), "montant_affiche_eur"].sum(min_count=1) for c in categories]
+        values.append(subset["montant_affiche_eur"].sum(min_count=1))
+        cells = [html.Th(str(year) if year is not None else "Sans date", scope="row")]
+        cells += [html.Td(euros(v) if pd.notna(v) else "Non disponible", className="recap-amount") for v in values]
+        cells += [html.Td(integer(subset["montant_affiche_eur"].isna().sum())),
+            html.Td(coverage.get(year, "Avant le suivi annuel" if year is not None else "Date non renseignée"))]
+        rows.append(html.Tr(cells))
+    totals = [df.loc[df["categorie"].eq(c), "montant_affiche_eur"].sum(min_count=1) for c in categories]
+    totals.append(df["montant_affiche_eur"].sum(min_count=1))
+    footer = [html.Th("Total de la sélection", scope="row")]
+    footer += [html.Td(euros(v) if pd.notna(v) else "Non disponible", className="recap-amount") for v in totals]
+    footer += [html.Td(integer(df["montant_affiche_eur"].isna().sum())), html.Td("Selon les filtres actifs")]
+    return section("Récapitulatif par année et catégorie", [
+        html.Div(html.Table([html.Thead(html.Tr(headers)), html.Tbody(rows), html.Tfoot(html.Tr(footer))], className="recap-table"), className="table-scroll"),
+        html.P("Les montants suivent les filtres actifs. « Non disponible » ne signifie pas zéro. Les lignes sans date restent séparées. L'état de la réponse décrit les sources de l'année, pour leur périmètre déclaré.", className="section-note")])
 
 
 def safe_pdf(value):
@@ -509,7 +797,7 @@ def territory_view(city, mayor=None):
                 fact("Tour", election_round(row)), fact("Source", row.get("source_election"))], className="facts"),
             html.P(context["note"], className="section-note")
         ]))
-    detail = []
+    detail = None
     if code and has_table("elections_2020_candidats"):
         candidates = query("SELECT * FROM elections_2020_candidats WHERE code_insee = ? ORDER BY tour_election, voix DESC", (code,))
         if not candidates.empty:
@@ -526,14 +814,7 @@ def finances_view(code):
     if df.empty:
         return message("Aucune donnée OFGL disponible pour cette commune.")
     df["montant_eur"] = pd.to_numeric(df["montant_eur"], errors="coerce")
-    pivot = df.pivot_table(index="annee", columns="agregat", values="montant_eur", aggfunc="first").sort_index()
-    if pivot.empty:
-        return message("Aucun montant OFGL renseigné pour cette commune.")
-    fig = go.Figure()
-    for label in pivot.columns:
-        fig.add_trace(go.Scatter(x=[integer(year).replace(" ", "") for year in pivot.index], y=pivot[label], mode="lines+markers", name=str(label)))
-    chart_style(fig)
-    return [dcc.Graph(figure=fig, responsive=True, style={"height": "330px", "width": "100%"}, config={"displayModeBar": False}), grid(df, [("annee", "Année"), ("agregat", "Agrégat"), ("montant_eur", "Montant (€)")])]
+    return grid(df, [("annee", "Année"), ("agregat", "Agrégat"), ("montant_eur", "Montant (€)")])
 
 
 def quality_view(city_id, df, demandes):
@@ -586,17 +867,21 @@ def map_figure(df=None, zone="metropole"):
         df["total_documente"] = pd.to_numeric(df["total_documente"], errors="coerce")
         population = pd.to_numeric(df["population"], errors="coerce")
         df["ratio_eur_habitant"] = df["total_documente"] / population.where(population > 0)
+        declared = pd.to_numeric(df.get("absence_declaree", pd.Series(0, index=df.index)), errors="coerce").fillna(0).gt(0)
+        df["map_state"] = ["documented" if pd.notna(total) else "absence" if absence else "unknown" for total, absence in zip(df["total_documente"], declared)]
         maximum = df["ratio_eur_habitant"].clip(lower=0).max()
         sizeref = 2 * max(float(maximum), 0.001) / 38 ** 2 if pd.notna(maximum) else 1
-        for known, color, label in ((False, "#9ca3af", "Montant non renseigné"), (True, "#e77f18", "Dépenses documentées")):
-            subset = df[df["total_documente"].notna().eq(known)]
+        for state, color, label in (("unknown", "#9ca3af", "Montant non disponible"),
+                ("absence", "#236c42", "Absence déclarée · voir périodes"), ("documented", "#e77f18", "Dépenses documentées")):
+            subset = df[df["map_state"].eq(state)]
             if subset.empty: continue
-            custom = [[str(r["commune_id"]), r["nom"], euros(r["total_documente"]),
+            amount = lambda r: euros(r["total_documente"]) if state == "documented" else "Aucune note déclarée · voir le périmètre sur la fiche" if state == "absence" else "Montant non disponible · absence de frais non établie"
+            custom = [[str(r["commune_id"]), r["nom"], amount(r),
                 integer(r["population"]) if pd.notna(number(r["population"])) and number(r["population"]) > 0 else "Non renseignée",
                 euros(r["ratio_eur_habitant"]) + " / hab." if pd.notna(r["ratio_eur_habitant"]) else "Non calculable"]
                 for r in subset.to_dict("records")]
             marker = {"size": 8, "color": color, "opacity": 0.85}
-            if known:
+            if state == "documented":
                 marker.update(size=subset["ratio_eur_habitant"].fillna(0).clip(lower=0).tolist(),
                     sizemode="area", sizeref=sizeref, sizemin=8)
             fig.add_trace(go.Scattermap(lat=subset["latitude"], lon=subset["longitude"], mode="markers",
@@ -613,6 +898,10 @@ def methodology():
     return [html.H1("Méthodologie"),
         section("Que mesure le montant affiché ?", html.P("Pour chaque dépense, le site retient le montant attribué à la commune lorsqu'il est renseigné ; sinon, le montant du justificatif. Ces deux valeurs ne sont jamais additionnées pour une même ligne et restent consultables séparément dans les détails. Le total, les graphiques et les exports utilisent la même règle. Ce total documenté ne représente ni l'ensemble des dépenses de la commune, ni nécessairement les remboursements effectivement versés. Les budgets votés et récapitulatifs restent à part. Une valeur absente reste inconnue ; un montant égal à zéro est conservé.")),
         section("Combien d'années ?", html.P("Le nombre d'années compte les années distinctes renseignées dans les dépenses, sans supposer que chacune est complète. Les dépenses non datées sont conservées dans le total et signalées sur la fiche. Une période traversant plusieurs scrutins n'est attribuée à aucune équipe unique.")),
+        section("Le suivi annuel depuis 2020", [
+            html.P("La frise distingue les périodes demandées des périodes réellement rattachées aux réponses. Une demande portant sur plusieurs années ne prouve pas qu'une réponse les couvre toutes. Les interruptions entre périodes reçues restent visibles. Les frais antérieurs à 2020 restent consultables lorsqu'ils existent, mais le suivi des demandes commence en 2020."),
+            html.P("Une absence de montant signifie « Montant non disponible ». « Aboutie · absence déclarée » signifie qu'une déclaration d'absence de notes de frais est rattachée à l'année entière, pour le périmètre de la réponse ; ce n'est pas une vérification indépendante de l'ensemble des dépenses municipales. Si les dates ne sont pas précisées, l'année entière n'est pas validée. Les déclarations et leurs périmètres sont consultables sous la frise."),
+            html.P("Les liens pour poursuivre ou préparer une demande sont proposés uniquement aux communes dont la population renseignée atteint 20 000 habitants. Ils ouvrent la demande existante ou un formulaire MaDada ; aucun message n'est envoyé automatiquement. Une année sans demande recensée dans OpenFrais peut néanmoins faire l'objet d'une demande absente de la base. Pour l'année en cours, une nouvelle demande est limitée à la période écoulée.")]),
         section("Les équipes municipales de référence", [
             html.P("Les frais de 2020 à 2025 sont mis en regard du scrutin de 2020 ; ceux de 2026 et après, du scrutin de 2026. Les frais antérieurs à 2020 restent sans attribution à ces deux équipes. Ce classement par année ne reconstitue pas les dates exactes de prise de fonction ni les changements de maire en cours de mandat."),
             html.P("Les fichiers de 2020 identifient la tête de la liste majoritaire, sans certifier qu'elle a ensuite été élue maire. Dans les petites communes au scrutin individuel, le candidat ayant le plus de voix n'est pas assimilé au maire. Le maire indiqué pour 2026 vient du RNE. Le bénéficiaire mentionné dans une dépense demeure une information distincte."),
@@ -623,7 +912,7 @@ def methodology():
         section("Documents et extraction", [html.P("Les données proviennent des demandes et pièces publiques diffusées sur MaDada. Leur extraction est automatique ; les documents peuvent être incomplets et des doublons ou erreurs peuvent subsister. Les sources, montants alternatifs, identifiants, alertes et variables détaillées sont regroupés dans « Détails et sources » pour chaque commune."),
             external_link("Consulter MaDada ↗", "https://madada.fr")]),
         section("La carte", [html.P("Les points représentent les centres des communes identifiées par leur code INSEE dans l'API Découpage administratif. Les communes non localisées restent accessibles par la recherche. Les vues des territoires ultramarins sont proposées au-dessus de la carte. Le fond de carte est fourni par CARTO avec les données OpenStreetMap."),
-            html.P("Les points orange correspondent à un montant documenté, y compris lorsqu'il est égal à zéro ; les points gris indiquent qu'aucun montant n'est disponible. La surface des points orange varie selon le total documenté divisé par la population, avec une taille minimale pour rester cliquables. Les dépenses portent sur toutes les années disponibles et ne sont pas annualisées. Lorsque la population est inconnue ou nulle, le ratio n'est pas calculé et le point conserve la taille minimale."),
+            html.P("Les points orange correspondent à un montant documenté, y compris lorsqu'il est égal à zéro. Les points verts signalent une déclaration d'absence de notes de frais, limitée aux périodes et au périmètre décrits sur la fiche ; les points gris indiquent un montant non disponible, sans conclure à une absence de frais. La surface des points orange varie selon le total documenté divisé par la population, avec une taille minimale pour rester cliquables. Les dépenses portent sur toutes les années disponibles et ne sont pas annualisées. Lorsque la population est inconnue ou nulle, le ratio n'est pas calculé et le point conserve la taille minimale."),
             external_link("API géographique ↗", "https://geo.api.gouv.fr/decoupage-administratif/communes")])]
 
 
@@ -663,30 +952,35 @@ def serve_layout():
                 html.Div(id="city-error"), html.Div(id="city-summary"),
                 html.Div([
                     html.Nav([
-                        html.Button("Dépenses", id="show-expenses", n_clicks=0, type="button", className="tab tab-selected",
+                        html.Button("Vue d'ensemble", id="show-expenses", n_clicks=0, type="button", className="tab tab-selected",
                             style={"cursor": "pointer"}, **{"aria-controls": "panel-expenses", "aria-pressed": "true"}),
                         html.Button("Détails et sources", id="show-details", n_clicks=0, type="button", className="tab",
                             style={"cursor": "pointer"}, **{"aria-controls": "panel-details", "aria-pressed": "false"})
                     ], id="tabs", className="tabs", **{"aria-label": "Rubriques de la commune"}),
                     html.Div([
-                        html.Div([
                             html.Div([html.Label("Période", className="field-label"), dcc.Dropdown(id="mandates", options=[{"label": v, "value": k} for k, v in REFERENCE_LABELS.items()], value=[], multi=True, placeholder="Toutes")]),
                             html.Div([html.Label("Années", className="field-label"), dcc.Dropdown(id="years", options=[], value=[], multi=True, placeholder="Toutes")]),
                             html.Div([html.Label("Catégories", className="field-label"), dcc.Dropdown(id="categories", options=[], value=[], multi=True, placeholder="Toutes")]),
                             html.Div([html.Label("Recherche", className="field-label"), dcc.Input(id="keyword", value="", type="text", debounce=0.3, placeholder="Établissement, activité, dépense…", className="text-input")])
-                        ], className="filters"),
-                        html.Div([html.Div(id="expense-summary"), html.Button("Exporter · CSV", id="export-expenses", className="button", disabled=True)], className="table-toolbar"),
-                        dcc.Loading(grid(pd.DataFrame(), EXPENSE_COLUMNS, "expense-table", selectable=True), type="circle", color=COLOR),
-                        html.P("Cliquez sur une dépense pour ouvrir ses détails et ses sources.", className="section-note")
+                    ], className="filters"),
+                    html.Div(id="expense-summary", className="selection-summary"),
+                    html.Div([
+                        section("Dépenses par année et catégorie", [
+                            dcc.Loading(dcc.Graph(id="year-chart", figure=empty_figure().update_layout(height=430), responsive=True,
+                                style={"height": "430px", "minHeight": "430px", "width": "100%"}, config={"displayModeBar": False}), type="circle", color=COLOR),
+                            html.P(id="year-chart-note", className="section-note")])
                     ], id="panel-expenses", className="tab-panel"),
                     html.Div([
-                        html.Div(id="expense-detail"), html.Div(id="details-content"),
+                        html.Div(id="expense-recap"),
+                        html.Div([html.H3("Toutes les dépenses de la sélection"), html.Button("Exporter · CSV", id="export-expenses", className="button", disabled=True)], className="table-toolbar"),
+                        dcc.Loading(grid(pd.DataFrame(), EXPENSE_COLUMNS, "expense-table", selectable=True), type="circle", color=COLOR),
+                        html.P("Cliquez sur une dépense : son intitulé complet, ses références et ses sources s'affichent sous le tableau.", className="section-note"),
+                        html.Div(id="expense-detail"),
+                        dcc.Loading(html.Div(id="details-content"), type="circle", color=COLOR),
                         section("Fournisseurs — export détaillé", [html.Button("Exporter les fournisseurs · CSV", id="export-suppliers", className="button", disabled=True)]),
                         section("Indicateurs INSEE", [dcc.Input(id="indicator-search", type="text", debounce=0.3, placeholder="Rechercher un indicateur…", className="text-input indicator-search"),
-                            html.Div(id="indicator-status"), grid(pd.DataFrame(), INDICATOR_COLUMNS, "indicator-table")]),
-                        html.Div([section("Montants par catégorie", dcc.Graph(id="category-chart", figure=empty_figure(), responsive=True, style={"height": "330px"}, config={"displayModeBar": False})),
-                            section("Montants par année", dcc.Graph(id="year-chart", figure=empty_figure(), responsive=True, style={"height": "330px"}, config={"displayModeBar": False}))], className="two-columns")
-                    ], id="panel-details", className="tab-panel", hidden=True)
+                            html.Div(id="indicator-status"), grid(pd.DataFrame(), INDICATOR_COLUMNS, "indicator-table")])
+                    ], id="panel-details", className="tab-panel", hidden=True, style={"overflowAnchor": "none"})
                 ], id="city-content", hidden=True)
             ], id="explore-page"),
             html.Div(methodology(), id="method-page", className="method-page", hidden=True),
@@ -707,16 +1001,18 @@ app.layout = serve_layout
 )
 def select_city(city_id, home_clicks, current_city):
     """Une recherche vidée ne supprime pas la commune déjà ouverte."""
-    if "return-home.n_clicks" in ctx.triggered_prop_ids:
+    if "return-home.n_clicks" in ctx.triggered_prop_ids and home_clicks:
         return None
     if city_id is None or city_id == "" or str(city_id) == current_city:
         raise PreventUpdate
     return str(city_id)
 
 
-@app.callback(Output("city-search", "value"), Input("france-map", "clickData"), Input("return-home", "n_clicks"), prevent_initial_call=True)
-def map_selection(click_data, home_clicks):
-    if ctx.triggered_id == "return-home": return None
+@app.callback(Output("city-search", "value"), Input("france-map", "clickData"), Input("return-home", "n_clicks"),
+    State("landing", "hidden"), prevent_initial_call=True)
+def map_selection(click_data, home_clicks, landing_hidden):
+    if "return-home.n_clicks" in ctx.triggered_prop_ids and home_clicks: return None
+    if "france-map.clickData" not in ctx.triggered_prop_ids or landing_hidden: raise PreventUpdate
     points = (click_data or {}).get("points") or []
     custom = points[0].get("customdata") if points else None
     if not isinstance(custom, (list, tuple)) or not custom: raise PreventUpdate
@@ -731,11 +1027,15 @@ app.clientside_callback("function(n) { return null; }", Output("france-map", "cl
 @app.callback(Output("france-map", "figure"), Output("map-status", "children"), Input("map-zone", "value"))
 def update_map(zone):
     try:
-        df = query("""SELECT c.commune_id, c.code_insee, c.nom, c.population, d.total_documente
+        df = query("""SELECT c.commune_id, c.code_insee, c.nom, c.population, d.total_documente,
+                COALESCE(a.absence_declaree, 0) AS absence_declaree
             FROM communes c LEFT JOIN (
                 SELECT commune_id, SUM(COALESCE(montant_commune_eur, montant_eur)) AS total_documente
                 FROM depenses GROUP BY commune_id
-            ) d ON d.commune_id = c.commune_id""")
+            ) d ON d.commune_id = c.commune_id LEFT JOIN (
+                SELECT commune_id, MAX(CASE WHEN statut = 'absence_explicitement_indiquee' THEN 1 ELSE 0 END) AS absence_declaree
+                FROM demandes GROUP BY commune_id
+            ) a ON a.commune_id = c.commune_id""")
         points = coordinates()
         df["longitude"] = [points.get(text(code, ""), [None, None])[0] for code in df["code_insee"]]
         df["latitude"] = [points.get(text(code, ""), [None, None])[1] for code in df["code_insee"]]
@@ -766,16 +1066,22 @@ def update_city(city_id):
         cities = query("SELECT * FROM communes WHERE commune_id = ?", (city_id,))
         if cities.empty: return initial
         city, df = cities.iloc[0], expenses(city_id)
+        demandes = requests_for_city(city_id)
+        annual = yearly_coverage(demandes, df)
+        amount, suffix, explanation = amount_headline(df, annual, demandes)
         undated = int(df["annee"].isna().sum())
         summary = html.Section([
             html.H2(text(city["nom"])),
-            html.Div([html.Strong(euros(df["montant_affiche_eur"].sum(min_count=1))), html.Span("de frais documentés")], className="amount-headline"),
-            html.P(period_label(df), className="period-headline"),
+            html.Div([html.Strong(amount), html.Span(suffix) if suffix else None],
+                className="amount-headline" + (" amount-unavailable" if explanation else "")),
+            html.P(explanation, className="amount-explanation") if explanation else None,
+            html.P(period_label(df), className="period-headline") if not df.empty else None,
             html.P(f"Le total comprend {undated} dépense(s) sans année identifiée.", className="section-note") if undated else None,
-            election_summary(city)
+            election_summary(city), coverage_view(city, annual, demandes)
         ], className="city-summary")
-        years = [{"label": str(y), "value": y} for y in sorted(df["annee"].dropna().astype(int).unique().tolist(), reverse=True)]
-        categories = [{"label": c, "value": c} for c in sorted(df["categorie"].unique())]
+        all_years = set(df["annee"].dropna().astype(int)) | {r["year"] for r in annual}
+        years = [{"label": str(y), "value": y} for y in sorted(all_years, reverse=True)]
+        categories = [{"label": category_meta(c)[0], "value": c} for c in sorted(df["categorie"].unique())]
         return [summary, False, True, years, [], categories, [], "", [], True]
     except DATA_ERRORS:
         LOGGER.exception("Commune indisponible")
@@ -794,27 +1100,36 @@ def change_tab(active):
     return details, not details, expense_class, detail_class, "false" if details else "true", "true" if details else "false"
 
 
-@app.callback(Output("active-tab", "data"), Output("active-expense", "data"),
-    Input("expense-table", "cellClicked"), Input("return-home", "n_clicks"), Input("active-city", "data"),
+@app.callback(Output("active-tab", "data"), Input("return-home", "n_clicks"), Input("active-city", "data"),
     Input("show-expenses", "n_clicks"), Input("show-details", "n_clicks"), prevent_initial_call=True)
-def open_expense_details(clicked, home_clicks, city_id, expenses_clicks, details_clicks):
-    """Seuls les clics explicites changent d'onglet ; les graphiques ne participent pas à la navigation."""
+def navigate_tab(home_clicks, city_id, expenses_clicks, details_clicks):
+    """La sélection d'une ligne ne participe jamais à la navigation."""
     triggers = ctx.triggered_prop_ids
-    if "return-home.n_clicks" in triggers and home_clicks: return "expenses", None
-    if "active-city.data" in triggers: return no_update, None
-    if city_id is None: raise PreventUpdate
-    if "show-expenses.n_clicks" in triggers and expenses_clicks: return "expenses", no_update
-    if "show-details.n_clicks" in triggers and details_clicks: return "details", no_update
-    if "expense-table.cellClicked" not in triggers or not clicked: raise PreventUpdate
-    expense_id = text(clicked.get("rowId"), "")
-    rows = query("SELECT depense_id FROM depenses WHERE depense_id = ? AND commune_id = ?", (expense_id, city_id))
-    if not rows.empty: return "details", {"commune_id": str(city_id), "depense_id": expense_id}
+    if "return-home.n_clicks" in triggers and home_clicks: return "expenses"
+    if "show-expenses.n_clicks" in triggers and expenses_clicks: return "expenses"
+    if "show-details.n_clicks" in triggers and details_clicks and city_id is not None: return "details"
+    if "active-city.data" in triggers: return "expenses"
     raise PreventUpdate
 
 
-@app.callback(Output("details-content", "children"), Output("export-suppliers", "disabled"), Input("active-city", "data"), Input("active-tab", "data"))
-def update_details(city_id, tab):
-    if city_id is None or tab != "details": return [], True
+@app.callback(Output("active-expense", "data"), Input("expense-table", "cellClicked"), Input("active-city", "data"),
+    Input("expense-table", "rowData"), State("active-tab", "data"), State("city-search", "value"), prevent_initial_call=True)
+def open_expense_details(clicked, city_id, row_data, tab, searched_city):
+    triggers = ctx.triggered_prop_ids
+    if "active-city.data" in triggers or "expense-table.rowData" in triggers: return None
+    if city_id is None or tab != "details": raise PreventUpdate
+    if searched_city not in (None, "") and str(searched_city) != str(city_id): raise PreventUpdate
+    if "expense-table.cellClicked" not in triggers or not clicked: raise PreventUpdate
+    expense_id = text(clicked.get("rowId"), "")
+    if not any(str(r.get("depense_id")) == expense_id and str(r.get("commune_id")) == str(city_id) for r in row_data or []): raise PreventUpdate
+    rows = query("SELECT depense_id FROM depenses WHERE depense_id = ? AND commune_id = ?", (expense_id, city_id))
+    if not rows.empty: return {"commune_id": str(city_id), "depense_id": expense_id}
+    raise PreventUpdate
+
+
+@app.callback(Output("details-content", "children"), Output("export-suppliers", "disabled"), Input("active-city", "data"))
+def update_details(city_id):
+    if city_id is None: return [], True
     try:
         cities = query("SELECT * FROM communes WHERE commune_id = ?", (city_id,))
         if cities.empty: return [], True
@@ -843,20 +1158,39 @@ def reset_mandates(city_id):
     return []
 
 
+def empty_expenses_message(city_id, years, categories, keyword, mandates):
+    if categories or text(keyword, ""):
+        return "Aucune ligne de dépense ne correspond aux filtres. Cela n'établit pas une absence de frais."
+    demandes = requests_for_city(city_id)
+    annual = yearly_coverage(demandes, expenses(city_id))
+    selected = [r for r in annual if (not years or r["year"] in years) and
+        (not mandates or ("2020" if r["year"] < 2026 else "2026") in mandates)]
+    absent_years = [r["year"] for r in selected if r["full_absence"]]
+    if absent_years:
+        label = "Aucune note de frais déclarée pour " + years_label(absent_years) + " dans le périmètre des réponses reçues."
+        if len(absent_years) < len(selected): label += " Les autres années de la sélection ne sont pas validées comme sans frais."
+        return label
+    return "Aucun montant disponible pour cette sélection. Consultez la frise et les déclarations de la commune pour connaître l'état des réponses."
+
+
 @app.callback(Output("expense-table", "rowData"), Output("expense-table", "selectedRows"), Output("expense-summary", "children"),
-    Output("category-chart", "figure"), Output("year-chart", "figure"), Output("export-expenses", "disabled"),
+    Output("year-chart", "figure"), Output("export-expenses", "disabled"), Output("expense-recap", "children"), Output("year-chart-note", "children"),
     Input("active-city", "data"), Input("years", "value"), Input("categories", "value"), Input("keyword", "value"), Input("mandates", "value"))
 def update_expenses(city_id, years, categories, keyword, mandates=None):
-    if city_id is None: return [], [], "", empty_figure(), empty_figure(), True
+    if city_id is None: return [], [], "", empty_figure().update_layout(height=430), True, [], ""
     try:
         df = filtered_expenses(city_id, years, categories, keyword, mandates)
-        category_fig, year_fig = expense_charts(df)
-        summary = f"{integer(len(df))} dépense(s) · {euros(df['montant_affiche_eur'].sum(min_count=1))} dans la sélection"
-        displayed = df[["depense_id", "nuance_reference", *[field for field, _ in EXPENSE_COLUMNS]]]
-        return records(displayed), [], summary, category_fig, year_fig, df.empty
+        year_fig = expense_year_chart(df, city_id)
+        summary = f"{integer(len(df))} dépense(s) · {euros(df['montant_affiche_eur'].sum(min_count=1))} dans la sélection" if not df.empty else empty_expenses_message(city_id, years, categories, keyword, mandates)
+        displayed = df[["depense_id", "commune_id", "nuance_reference", *[field for field, _ in EXPENSE_COLUMNS]]]
+        undated = df.loc[df["annee"].isna(), "montant_affiche_eur"]
+        note = "Chaque couleur représente une catégorie de frais documentés ; les repas sont en jaune. Les catégories absentes ne sont pas assimilées à zéro dépense réelle."
+        if undated.notna().any(): note += f" {euros(undated.sum(min_count=1))} sans année identifiée sont inclus dans le total et le récapitulatif, mais pas dans les barres annuelles."
+        if df["montant_affiche_eur"].isna().any(): note += f" {integer(df['montant_affiche_eur'].isna().sum())} ligne(s) sans montant ne sont pas chiffrées dans le graphique."
+        return records(displayed), [], summary, year_fig, df.empty, expenses_recap(df, city_id, years, mandates), note
     except DATA_ERRORS:
         LOGGER.exception("Dépenses indisponibles")
-        return [], [], message("Impossible de charger les dépenses.", "error"), empty_figure(), empty_figure(), True
+        return [], [], message("Impossible de charger les dépenses.", "error"), empty_figure().update_layout(height=430), True, [], ""
 
 
 @app.callback(Output("expense-detail", "children"), Input("active-expense", "data"), Input("active-city", "data"))
@@ -959,6 +1293,35 @@ def health():
     except DATA_ERRORS:
         return jsonify(status="unavailable"), 503
     return jsonify(status="ok")
+
+
+@server.get("/madada/<city_id>/<int:year>")
+def open_madada_year(city_id, year):
+    today = today_paris()
+    if not COVERAGE_START <= year <= today.year: abort(404)
+    try:
+        cities = query("SELECT * FROM communes WHERE commune_id = ?", (city_id,))
+        if cities.empty: abort(404)
+        city = cities.iloc[0]
+        population = number(city.get("population"))
+        if pd.isna(population) or population < REQUEST_POPULATION_MIN: abort(403)
+        demandes = requests_for_city(city_id)
+        item = next(r for r in yearly_coverage(demandes, expenses(city_id), today) if r["year"] == year)
+        if item["source_url"]: return redirect(item["source_url"], code=302)
+        request_url = next((r["url_demande"] for r in demandes.to_dict("records") if valid_madada_request(r.get("url_demande"))), None)
+        slug = madada_authority(request_url, today.isoformat()) if request_url else None
+        if not slug:
+            return redirect("https://madada.fr/select_authority?" + urlencode({"query": "Mairie - " + text(city.get("nom"), "")}), code=302)
+        end = min(date(year, 12, 31), today)
+        title = f"Notes de frais et justificatifs — {text(city.get('nom'))} — {year}"
+        letter = (f"Je souhaite obtenir les notes de frais et les justificatifs relatifs aux frais de déplacement, de restauration et de représentation du maire de {text(city.get('nom'))}, "
+            f"pour la période du 01/01/{year} au {end:%d/%m/%Y}.\n\n"
+            "Si aucune note de frais n'existe dans ce périmètre, merci de le préciser pour les catégories et la période concernées. "
+            "Si des documents sont déjà accessibles en ligne, leurs liens me conviennent. Merci de préciser les éventuelles périodes manquantes.")
+        return redirect("https://madada.fr/new/" + quote(slug, safe="") + "?" + urlencode({"title": title, "default_letter": letter}), code=302)
+    except DATA_ERRORS:
+        LOGGER.exception("Préparation du lien MaDada impossible")
+        abort(503)
 
 
 if __name__ == "__main__":
