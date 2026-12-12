@@ -1,112 +1,270 @@
 ﻿commune_id,code_insee,nom,departement,region,code_epci,siren_mairie,population,population_annee,revenu_median,taux_pauvrete,superficie,codes_postaux,statut_appariement,nuance_politique,pourcentage_voix,libelle_liste_election,annee_election,tour_election,source_election,statut_election
+57521,57521,Œting,57,,,,2599.0,2023.0,30250.0,8.0,4.39,,nom_exact_unique,,52.56,Ensemble pour Oeting- Continuons D'Agir,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+64001,64001,Aast,64,,,,202.0,2023.0,28800.0,,4.75,,nom_exact_unique,,100.0,L'avenir de AAST,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+55001,55001,Abainville,55,,,,280.0,2023.0,27440.0,,13.67,,nom_exact_unique,,100.0,Agir pour Abainville,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+sans_code:1 - Abancourt,,Abancourt,,,,,,,,,,,homonymie,,,,,,,commune_non_identifiee
+sans_code:1 - Abancourt (59),,Abancourt (59),,,,,,,,,,,commune_non_identifiee,,,,,,,commune_non_identifiee
+34001,34001,Abeilhan,34,,,,1850.0,2023.0,24170.0,,7.81,,nom_exact_unique,,100.0,CONTINUONS POUR ABEILHAN,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+28001,28001,Abondant,28,,,,2434.0,2023.0,30230.0,5.0,34.8,,nom_exact_unique,,65.6,"ABONDANT, confiance renouvelée, toujours à vos côtés !",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+27003,27003,Acquigny,27,,,,1733.0,2023.0,27320.0,,17.83,,nom_exact_unique,,100.0,COHESION POUR ACQUIGNY,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+40001,40001,Aire-sur-l'Adour,40,,,,6211.0,2023.0,24160.0,16.0,57.78,,nom_exact_unique,LDVG,50.8,Mieux vivre à Aire,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 62014,62014,Aire-sur-la-Lys,62,,,,9598.0,2023.0,23150.0,20.0,33.38,,nom_exact_unique,LDVG,71.66,AIRE AUTREMENT +,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 85003,85003,Aizenay,85,,,,10365.0,2023.0,26220.0,7.0,81.06,,nom_exact_unique,LDVD,100.0,"AIZENAY, VILLE DYNAMIQUE ET SOLIDAIRE",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+74007,74007,Amancy,74,,,,2792.0,2023.0,36940.0,4.0,8.62,,nom_exact_unique,,100.0,ENSEMBLE POUR AMANCY,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+14006,14006,Amayé-sur-Orne,14,,,,1079.0,2023.0,28810.0,,5.29,,nom_exact_unique,,50.24,AMAYE AU COEUR,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+95011,95011,Ambleville,95,,,,388.0,2023.0,30820.0,,7.96,,code_courant,,100.0,ENSEMBLE POUR AMBLEVILLE,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+01004,01004,Ambérieu-en-Bugey,01,,,,15934.0,2023.0,24210.0,18.0,24.6,,nom_exact_unique,LDVC,54.15,TOUS AMBARROIS,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+95012,95012,Amenucourt,95,,,,212.0,2023.0,26690.0,,8.7,,nom_exact_unique,,100.0,AMENUCOURT AVENIR,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 45004,45004,Amilly,45,,,,13582.0,2023.0,25190.0,15.0,40.26,,code_courant,LRN,48.23,AMILLY AU SERVICE DE TOUS !,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+44003,44003,Ancenis-Saint-Géréon,44,,,,11600.0,2023.0,26100.0,13.0,27.58,,nom_exact_unique,LDVG,55.33,AGIR ENSEMBLE POUR ANCENIS-SAINT-GEREON,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 95014,95014,Andilly,95,,,,2742.0,2023.0,32810.0,11.0,2.7,,code_courant,,100.0,VIVRE ANDILLY,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+64021,64021,Andoins,64,,,,727.0,2023.0,28290.0,,12.22,,nom_exact_unique,,100.0,ANDOINS Pour vous et avec vous: engagement et proximité,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 35003,35003,Andouillé-Neuville,35,,,,1017.0,2023.0,26600.0,,12.61,,nom_exact_unique,,100.0,Bien Vivre à Andouillé-Neuville,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+sans_code:1 - Annoeullin,,Annoeullin,,,,,,,,,,,commune_non_identifiee,,,,,,,commune_non_identifiee
+92002,92002,Antony,92,,,,64263.0,2023.0,36480.0,9.6,9.56,,nom_exact_unique,LDVD,50.22,ANTONY POUR TOUS avec Jean-Yves SÉNANT et Aude NODÉ-LANGLOIS,2026,2,resultat_communes_2026_secondt_nuancepol.csv,liste_majoritaire_maire_different
+59014,59014,Anzin,59,,,,13183.0,2023.0,18450.0,34.0,3.64,,nom_exact_unique,LDVG,69.65,UNIS POUR RÉUSSIR,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 sans_code:1 - Arcs,,Arcs,,,,,,,,,,,commune_non_identifiee,,,,,,,commune_non_identifiee
+62038,62038,Ardres,62,,,,4389.0,2023.0,24410.0,15.0,13.52,,nom_exact_unique,LDVC,46.88,CAP VERS 2033,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+74018,74018,Arenthon,74,,,,2097.0,2023.0,39130.0,6.0,11.47,,nom_exact_unique,,100.0,ARENTHON CONTINUITE ET AVENIR,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 95018,95018,Argenteuil,95,,,,106130.0,2023.0,21300.0,29.8,17.22,,nom_exact_unique,LDVD,55.22,ARGENTEUIL TOUJOURS PLUS GRAND,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+39017,39017,Arlay,39,,,,1182.0,2023.0,28190.0,,20.19,,nom_exact_unique,,100.0,UNIS POUR ARLAY,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+59017,59017,Armentières,59,,,,26998.0,2023.0,21040.0,27.3,6.28,,nom_exact_unique,LDVG,47.35,"UN NOUVEL ELAN, DANS LE CŒUR ET DANS L'ACTION",2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
 95019,95019,Arnouville,95,,,,15023.0,2023.0,22380.0,25.0,2.84,,nom_exact_unique,LDVD,61.65,RÉUSSIR ARNOUVILLE,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 sans_code:1 - Arpaillargues-et-Aureilhac,,Arpaillargues-et-Aureilhac,,,,,,,,,,,commune_non_identifiee,,,,,,,commune_non_identifiee
+91021,91021,Arpajon,91,,,,11698.0,2023.0,24340.0,21.0,2.4,,nom_exact_unique,LDVD,56.16,Réussir Arpajon,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+74014,74014,Arâches-la-Frasse,74,,,,1764.0,2023.0,31490.0,,37.69,,nom_exact_unique,,72.89,CHOISISSONS L'AVENIR,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+95028,95028,Attainville,95,,,,1904.0,2023.0,32800.0,,7.16,,nom_exact_unique,,66.16,ATTAINVILLE NOTRE VILLAGE,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+64073,64073,Aubin,64,,,,265.0,2023.0,28550.0,,5.84,,code_courant,,100.0,"S'unir pour aller de l'avant, ""AUBIN""",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 25031,25031,Audincourt,25,,,,14071.0,2023.0,20850.0,27.0,8.76,,nom_exact_unique,LDVG,83.98,AIMER AUDINCOURT TOUJOURS,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+56007,56007,Auray,56,,,,14207.0,2023.0,25680.0,15.0,6.91,,nom_exact_unique,LDVC,55.67,J'aime Auray,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+31033,31033,Auterive,31,,,,10456.0,2023.0,24420.0,16.0,36.54,,code_courant,LDVG,42.4,"AUTERIVE AUTREMENT AVEC VOUS, POUR VOUS",2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+08037,08037,Auvillers-les-Forges,08,,,,909.0,2023.0,21630.0,,8.19,,nom_exact_unique,,100.0,AUVILLERS AVENIR,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+89024,89024,Auxerre,89,,,,35097.0,2023.0,22700.0,23.8,49.95,,nom_exact_unique,LDVC,33.8,DEMAIN LES AUXERROIS,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
 89025,89025,Avallon,89,,,,6305.0,2023.0,21800.0,25.0,26.75,,nom_exact_unique,LDVG,52.45,Citoyens solidaires pour Avallon,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+59036,59036,Avesnes-sur-Helpe,59,,,,4012.0,2023.0,17650.0,40.0,2.31,,nom_exact_unique,LDVD,83.08,Ensemble continuons à bâtir Avesnes,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 50025,50025,Avranches,50,,,,10143.0,2023.0,24780.0,15.0,10.99,,nom_exact_unique,LDVC,51.08,aimons avranches et saint martin,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 49015,49015,Avrillé,49,,,,15251.0,2023.0,28520.0,10.0,15.84,,code_courant,LDVC,42.61,Avrillé autrement,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+09032,09032,Ax-les-Thermes,09,,,,1285.0,2023.0,23640.0,,30.26,,nom_exact_unique,,50.36,"AX POUR TOUS, PARTAGEONS DEMAIN",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 37015,37015,Azay-sur-Cher,37,,,,3243.0,2023.0,29650.0,5.0,22.85,,nom_exact_unique,,100.0,"Azay-sur-Cher Ensemble, Partageons l'Avenir",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+2A026,2A026,Azilone-Ampaza,2A,,,,208.0,2023.0,25470.0,,7.96,,nom_exact_unique,,100.0,LISTE D'UNION AZILONU E AMPAZA,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 30028,30028,Bagnols-sur-Cèze,30,,,,18112.0,2023.0,21280.0,30.0,31.37,,nom_exact_unique,LRN,52.89,SÉCURITÉ ET VITALITÉ POUR BAGNOLS !,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
 97103,97103,Baie-Mahault,971,,,,30924.0,2023.0,,,46.0,,nom_exact_unique,LDVC,54.83,LE COEUR BAIE-MAHAULTIEN,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
 34022,34022,Baillargues,34,,,,7829.0,2023.0,28150.0,11.0,7.68,,nom_exact_unique,LDVD,100.0,BAILLARGUES ENSEMBLE POUR L'AVENIR,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 53016,53016,Bais,53,,,,1222.0,2023.0,23270.0,,26.23,,code_courant,,100.0,"L'AVENIR DE BAIS, TOUS ENSEMBLE !",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+59044,59044,Baisieux,59,,,,5545.0,2023.0,29280.0,7.0,8.68,,nom_exact_unique,LDVD,58.69,AGIR POUR BAISIEUX,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 97602,97602,Bandraboua,976,,,,,,,,,,nom_exact_unique,LLR,57.7,BANDRABOUA YA MESSO (BANDRABOUA DE DEMAIN),2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
 66016,66016,Banyuls-sur-Mer,66,,,,4496.0,2023.0,25280.0,17.0,42.43,,nom_exact_unique,LDVG,54.98,"BANYULS, UN VILLAGE EN COMMUN",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+77021,77021,Barbey,77,,,,153.0,2023.0,27080.0,,4.32,,nom_exact_unique,,58.65,BARBEY D'ABORD,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+76057,76057,Barentin,76,,,,12022.0,2023.0,24030.0,17.0,12.74,,nom_exact_unique,LDVG,81.72,FIERS DE BARENTIN,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+67021,67021,Barr,67,,,,7057.0,2023.0,27010.0,12.0,20.61,,nom_exact_unique,LDVD,53.18,BARR CONTINUONS ENSEMBLE,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 54051,54051,Batilly,54,,,,1313.0,2023.0,29560.0,,6.37,,nom_exact_unique,,100.0,BATILLY ENSEMBLE S'ENGAGER PROGRESSER,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 49018,49018,Baugé-en-Anjou,49,,,,11712.0,2023.0,24110.0,13.0,268.16,,nom_exact_unique,LDIV,66.12,UNIS POUR BAUGÉ EN ANJOU,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 14047,14047,Bayeux,14,,,,12659.0,2023.0,24120.0,17.0,7.1,,nom_exact_unique,LDVC,77.11,Naturellement Bayeux,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+45028,45028,Beaugency,45,,,,8024.0,2023.0,24530.0,17.0,16.45,,nom_exact_unique,LDIV,57.6,100% BEAUGENCY,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+80068,80068,Beaumetz,80,,,,215.0,2023.0,24110.0,,6.16,,nom_exact_unique,,100.0,Ensemble pour l'avenir de BEAUMETZ,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+63032,63032,Beaumont,63,,,,10728.0,2023.0,28890.0,12.0,4.01,,code_courant,LDVC,45.87,"Jean-François VIGUÈS : La sérénité d'un village, l'énergie d'une ville",2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
 21054,21054,Beaune,21,,,,20352.0,2023.0,25870.0,15.0,31.3,,nom_exact_unique,LDVD,50.6,L'AVENIR DE BEAUNE AVEC VOUS,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 69179,69179,Beauvallon,69,,,,4260.0,2023.0,31360.0,4.0,24.85,,code_courant,LDVC,55.72,L'expérience au service de l'avenir,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+13013,13013,Belcodène,13,,,,2009.0,2023.0,33640.0,,12.97,,nom_exact_unique,,52.57,POURSUIVONS NOTRE ÉLAN POUR BELCODÈNE,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+49060,49060,Bellevigne-les-Châteaux,49,,,,3435.0,2023.0,24450.0,9.0,35.1,,nom_exact_unique,,100.0,BELLEVIGNE-LES-CHATEAUX POUR UN TERRITOIRE D'AVENIR,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+sans_code:1 - Berck-sur-Mer,,Berck-sur-Mer,,,,,,,,,,,commune_non_identifiee,,,,,,,commune_non_identifiee
 27056,27056,Bernay,27,,,,9765.0,2023.0,23080.0,22.0,24.03,,nom_exact_unique,LDVD,48.56,BERNAY VILLE D'AVENIR,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+06015,06015,Berre-les-Alpes,06,,,,1316.0,2023.0,28310.0,,9.58,,nom_exact_unique,,100.0,"BERRE-LES-ALPES, UNE EQUIPE, UN VILLAGE",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 57067,57067,Bertrange,57,,,,2941.0,2023.0,33920.0,6.0,6.82,,nom_exact_unique,,63.28,"AVEC VOUS, AU COEUR DE BERTRANGE",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 44013,44013,Besné,44,,,,3322.0,2023.0,26930.0,6.0,17.54,,nom_exact_unique,,100.0,"BESNÉ, PARTAGEONS UN AVENIR DURABLE",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+87014,87014,Bessines-sur-Gartempe,87,,,,2709.0,2023.0,24460.0,13.0,55.41,,nom_exact_unique,,100.0,Pour Bessines !,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 35024,35024,Betton,35,,,,12964.0,2023.0,30010.0,8.0,26.73,,nom_exact_unique,LUG,64.96,"BETTON, pour vous, avec vous",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+86027,86027,Biard,86,,,,1910.0,2023.0,27700.0,,7.47,,nom_exact_unique,,100.0,Vivre à Biard,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+67037,67037,Biblisheim,67,,,,349.0,2023.0,29060.0,,2.24,,nom_exact_unique,,100.0,BIBLISHEIM TRAIT D'UNION DES GENERATIONS,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+33051,33051,Biganos,33,,,,11431.0,2023.0,27170.0,9.0,52.73,,nom_exact_unique,LDVD,56.26,BIGANOS PLUS PROCHE PLUS FORTE,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+62133,62133,Billy-Montigny,62,,,,7937.0,2023.0,19530.0,31.0,2.71,,nom_exact_unique,LRN,57.92,UNE NOUVELLE ENERGIE POUR BILLY-MONTIGNY,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+64129,64129,Billère,64,,,,14384.0,2023.0,23870.0,19.0,4.57,,nom_exact_unique,LDVG,52.44,BILLÈRE POUR TOUS,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 67045,67045,Bischoffsheim,67,,,,3342.0,2023.0,31530.0,5.0,12.33,,nom_exact_unique,,100.0,Bien vivre ensemble à Bischoffsheim,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 67046,67046,Bischwiller,67,,,,12242.0,2023.0,23070.0,21.0,17.25,,nom_exact_unique,LDIV,59.98,ENGAGÉS POUR BISCHWILLER,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 44015,44015,Blain,44,,,,10376.0,2023.0,25370.0,10.0,101.72,,nom_exact_unique,LDVG,46.44,Blain Initiatives Citoyennes,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
 33058,33058,Blaye,33,,,,5066.0,2023.0,21820.0,26.0,6.42,,nom_exact_unique,LDIV,47.13,Blaye Territoire d'Avenir,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
 92009,92009,Bois-Colombes,92,,,,28909.0,2023.0,37240.0,10.0,1.92,,nom_exact_unique,LLR,46.0,La Relève,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
 76114,76114,Bolbec,76,,,,11590.0,2023.0,20880.0,24.0,12.24,,nom_exact_unique,LDVC,63.94,BOLBEC ENSEMBLE CONTINUONS,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+68043,68043,Bollwiller,68,,,,4184.0,2023.0,26760.0,9.0,8.63,,nom_exact_unique,LDVG,64.35,AVEC VOUS VIVONS BOLLWILLER,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 91086,91086,Bondoufle,91,,,,10767.0,2023.0,29360.0,9.0,6.76,,nom_exact_unique,LDVD,33.44,ENERGIE CITOYENNE POUR BONDOUFLE,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
 19028,19028,Bort-les-Orgues,19,,,,2483.0,2023.0,22350.0,20.0,15.07,,nom_exact_unique,,51.39,Agir pour l'avenir de Bort,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+57096,57096,Boulange,57,,,,2427.0,2023.0,29420.0,13.0,12.78,,nom_exact_unique,,74.44,BOULANGEOIS SOLIDAIRES,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 24053,24053,Boulazac Isle Manoire,24,,,,10759.0,2023.0,26190.0,12.0,55.95,,nom_exact_unique,LDVG,52.88,ENSEMBLE POUR BOULAZAC ISLE MANOIRE,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 62160,62160,Boulogne-sur-Mer,62,,,,40539.0,2023.0,19800.0,30.5,8.42,,nom_exact_unique,LSOC,53.94,"BOULOGNE PLUS LOIN, PLUS FORT AVEC FREDERIC CUVILLIER",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+44023,44023,Bouvron,44,,,,3153.0,2023.0,25630.0,9.0,47.63,,code_courant,,62.63,Ensemble Vivons Bouvron !,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 57106,57106,Bouzonville,57,,,,3721.0,2023.0,22140.0,25.0,13.9,,nom_exact_unique,LDVC,100.0,BOUZONVILLE AU COEUR,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+74037,74037,Boëge,74,,,,1983.0,2023.0,35710.0,,16.0,,nom_exact_unique,,100.0,BIEN VIVRE A BOËGE,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+95101,95101,Bray-et-Lû,95,,,,954.0,2023.0,27340.0,,3.71,,nom_exact_unique,,100.0,ENSEMBLE POUR BRAY ET LU,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 79049,79049,Bressuire,79,,,,19970.0,2023.0,24130.0,16.0,180.59,,nom_exact_unique,LDIV,69.61,BRESSUIRE ET VOUS,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 91106,91106,Breux-Jouy,91,,,,1285.0,2023.0,30160.0,,4.68,,nom_exact_unique,,66.83,BREUX-JOUY NOTRE COEUR DE VIE,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+42026,42026,Briennon,42,,,,1710.0,2023.0,25990.0,,23.84,,nom_exact_unique,,100.0,AVEC VOUS POUR BRIENNON,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+69027,69027,Brignais,69,,,,12503.0,2023.0,30270.0,10.0,10.36,,nom_exact_unique,LDVD,77.01,PARLONS BRIGNAIS 2026,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+69028,69028,Brindas,69,,,,6775.0,2023.0,33960.0,6.0,11.27,,nom_exact_unique,LDVD,52.36,Brindas avec Vous - La Liste d'Union,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 49050,49050,Brissac Loire Aubance,49,,,,10878.0,2023.0,27020.0,6.0,120.89,,nom_exact_unique,LDIV,55.8,"Brissac Loire Aubance, la force de 10 villages",2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+95116,95116,Bruyères-sur-Oise,95,,,,4921.0,2023.0,26150.0,12.0,8.91,,nom_exact_unique,LDVG,100.0,AVENIR ENSEMBLE,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 35047,35047,Bruz,35,,,,19683.0,2023.0,28230.0,11.0,29.95,,nom_exact_unique,LDVD,56.39,UN NOUVEL ÉLAN POUR BRUZ,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 94015,94015,Bry-sur-Marne,94,,,,18503.0,2023.0,35470.0,9.0,3.35,,nom_exact_unique,LLR,88.36,Ensemble pour Bry,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+78120,78120,Bullion,78,,,,1916.0,2023.0,37090.0,,20.9,,nom_exact_unique,,73.77,BULLION ENSEMBLE,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 91122,91122,Bures-sur-Yvette,91,,,,9548.0,2023.0,38250.0,8.0,4.17,,nom_exact_unique,LDVD,60.36,"Jean-François Vigier Bures, Passionnément",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+86041,86041,Buxerolles,86,,,,10289.0,2023.0,26470.0,15.0,9.1,,code_courant,LDVD,63.81,Buxerolles naturellement,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+84017,84017,Bédoin,84,,,,3106.0,2023.0,25410.0,17.0,91.03,,nom_exact_unique,,83.45,Bédoin Ventoux l'avenir ensemble,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+31100,31100,Calmont,31,,,,2494.0,2023.0,26900.0,9.0,40.27,,code_courant,,100.0,"Calmont, notre village, notre avenir",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+50099,50099,Carentan-les-Marais,50,,,,10218.0,2023.0,23980.0,16.0,133.29,,nom_exact_unique,LDVD,58.08,"CARENTAN-LES-MARAIS 2026, NOTRE VILLE, NOTRE AVENIR",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+56034,56034,Carnac,56,,,,4194.0,2023.0,29320.0,11.0,32.71,,nom_exact_unique,LDIV,46.72,Carnac Ensemble Carnac pour tous,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+44026,44026,Carquefou,44,,,,20921.0,2023.0,30820.0,7.4,43.42,,nom_exact_unique,LDVD,46.43,Carquefou naturellement,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
 34057,34057,Castelnau-le-Lez,34,,,,26058.0,2023.0,28200.0,14.7,11.18,,nom_exact_unique,LDVD,47.52,PROTÉGEONS CASTELNAU,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+11076,11076,Castelnaudary,11,,,,12151.0,2023.0,22270.0,22.0,47.72,,nom_exact_unique,LDVG,60.71,CASTELNAUDARY EN CONFIANCE,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 82033,82033,Castelsarrasin,82,,,,14343.0,2023.0,22400.0,21.0,76.77,,nom_exact_unique,LDVC,45.85,POUR CASTEL TOUT SIMPLEMENT,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
 59139,59139,Caudry,59,,,,13833.0,2023.0,20040.0,29.0,12.94,,nom_exact_unique,LDVC,62.57,ENSEMBLE POUR CAUDRY,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 33119,33119,Cenon,33,,,,26834.0,2023.0,21170.0,28.9,5.52,,nom_exact_unique,LUG,53.19,"ENSEMBLE, NOUS SOMMES CENON",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+95127,95127,Cergy,95,,,,70906.0,2023.0,22560.0,24.9,11.65,,nom_exact_unique,LUG,37.14,CERGY C'EST NOUS,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
 68063,68063,Cernay,68,,,,12057.0,2023.0,25440.0,15.0,18.04,,code_courant,LDVD,69.34,"CERNAY, VIVRE BIEN",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 01071,01071,Cessy,01,,,,5832.0,2023.0,47240.0,10.0,6.39,,nom_exact_unique,LDVD,55.38,"CESSY, UNIS POUR DEMAIN",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 33122,33122,Cestas,33,,,,16666.0,2023.0,32760.0,5.0,99.57,,nom_exact_unique,LDVG,54.96,CESTAS DE L'HERITAGE A L'AVENIR,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+18045,18045,Chalivoy-Milon,18,,,,388.0,2023.0,25250.0,,19.61,,nom_exact_unique,,100.0,Ensemble pour Chalivoy,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+85047,85047,Challans,85,,,,22943.0,2023.0,25830.0,10.4,64.84,,nom_exact_unique,LDVC,45.27,Challans en Grand,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+37050,37050,Chambray-lès-Tours,37,,,,12720.0,2023.0,26320.0,14.0,19.4,,nom_exact_unique,LDVD,61.39,CHAMBRAY AU COEUR,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+38069,38069,Champier,38,,,,1582.0,2023.0,25690.0,,14.43,,nom_exact_unique,,100.0,"Champier au coeur, l'avenir ensemble",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 78138,78138,Chanteloup-les-Vignes,78,,,,10861.0,2023.0,21940.0,26.0,3.33,,nom_exact_unique,LDVD,59.02,"Chanteloup, un avenir partagé",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+60141,60141,Chantilly,60,,,,10591.0,2023.0,31380.0,11.0,16.19,,nom_exact_unique,LDVD,67.91,CAP CHANTILLY,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
 85051,85051,Chantonnay,85,,,,8557.0,2023.0,24630.0,11.0,82.91,,nom_exact_unique,LDVD,66.19,CHANTONNAY : L'AVENIR S'ÉCRIT ENSEMBLE,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+38075,38075,Chapareillan,38,,,,3065.0,2023.0,29940.0,8.0,30.28,,nom_exact_unique,,61.45,Chapareillan 2026 la continuité,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+94018,94018,Charenton-le-Pont,94,,,,28830.0,2023.0,34140.0,11.0,1.85,,nom_exact_unique,LLR,59.62,Charenton Demain,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+02163,02163,Charly-sur-Marne,02,,,,2594.0,2023.0,23580.0,17.0,20.52,,nom_exact_unique,,69.01,CHARLY A-VENIR,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 03060,03060,Charmeil,03,,,,947.0,2023.0,27060.0,,7.4,,nom_exact_unique,,50.09,TOUJOURS CHARMEIL !,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+95142,95142,Chars,95,,,,2006.0,2023.0,28680.0,,16.71,,nom_exact_unique,,75.94,FAISONS BATTRE LE COEUR DE CHARS,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 38085,38085,Charvieu-Chavagneux,38,,,,10547.0,2023.0,26680.0,12.0,8.65,,nom_exact_unique,LDVD,50.57,Préserver l'existant et progresser ensemble avec Gerard Dézempté,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+92022,92022,Chaville,92,,,,20594.0,2023.0,36840.0,9.0,3.55,,nom_exact_unique,LDVG,50.81,ENSEMBLE POUR CHAVILLE,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+77108,77108,Chelles,77,,,,54620.0,2023.0,26290.0,17.6,15.9,,code_courant,LUD,61.35,"Restons bien ensemble à Chelles, avec Brice Rabaste",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 91161,91161,Chilly-Mazarin,91,,,,20443.0,2023.0,25860.0,18.0,5.57,,nom_exact_unique,LDVG,58.72,Réussir ensemble Chilly-Mazarin,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+94022,94022,Choisy-le-Roi,94,,,,45946.0,2023.0,23350.0,24.6,5.43,,nom_exact_unique,LDVD,54.45,Choisy Rassemblé,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+49099,49099,Cholet,49,,,,54404.0,2023.0,25020.0,15.8,87.47,,nom_exact_unique,LDVC,47.18,"Cholet, un nouveau jour",2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+45097,45097,Chuelles,45,,,,1237.0,2023.0,24150.0,,30.82,,nom_exact_unique,,73.12,"CHUELLES, CONFIANCE ET AMBITION",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+51108,51108,Châlons-en-Champagne,51,,,,42971.0,2023.0,22530.0,24.5,26.05,,nom_exact_unique,LDVD,34.17,J'aime Châlons,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
 37063,37063,Château-Renault,37,,,,4392.0,2023.0,22230.0,20.0,3.51,,nom_exact_unique,LDIV,41.58,"Votre ville, votre voix, l'avenir c'est vous",2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
 02168,02168,Château-Thierry,02,,,,15097.0,2023.0,20900.0,29.0,16.55,,nom_exact_unique,LDVG,70.88,"Pour Château-Thierry, en avant !",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 13026,13026,Châteauneuf-les-Martigues,13,,,,18455.0,2023.0,26690.0,14.0,31.65,,nom_exact_unique,LDVD,46.84,Toujours Ensemble pour Châteauneuf la Mède,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+36044,36044,Châteauroux,36,,,,42963.0,2023.0,22710.0,23.5,25.54,,nom_exact_unique,LDVD,68.24,L'AUDACE D'AGIR,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+03066,03066,Châtel-Montagne,03,,,,326.0,2023.0,19960.0,,36.81,,nom_exact_unique,,53.58,"J'AIME CHATEL-MONTAGNE, ET VOUS ?",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 92019,92019,Châtenay-Malabry,92,,,,35825.0,2023.0,31250.0,13.1,6.38,,nom_exact_unique,LUD,69.85,"Avec Carl SEGAUD, on est si bien ensemble à Châtenay-Malabry",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+38102,38102,Chèzeneuve,38,,,,654.0,2023.0,32200.0,,6.79,,nom_exact_unique,,100.0,Ensemble pour Chèzeneuve,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+47066,47066,Clermont-Dessous,47,,,,798.0,2023.0,26000.0,,15.08,,nom_exact_unique,,51.84,LISTE DOMINIQUE ORLIAC,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 34079,34079,Clermont-l'Hérault,34,,,,9461.0,2023.0,21320.0,28.0,32.49,,nom_exact_unique,LDIV,50.68,ALLEZ CLERMONT L'HERAULT !,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+74081,74081,Cluses,74,,,,17795.0,2023.0,24860.0,17.0,10.46,,nom_exact_unique,LDVD,100.0,AIMONS CLUSES 2026,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 03080,03080,Cognat-Lyonne,03,,,,706.0,2023.0,26050.0,,12.51,,nom_exact_unique,,100.0,COGNAT-LYONNE ENSEMBLE,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+74083,74083,Combloux,74,,,,2093.0,2023.0,32420.0,6.0,17.27,,nom_exact_unique,,100.0,Tous engagés pour Combloux,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+66054,66054,Conat,66,,,,65.0,2023.0,,,19.12,,nom_exact_unique,,100.0,"Conat-Betllans, les portes de la vallée",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 59153,59153,Condé-sur-l'Escaut,59,,,,9253.0,2023.0,18400.0,36.0,18.4,,nom_exact_unique,LDVG,55.57,ENSEMBLE ET AUTREMENT POUR CONDÉ,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+74087,74087,Contamine-sur-Arve,74,,,,2403.0,2023.0,40830.0,8.0,6.92,,nom_exact_unique,,100.0,"AGIR, ENCORE ET TOUJOURS",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 69273,69273,Corbas,69,,,,11315.0,2023.0,28160.0,9.0,11.88,,nom_exact_unique,LDVD,55.52,L'ALTERNATIVE POUR CORBAS,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 95176,95176,Cormeilles-en-Parisis,95,,,,27292.0,2023.0,32450.0,10.6,8.48,,nom_exact_unique,LDVD,74.71,CORMEILLES PASSIONNEMENT,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+07070,07070,Cornas,07,,,,2410.0,2023.0,27220.0,6.0,8.33,,nom_exact_unique,,52.0,Cornas envie,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+74090,74090,Cornier,74,,,,1507.0,2023.0,38550.0,,6.78,,nom_exact_unique,,100.0,"Ensemble, continuons à agir pour l'avenir de Cornier",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 58086,58086,Cosne-Cours-sur-Loire,58,,,,9733.0,2023.0,23560.0,20.0,53.3,,nom_exact_unique,LDVG,36.64,DE VOUS A NOUS,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+54138,54138,Cosnes-et-Romain,54,,,,2802.0,2023.0,36280.0,8.0,16.23,,nom_exact_unique,,87.63,TOUJOURS PLUS LOIN POUR COSNES-VAUX-ROMAIN,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+77132,77132,Coupvray,77,,,,3066.0,2023.0,33620.0,8.0,8.09,,nom_exact_unique,,63.33,Vivons Coupvray,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+77137,77137,Courtacon,77,,,,245.0,2023.0,23580.0,,11.88,,nom_exact_unique,,43.48,ENSEMBLE POUR L'AVENIR DE COURTACON,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+69069,69069,Craponne,69,,,,12084.0,2023.0,30850.0,8.0,4.62,,nom_exact_unique,LDVD,77.27,Ensemble tenons la cap pour Craponne,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+78190,78190,Croissy-sur-Seine,78,,,,11013.0,2023.0,43350.0,6.0,3.44,,nom_exact_unique,LDVD,55.55,ENSEMBLE VIVRE CROISSY,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 sans_code:1 - Croix,,Croix,,,,,,,,,,,homonymie,,,,,,,commune_non_identifiee
 38140,38140,Crolles,38,,,,8609.0,2023.0,31300.0,7.0,14.21,,nom_exact_unique,LDVG,43.25,VIVRE CROLLES,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
 29042,29042,Crozon,29,,,,7499.0,2023.0,26720.0,12.0,80.37,,nom_exact_unique,LDVC,52.57,UN AVENIR POUR CROZON,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+26111,26111,Crupies,26,,,,96.0,2023.0,,,13.16,,nom_exact_unique,,100.0,Crupies tout simplement,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+50151,50151,Créances,50,,,,2067.0,2023.0,23740.0,13.0,20.32,,nom_exact_unique,,100.0,ENSEMBLE POUR L'AVENIR DE CREANCES,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+57159,57159,Créhange,57,,,,3691.0,2023.0,24080.0,14.0,10.46,,nom_exact_unique,LDVD,70.17,AGIR ENSEMBLE POUR CREHANGE,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 33140,33140,Créon,33,,,,4950.0,2023.0,25020.0,13.0,8.02,,nom_exact_unique,LDVG,41.54,Créon avec Vous,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+60176,60176,Crépy-en-Valois,60,,,,14351.0,2023.0,25750.0,13.0,16.28,,nom_exact_unique,LUDR,50.82,"Ensemble, réinventons Crépy",2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
 83049,83049,Cuers,83,,,,13271.0,2023.0,26770.0,14.0,50.53,,nom_exact_unique,LDVC,59.17,CONTINUONS CUERS,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 31136,31136,Cépet,31,,,,2389.0,2023.0,28060.0,7.0,7.11,,nom_exact_unique,,53.51,"CÉPET, UN AVENIR QUI NOUS RASSEMBLE",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+16046,16046,Coteaux-du-Blanzacais,16,,,,1013.0,2023.0,22420.0,,23.83,,nom_exact_unique,,66.39,Les coteaux du blanzacais unis,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 14220,14220,Deauville,14,,,,3539.0,2023.0,27260.0,14.0,3.57,,nom_exact_unique,LDVC,73.61,DEAUVILLE AVEC PASSION,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+95197,95197,Deuil-la-Barre,95,,,,23099.0,2023.0,28160.0,14.3,3.76,,nom_exact_unique,LDVD,57.92,VIVONS NOTRE VILLE,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+29044,29044,Dinéault,29,,,,1853.0,2023.0,24420.0,,45.96,,nom_exact_unique,,58.59,UN ÉLAN POUR DINÉAULT,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+62270,62270,Divion,62,,,,6766.0,2023.0,19620.0,30.0,10.96,,nom_exact_unique,LDVG,45.13,"ENSEMBLE, DIVION - VISION 2032",2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
 01143,01143,Divonne-les-Bains,01,,,,10464.0,2023.0,52680.0,10.0,33.88,,nom_exact_unique,LDVD,52.79,"Divonne-les-Bains, naturellement",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+54162,54162,Domgermain,54,,,,1120.0,2023.0,27390.0,,13.09,,nom_exact_unique,,100.0,AGIR ENSEMBLE POUR DOMGERMAIN,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+44052,44052,Donges,44,,,,8219.0,2023.0,25630.0,9.0,48.5,,nom_exact_unique,LDVG,43.85,DONGES UN NOUVEL ÉLAN,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
 29046,29046,Douarnenez,29,,,,14068.0,2023.0,24530.0,15.0,24.94,,nom_exact_unique,LDVD,52.09,Douarnenez au coeur,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+45129,45129,Douchy-Montcorbon,45,,,,1370.0,2023.0,22940.0,,50.12,,nom_exact_unique,,63.12,Ensemble pour Douchy-Montcorbon,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+14228,14228,Douvres-la-Délivrande,14,,,,5143.0,2023.0,28790.0,9.0,10.71,,nom_exact_unique,LDVC,56.16,"Avec vous, un nouvel élan",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+50167,50167,Dragey-Ronthon,50,,,,785.0,2023.0,26740.0,,15.17,,nom_exact_unique,,40.65,"dragey-ronthon, l'avenir ensemble",2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
 83050,83050,Draguignan,83,,,,40826.0,2023.0,23900.0,21.5,53.75,,nom_exact_unique,LUD,50.64,Draguignan au coeur,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+74107,74107,Droisy,74,,,,155.0,2023.0,29940.0,,4.55,,code_courant,,100.0,Bien Vivre à Droisy,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+63140,63140,Durmignat,63,,,,214.0,2023.0,23850.0,,12.36,,nom_exact_unique,,100.0,DURMIGNAT ET SON AVENIR,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 95219,95219,Ermont,95,,,,29489.0,2023.0,27950.0,17.6,4.16,,nom_exact_unique,LDVD,48.88,Renforçons Nos Liens,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+10140,10140,Ervy-le-Châtel,10,,,,1099.0,2023.0,21330.0,,21.39,,nom_exact_unique,,60.54,ENSEMBLE ALLONS PLUS LOIN,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+sans_code:1 - Escaud_uvres,,Escaud_uvres,,,,,,,,,,,commune_non_identifiee,,,,,,,commune_non_identifiee
+12096,12096,Espalion,12,,,,4605.0,2023.0,24860.0,13.0,36.6,,nom_exact_unique,LDVD,52.39,TOUS UNIS POUR ESPALION,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+03110,03110,Espinasse-Vozelle,03,,,,995.0,2023.0,27390.0,,17.87,,nom_exact_unique,,100.0,Ensemble pour Espinasse,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+62309,62309,Esquerdes,62,,,,1594.0,2023.0,24650.0,,9.4,,nom_exact_unique,,72.13,Esquerdes au coeur,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+54184,54184,Essey-lès-Nancy,54,,,,8670.0,2023.0,24840.0,18.0,5.75,,nom_exact_unique,LDVD,55.92,ESSEY NOTRE AVENIR AVEC CHRISTOPHE CHEVARDÉ,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+04084,04084,Estoublon,04,,,,469.0,2023.0,26080.0,,33.85,,nom_exact_unique,,50.14,ESTOUBLON avec passion et ambitions,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+62313,62313,Estrée-Blanche,62,,,,913.0,2023.0,20710.0,,5.32,,nom_exact_unique,,100.0,UN SOUFFLE NOUVEAU,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+74116,74116,Eteaux,74,,,,2180.0,2023.0,41420.0,5.0,13.69,,nom_exact_unique,,100.0,ETEAUX A'VENIR 2032,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 33162,33162,Eysines,33,,,,24825.0,2023.0,27210.0,13.7,12.01,,nom_exact_unique,LDVG,60.59,TOUJOURS AVEC VOUS POUR EYSINES,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 51242,51242,Fagnières,51,,,,4858.0,2023.0,25400.0,12.0,19.48,,nom_exact_unique,LEXD,53.67,AGISSONS POUR FAGNIERES,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+08163,08163,Faissault,08,,,,255.0,2023.0,27670.0,,6.07,,nom_exact_unique,,100.0,En avant Faissault,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+57206,57206,Fameck,57,,,,14788.0,2023.0,22540.0,26.0,12.45,,nom_exact_unique,LSOC,76.69,"Pour Fameck, Toujours Ensemble",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 01160,01160,Ferney-Voltaire,01,,,,12094.0,2023.0,29500.0,28.0,4.78,,nom_exact_unique,LDVC,65.58,Une Energie Nouvelle Pour Ferney,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
 78233,78233,Feucherolles,78,,,,3043.0,2023.0,47730.0,3.0,12.85,,nom_exact_unique,,52.27,"FEUCHEROLLES, un avenir partagé",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+74282,74282,Fillière,74,,,,10075.0,2023.0,36700.0,4.0,119.41,,code_courant,LDVD,45.74,"Fillière, Notre Force commune",2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+54196,54196,Flavigny-sur-Moselle,54,,,,1661.0,2023.0,29240.0,,17.3,,nom_exact_unique,,100.0,FLAVIGNY : UNIS POUR L'AVENIR,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+91235,91235,Fleury-Mérogis,91,,,,13721.0,2023.0,21470.0,25.0,6.51,,nom_exact_unique,LDVG,50.71,Fleury en Commun,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 14271,14271,Fleury-sur-Orne,14,,,,5941.0,2023.0,23850.0,16.0,6.75,,nom_exact_unique,LUG,73.4,J'aime Fleury,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+59238,59238,Flines-lès-Mortagne,59,,,,1685.0,2023.0,27200.0,,14.45,,nom_exact_unique,,64.72,LISTE D'UNION COMMUNALE,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+31187,31187,Fonsorbes,31,,,,12954.0,2023.0,29070.0,10.0,19.03,,nom_exact_unique,LDVD,53.16,"Fonsorbes rassemblée,Fonsorbes en mieux !",2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
 85092,85092,Fontenay-le-Comte,85,,,,14059.0,2023.0,24230.0,17.0,34.05,,nom_exact_unique,LDVD,51.14,FONTENAY AU COEUR,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+35115,35115,Fougères,35,,,,20307.0,2023.0,23330.0,19.0,10.46,,nom_exact_unique,LDVC,54.59,FIERS D'ÊTRE FOUGERAIS,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
 38172,38172,Four,38,,,,1673.0,2023.0,31400.0,,11.82,,nom_exact_unique,,100.0,FOUR POUR TOUTES LES GENERATIONS,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+57240,57240,Freyming-Merlebach,57,,,,13266.0,2023.0,20550.0,28.0,9.06,,nom_exact_unique,LDVD,58.89,"Ensemble, Continuons !",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+33174,33174,Fronsac,33,,,,1130.0,2023.0,25830.0,,15.29,,code_courant,,43.41,Bien vivre à Fronsac,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+34108,34108,Frontignan,34,,,,24136.0,2023.0,24580.0,16.5,31.72,,nom_exact_unique,LUG,51.16,"FRONTIGNAN - LA PEYRADE, TOUJOURS AVEC PASSION !",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+57211,57211,Fèves,57,,,,1193.0,2023.0,29940.0,,4.8,,nom_exact_unique,,53.21,"FEVES, TOUJOURS ENSEMBLE",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 76259,76259,Fécamp,76,,,,17313.0,2023.0,22230.0,22.0,15.07,,nom_exact_unique,LDVD,41.44,CHOISIR FECAMP,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+81099,81099,Gaillac,81,,,,16162.0,2023.0,23200.0,21.0,50.93,,nom_exact_unique,LDVD,41.62,FIERS DE GAILLAC,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+74133,74133,Gaillard,74,,,,11423.0,2023.0,30180.0,22.0,4.02,,nom_exact_unique,LDVD,100.0,GAILLARD REUSSIR ENSEMBLE,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+78262,78262,Galluis,78,,,,1298.0,2023.0,35080.0,,4.53,,nom_exact_unique,,57.2,UNIS POUR GALLUIS,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+92033,92033,Garches,92,,,,17743.0,2023.0,42010.0,7.0,2.69,,nom_exact_unique,LLR,48.88,Garches c'est vous !,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
 69277,69277,Genas,69,,,,13421.0,2023.0,35100.0,5.0,23.84,,nom_exact_unique,LDVD,74.3,GENAS DE COEUR,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+01173,01173,Gex,01,,,,13627.0,2023.0,41100.0,11.0,32.02,,nom_exact_unique,LDVD,73.2,GEX AVENIR,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 90052,90052,Giromagny,90,,,,2907.0,2023.0,23150.0,21.0,5.65,,nom_exact_unique,,51.95,Giromagny cap sur demain,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+71221,71221,Givry,71,,,,3598.0,2023.0,32810.0,6.0,26.03,,code_courant,LDVD,100.0,GIVRY POUR TOUS,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 33192,33192,Gradignan,33,,,,26952.0,2023.0,29230.0,12.0,15.77,,nom_exact_unique,LDVD,66.48,GRADIGNAN POSITIVE ATTITUDE,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+27105,27105,Grand Bourgtheroulde,27,,,,3995.0,2023.0,27420.0,7.0,19.51,,nom_exact_unique,LDIV,64.27,"UNE EQUIPE, TOUTES GENERATIONS, UN AVENIR",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+76319,76319,Grand-Couronne,76,,,,9768.0,2023.0,23030.0,23.0,16.91,,nom_exact_unique,LSOC,48.83,Avec vous pour Grand-Couronne,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+44066,44066,Grandchamp-des-Fontaines,44,,,,7062.0,2023.0,29730.0,5.0,33.87,,nom_exact_unique,LDVD,100.0,AGIR AU QUOTIDIEN GRANDCHAMP-DES-FONTAINES,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 50218,50218,Granville,50,,,,12510.0,2023.0,25680.0,15.0,9.9,,nom_exact_unique,LDVD,57.63,Nouvel élan pour Granville,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
 77215,77215,Gretz-Armainvilliers,77,,,,8825.0,2023.0,27310.0,14.0,13.51,,nom_exact_unique,LDVC,52.19,UNION GRETZOISE,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 91286,91286,Grigny,91,,,,26842.0,2023.0,16470.0,44.9,4.87,,code_courant,LUG,65.78,GRIGNY POUR VOUS,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 68112,68112,Guebwiller,68,,,,11243.0,2023.0,23630.0,19.0,9.68,,nom_exact_unique,LDVC,60.15,"GUEBWILLER, ENSEMBLE POUR L'AVENIR",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+35126,35126,Guichen,35,,,,9412.0,2023.0,28230.0,7.0,42.99,,nom_exact_unique,LDVG,48.79,GUICHEN PONT-RÉAN POSITIF 2026,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
 56078,56078,Guidel,56,,,,12338.0,2023.0,29940.0,7.0,52.29,,nom_exact_unique,LDVG,45.17,POUR GUIDEL,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
 29069,29069,Guilers,29,,,,8268.0,2023.0,27170.0,6.0,18.98,,nom_exact_unique,LDVD,37.87,GUILERS DYNAMIQUE,2026,2,resultat_communes_2026_secondt_nuancepol.csv,liste_majoritaire_sans_identite
+07102,07102,Guilherand-Granges,07,,,,11235.0,2023.0,27330.0,9.0,6.55,,nom_exact_unique,LDVD,59.64,Union d'action municipale,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 33199,33199,Gujan-Mestras,33,,,,22153.0,2023.0,29230.0,9.6,53.99,,nom_exact_unique,LDVD,45.6,GUJAN-MESTRAS à COEUR,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+78297,78297,Guyancourt,78,,,,29778.0,2023.0,27570.0,15.1,13.0,,nom_exact_unique,LDVG,51.39,GUYANCOURT EN COMMUN 2026,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
 44069,44069,Guérande,44,,,,16804.0,2023.0,28630.0,8.0,81.44,,nom_exact_unique,LDVC,56.31,GUÉRANDE ENSEMBLE AVEC NICOLAS CRIAUD,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 88196,88196,Gérardmer,88,,,,7581.0,2023.0,25150.0,14.0,54.78,,nom_exact_unique,LDVC,60.87,"Gérardmer, c'est vous !",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 59279,59279,Halluin,59,,,,20715.0,2023.0,23950.0,19.0,12.56,,nom_exact_unique,LDVC,67.42,VOUS ÊTES HALLUIN,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+40120,40120,Hastingues,40,,,,609.0,2023.0,26560.0,,14.54,,nom_exact_unique,,100.0,Réunis pour Hastingues,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 59286,59286,Haubourdin,59,,,,15074.0,2023.0,23630.0,18.0,5.31,,nom_exact_unique,LDVD,54.08,AGISSONS ENSEMBLE POUR HAUBOURDIN,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+59299,59299,Hem,59,,,,18582.0,2023.0,25750.0,18.0,9.65,,nom_exact_unique,LDVD,68.69,Avec FRANCIS VERCAMER Toujours + d'ENERGIE pour HEM !,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+44072,44072,Herbignac,44,,,,7224.0,2023.0,25730.0,9.0,71.43,,nom_exact_unique,LDIV,50.74,CAP HERBIGNAC 2026,2026,2,resultat_communes_2026_secondt_nuancepol.csv,liste_majoritaire_sans_identite
 57323,57323,Hettange-Grande,57,,,,7772.0,2023.0,36690.0,10.0,16.27,,nom_exact_unique,LDVD,100.0,ROLAND BALCERZAK : UNE PASSION POUR HETTANGE-GRANDE SOETRICH,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 22081,22081,Hillion,22,,,,4335.0,2023.0,27110.0,7.0,24.76,,nom_exact_unique,LDVC,65.27,"Hillion Saint-René, unis pour notre presqu'île",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 71235,71235,Hurigny,71,,,,1959.0,2023.0,29950.0,,9.2,,nom_exact_unique,,64.37,AGIR ENSEMBLE pour HURIGNY,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 54270,54270,Hussigny-Godbrange,54,,,,3912.0,2023.0,31560.0,14.0,15.37,,nom_exact_unique,LDIV,100.0,"Démocratie, Citoyenneté : l'énergie d'agir pour demain",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+70285,70285,Héricourt,70,,,,10621.0,2023.0,23480.0,19.0,21.04,,code_courant,LDVG,41.47,HERICOURT EN COMMUN,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
 14341,14341,Ifs,14,,,,11937.0,2023.0,25030.0,16.0,9.06,,nom_exact_unique,LDVC,58.71,IFS POUR TOUS,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+68154,68154,Illzach,68,,,,14923.0,2023.0,23120.0,22.0,7.5,,nom_exact_unique,LDVD,100.0,Agir pour Illzach,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+57345,57345,Inglange,57,,,,386.0,2023.0,33320.0,,5.72,,nom_exact_unique,,100.0,"INGLANGE, UN VILLAGE VIVANT ET DYNAMIQUE, ENSEMBLE",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+49160,49160,Ingrandes-le-Fresne-sur-Loire,49,,,,3071.0,2023.0,24760.0,13.0,25.66,,nom_exact_unique,,82.38,construisons demain ensemble,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 36088,36088,Issoudun,36,,,,11159.0,2023.0,22900.0,18.0,36.6,,nom_exact_unique,LDIV,53.76,ISSOUDUN DEMAIN,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+13047,13047,Istres,13,,,,44292.0,2023.0,25480.0,16.3,113.73,,nom_exact_unique,LDVD,59.84,"ISTRES, DE TOUTE SON AME !",2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
 89206,89206,Joigny,89,,,,9016.0,2023.0,20070.0,32.0,46.67,,nom_exact_unique,LDVG,63.15,JOIGNY EN CONFIANCE,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+56091,56091,Josselin,56,,,,2584.0,2023.0,24070.0,16.0,4.48,,nom_exact_unique,,100.0,Bien vivre à Josselin,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+37122,37122,Joué-lès-Tours,37,,,,38423.0,2023.0,23890.0,20.7,32.41,,nom_exact_unique,LDVD,60.94,MON PARTI C'EST JOUÉ # AUGIS 2026,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+34123,34123,Juvignac,34,,,,14055.0,2023.0,25630.0,18.0,10.83,,nom_exact_unique,LDIV,48.19,JUVIGNAC J'Y VIS,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
 91326,91326,Juvisy-sur-Orge,91,,,,19292.0,2023.0,26450.0,19.0,2.24,,nom_exact_unique,LDVD,55.72,Juvisy nous unit !,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 68166,68166,Kingersheim,68,,,,13354.0,2023.0,25950.0,14.0,6.69,,nom_exact_unique,LDVC,51.5,Kingersheim une ville qui rassemble,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 17190,17190,L'Houmeau,17,,,,3000.0,2023.0,30920.0,7.0,4.22,,nom_exact_unique,,65.75,BATIR L'AVENIR AVEC VOUS ET POUR VOUS,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
@@ -114,29 +272,72 @@ sans_code:1 - Croix,,Croix,,,,,,,,,,,homonymie,,,,,,,commune_non_identifiee
 84054,84054,L'Isle-sur-la-Sorgue,84,,,,20244.0,2023.0,25550.0,17.0,44.57,,nom_exact_unique,LDVD,44.8,L'Isle ensemble,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
 31561,31561,L'Union,31,,,,12638.0,2023.0,31430.0,8.0,6.77,,nom_exact_unique,LDVG,57.28,AIMER L'UNION,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 97404,97404,L'Étang-Salé,974,,,,14464.0,2023.0,22870.0,27.0,38.65,,nom_exact_unique,LDVD,65.49,LA VOIX DU CITOYEN,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+73033,73033,La Bauche,73,,,,542.0,2023.0,27830.0,,6.58,,nom_exact_unique,,77.96,ENSEMBLE REFLECHISSONS LA BAUCHE 2026,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 sans_code:1 - La Bernardière,,La Bernardière,,,,,,,,,,,commune_non_identifiee,,,,,,,commune_non_identifiee
+30061,30061,La Calmette,30,,,,2604.0,2023.0,24490.0,18.0,11.1,,nom_exact_unique,,59.55,NOUVEL ELAN CALMETTOIS,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+78126,78126,La Celle-Saint-Cloud,78,,,,20460.0,2023.0,33170.0,11.0,5.82,,nom_exact_unique,LDVD,51.32,RASSEMBLER POUR LA CELLE SAINT-CLOUD,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+03050,03050,La Chabanne,03,,,,169.0,2023.0,20730.0,,20.0,,nom_exact_unique,,54.55,ENSEMBLE A LA CHABANNE,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+73067,73067,La Chambre,73,,,,1221.0,2023.0,26910.0,,3.2,,nom_exact_unique,,100.0,"Avec Vous, Pour LA CHAMBRE!",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+10081,10081,La Chapelle-Saint-Luc,10,,,,12648.0,2023.0,17650.0,40.0,10.48,,nom_exact_unique,LDVG,70.1,UNE VILLE QUI AVANCE,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 44035,44035,La Chapelle-sur-Erdre,44,,,,20690.0,2023.0,31490.0,7.0,33.42,,nom_exact_unique,LDVC,52.08,J'AIME LA CHAPELLE-SUR-ERDRE,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 58059,58059,La Charité-sur-Loire,58,,,,4705.0,2023.0,23010.0,21.0,15.78,,nom_exact_unique,LDVG,64.6,"Ensemble, de l'élan et du coeur",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 13028,13028,La Ciotat,13,,,,38477.0,2023.0,26590.0,16.0,31.46,,nom_exact_unique,LDVD,57.33,A JAMAIS CIOTADENS,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 06044,06044,La Colle-sur-Loup,06,,,,8202.0,2023.0,32700.0,10.0,9.82,,nom_exact_unique,LUD,61.06,LA COLLE ENSEMBLE,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 72132,72132,La Ferté-Bernard,72,,,,8740.0,2023.0,23720.0,18.0,14.96,,nom_exact_unique,LDVC,68.52,Toujours fiers d'être fertois,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+77183,77183,La Ferté-sous-Jouarre,77,,,,10254.0,2023.0,23920.0,18.0,10.06,,nom_exact_unique,LDVD,77.46,UNIS POUR LA FERTE,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 05059,05059,La Freissinouse,05,,,,972.0,2023.0,27070.0,,8.32,,nom_exact_unique,,75.9,TOUS UNIS POUR LA FREISSINOUSE,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 77210,77210,La Grande-Paroisse,77,,,,2893.0,2023.0,27300.0,7.0,29.07,,nom_exact_unique,,71.12,"ENSEMBLE, CONTINUONS POUR LA GRANDE PAROISSE",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+50041,50041,La Hague,50,,,,11484.0,2023.0,28290.0,7.0,148.68,,nom_exact_unique,LDVG,55.6,LA HAGUE ENSEMBLE,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+77229,77229,La Houssaye-en-Brie,77,,,,1731.0,2023.0,31800.0,,12.43,,nom_exact_unique,,100.0,L'ESPRIT VILLAGE,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+sans_code:1 - La Queue-lez-Yvelines,,La Queue-lez-Yvelines,,,,,,,,,,,commune_non_identifiee,,,,,,,commune_non_identifiee
+14536,14536,La Rivière-Saint-Sauveur,14,,,,2527.0,2023.0,26810.0,11.0,5.39,,nom_exact_unique,,70.82,ENSEMBLE ET SIMPLEMENT,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+74224,74224,La Roche-sur-Foron,74,,,,11348.0,2023.0,32850.0,12.0,17.94,,nom_exact_unique,LDIV,41.21,LA ROCHE AUTREMENT,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+85191,85191,La Roche-sur-Yon,85,,,,54849.0,2023.0,25090.0,15.6,87.52,,nom_exact_unique,LDVG,51.17,POUR La Roche,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
 17300,17300,La Rochelle,17,,,,79851.0,2023.0,24960.0,19.9,28.43,,code_courant,LDVG,43.66,POUR LES ROCHELAISES ET LES ROCHELAIS,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+13084,13084,La Roque-d'Anthéron,13,,,,5459.0,2023.0,25650.0,16.0,25.49,,nom_exact_unique,LDVC,54.59,ESPRIT VILLAGE 2026,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+84101,84101,La Roque-sur-Pernes,84,,,,437.0,2023.0,29600.0,,11.03,,nom_exact_unique,,63.25,Unis pour l'avenir de notre village,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+33352,33352,La Réole,33,,,,4487.0,2023.0,19800.0,32.0,12.53,,nom_exact_unique,LDVG,65.95,UN NOUVEL ELAN POUR LA REOLE,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 33529,33529,La Teste-de-Buch,33,,,,27566.0,2023.0,27940.0,11.6,180.2,,nom_exact_unique,LDVD,56.64,POUR LA TESTE-DE-BUCH,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+85294,85294,La Tranche-sur-Mer,85,,,,3136.0,2023.0,28330.0,10.0,17.63,,nom_exact_unique,,69.4,UNIS POUR LA TRANCHE,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+31263,31263,Lagardelle-sur-Lèze,31,,,,3303.0,2023.0,28310.0,7.0,13.78,,nom_exact_unique,,66.96,agissons ensemble pour lagardelle,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+71249,71249,Laives,71,,,,986.0,2023.0,29020.0,,12.62,,nom_exact_unique,,60.23,"Préserver l'essentiel, préparer l'avenir",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 29105,29105,Landivisiau,29,,,,9426.0,2023.0,24850.0,13.0,18.99,,nom_exact_unique,LDVG,39.73,Ensemble pour Landivisiau,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+56098,56098,Lanester,56,,,,23263.0,2023.0,24240.0,16.0,18.37,,nom_exact_unique,LUG,70.47,Lanester ambitions communes,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+33227,33227,Langon,33,,,,7674.0,2023.0,22560.0,21.0,13.71,,code_courant,LDVG,62.69,GUILLEM 2026,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 22113,22113,Lannion,22,,,,20315.0,2023.0,25750.0,16.0,43.91,,nom_exact_unique,LUG,47.87,Lannion Ville écologique et solidaire,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
 02408,02408,Laon,02,,,,24220.0,2023.0,19870.0,31.9,42.0,,nom_exact_unique,LDVC,53.36,"Laon, notre passion commune",2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
 84064,84064,Lapalud,84,,,,3853.0,2023.0,23790.0,18.0,17.37,,nom_exact_unique,LDVD,100.0,"Lapalud, dynamisme et ambition",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 39279,39279,Larnaud,39,,,,608.0,2023.0,26190.0,,10.67,,nom_exact_unique,,100.0,"Une équipe, Des projets : Un village qui avance",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+81140,81140,Lavaur,81,,,,10965.0,2023.0,25490.0,15.0,62.83,,code_courant,LDVD,54.3,LAVAUR L'HEUREUSE !,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+54304,54304,Laxou,54,,,,14771.0,2023.0,26250.0,22.0,15.94,,nom_exact_unique,LDVC,68.81,VIVONS LAXOU,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+68044,68044,Le Bonhomme,68,,,,744.0,2023.0,26930.0,,21.98,,nom_exact_unique,,76.89,ENSEMBLE DANS LA CONTINUITE,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+83031,83031,Le Cannet-des-Maures,83,,,,5140.0,2023.0,25850.0,15.0,73.64,,nom_exact_unique,LDVC,78.28,Jean-Luc LONGOUR LE CANNET POUR TOUS,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+44028,44028,Le Cellier,44,,,,4051.0,2023.0,29370.0,6.0,35.99,,nom_exact_unique,LDVG,54.01,VIVRE LE CELLIER,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
 73081,73081,Le Châtelard,73,,,,686.0,2023.0,25550.0,,18.0,,nom_exact_unique,,100.0,"Au coeur des Bauges, développons ensemble le Châtelard",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+34090,34090,Le Crès,34,,,,9226.0,2023.0,29080.0,10.0,5.84,,nom_exact_unique,LDVD,64.68,AGIR POUR LE CRÈS,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+76322,76322,Le Grand-Quevilly,76,,,,25789.0,2023.0,22660.0,17.8,11.11,,nom_exact_unique,LUG,60.37,"Grand Quevilly, j'y tiens",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+94043,94043,Le Kremlin-Bicêtre,94,,,,24110.0,2023.0,26250.0,20.0,1.54,,nom_exact_unique,LDVD,48.54,Ensemble Changeons le KB,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+97213,97213,Le Lamentin,972,,,,39400.0,2023.0,,,62.32,,nom_exact_unique,LDVG,57.04,LE LAMENTIN PLUS GRAND,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+50326,50326,Le Mesnil-Villeman,50,,,,238.0,2023.0,24350.0,,10.8,,nom_exact_unique,,100.0,LE MESNIL-VILLEMAN NATURELLEMENT,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 44120,44120,Le Pellerin,44,,,,5319.0,2023.0,26610.0,9.0,30.65,,nom_exact_unique,LDVC,54.83,Nous Pellerinais,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+94058,94058,Le Perreux-sur-Marne,94,,,,35260.0,2023.0,35680.0,9.3,3.96,,nom_exact_unique,LUD,75.93,LE PERREUX AVEC VOUS,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+73204,73204,Le Pont-de-Beauvoisin,73,,,,2124.0,2023.0,24030.0,,1.83,,code_courant,,63.0,ECOUTER REALISER AVEC VOUS,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 84092,84092,Le Pontet,84,,,,18386.0,2023.0,21780.0,27.0,10.77,,code_courant,LRN,60.79,Joris Hebrard le Pontet Gagnant,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 35240,35240,Le Rheu,35,,,,9839.0,2023.0,27560.0,12.0,18.89,,nom_exact_unique,LDVG,53.19,Le Rheu Ensemble,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+27638,27638,Le Thuit de l'Oison,27,,,,3827.0,2023.0,28250.0,6.0,15.58,,nom_exact_unique,LDIV,100.0,AGIR POUR L'AVENIR DE NOTRE VILLAGE,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 03306,03306,Le Vernet,03,,,,1919.0,2023.0,28930.0,,10.07,,code_courant,,67.34,"Le Vernet, Aujourd'hui et Demain",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+27684,27684,Le Vieil-Évreux,27,,,,840.0,2023.0,28360.0,,11.57,,nom_exact_unique,,100.0,BIEN VIVRE AU VIEIL EVREUX,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 59340,59340,Leffrinckoucke,59,,,,4078.0,2023.0,26850.0,11.0,7.28,,nom_exact_unique,LDVC,71.78,Une Dynamique pour Leffrinckoucke,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+62498,62498,Lens,62,,,,32920.0,2023.0,18660.0,35.4,11.7,,nom_exact_unique,LUG,50.72,LENS TOUJOURS,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+38001,38001,Les Abrets en Dauphiné,38,,,,6850.0,2023.0,25730.0,11.0,27.41,,nom_exact_unique,LDIV,76.18,"Ensemble, continuons à bâtir l'avenir de notre commune",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+62043,62043,Les Attaques,62,,,,2064.0,2023.0,24960.0,12.0,20.81,,nom_exact_unique,,100.0,Le bien vivre comme engagement,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 97401,97401,Les Avirons,974,,,,11536.0,2023.0,21880.0,28.0,26.27,,nom_exact_unique,LDVC,51.53,AVANÇONS,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+74134,74134,Les Gets,74,,,,1227.0,2023.0,30280.0,,29.98,,nom_exact_unique,,100.0,"LES GETS, VOTRE VILLAGE, VOTRE AVENIR",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+10265,10265,Les Noës-près-Troyes,10,,,,3261.0,2023.0,20440.0,26.0,0.73,,nom_exact_unique,,100.0,"ENSEMBLE, CONTINUONS LES NOES DEMAIN",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+50402,50402,Les Pieux,50,,,,3249.0,2023.0,27970.0,9.0,15.25,,nom_exact_unique,,59.21,"LES PIEUX,ENGAGÉS ENSEMBLE POUR DEMAIN",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+49246,49246,Les Ponts-de-Cé,49,,,,13149.0,2023.0,26690.0,12.0,19.55,,nom_exact_unique,LDVG,84.3,"Les Ponts-de-Cé, l'Avenir Partagé",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 33240,33240,Lesparre-Médoc,33,,,,5872.0,2023.0,21840.0,24.0,36.97,,nom_exact_unique,LDIV,61.3,LA LISTE PLURIELLE LESPARRE 2026,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+33243,33243,Libourne,33,,,,25036.0,2023.0,23480.0,22.6,20.63,,nom_exact_unique,LDVG,65.62,Libourne!,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 77251,77251,Lieusaint,77,,,,14017.0,2023.0,27000.0,14.0,11.97,,code_courant,LUG,89.25,Lieusaint 2026-2032,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 80481,80481,Lihons,80,,,,463.0,2023.0,22070.0,,12.42,,nom_exact_unique,,100.0,"ENSEMBLE, ASSURONS L'AVENIR DE LIHONS",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 94044,94044,Limeil-Brévannes,94,,,,27406.0,2023.0,25110.0,18.6,6.93,,nom_exact_unique,LLR,56.91,LIMEIL-BRÉVANNES EN CONFIANCE AVEC FRANÇOISE LECOUFLE,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
@@ -144,142 +345,450 @@ sans_code:1 - La Bernardière,,La Bernardière,,,,,,,,,,,commune_non_identifiee,
 77258,77258,Lognes,77,,,,15074.0,2023.0,25220.0,17.0,3.37,,nom_exact_unique,LSOC,81.46,LOGNES AU COEUR,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 49307,49307,Loire-Authion,49,,,,16765.0,2023.0,27910.0,5.0,113.66,,nom_exact_unique,LDVC,50.34,Loire-Authion Autrement,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 64348,64348,Lons,64,,,,13606.0,2023.0,27270.0,12.0,11.53,,nom_exact_unique,LLR,69.87,LONS POUR TOUS,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+33249,33249,Lormont,33,,,,25769.0,2023.0,20330.0,29.8,7.36,,nom_exact_unique,LUG,50.75,POUR LORMONT AVEC LORMONT,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+63198,63198,Loubeyrat,63,,,,1437.0,2023.0,28580.0,,23.93,,nom_exact_unique,,58.97,ENSEMBLE POUR LOUBEYRAT,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 86137,86137,Loudun,86,,,,6839.0,2023.0,22700.0,20.0,43.77,,nom_exact_unique,LDVD,64.49,"LOUDUN, AGIR POUR L'AVENIR",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 27375,27375,Louviers,27,,,,18705.0,2023.0,21870.0,26.0,27.06,,nom_exact_unique,LUC,46.79,FIERS DE LOUVIERS,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
 28218,28218,Lucé,28,,,,15921.0,2023.0,21450.0,26.0,6.43,,nom_exact_unique,LDVC,79.41,POUR L'AVENIR DE LUCÉ,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 54328,54328,Ludres,54,,,,5843.0,2023.0,30300.0,6.0,8.18,,nom_exact_unique,LDVD,68.27,LUDRES AVENIR,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 18133,18133,Lunery,18,,,,1486.0,2023.0,23500.0,,32.87,,nom_exact_unique,,100.0,BIEN VIVRE DANS MA COMMUNE,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+sans_code:1 - Lure (70204),,Lure (70204),,,,,,,,,,,commune_non_identifiee,,,,,,,commune_non_identifiee
 86139,86139,Lusignan,86,,,,2544.0,2023.0,24330.0,15.0,37.82,,nom_exact_unique,,66.95,Bien vivre à Lusignan,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+68195,68195,Lutterbach,68,,,,6851.0,2023.0,26080.0,16.0,8.56,,nom_exact_unique,LDVC,100.0,Reussir ensemble Lutterbach,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+74157,74157,Lyaud,74,,,,1780.0,2023.0,35410.0,,9.17,,nom_exact_unique,,100.0,Vivre et Agir Ensemble au Lyaud,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 sans_code:1 - Lyon - 2e arrondissement,,Lyon - 2e arrondissement,,,,,,,,,,,commune_non_identifiee,,,,,,,commune_non_identifiee
 sans_code:1 - Lyon - 7e arrondissement,,Lyon - 7e arrondissement,,,,,,,,,,,commune_non_identifiee,,,,,,,commune_non_identifiee
+74159,74159,Magland,74,,,,3220.0,2023.0,28640.0,8.0,40.32,,nom_exact_unique,,100.0,MAGLAND ENSEMBLE 2026 ESPRIT VILLAGE,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+95355,95355,Magny-en-Vexin,95,,,,5779.0,2023.0,26490.0,15.0,14.02,,nom_exact_unique,LDVD,48.88,VIVONS MAGNY,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+70321,70321,Magny-Vernois,70,,,,1372.0,2023.0,27180.0,,6.38,,nom_exact_unique,,58.26,ENSEMBLE POUR MAGNY-VERNOIS,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+28229,28229,Mainvilliers,28,,,,10629.0,2023.0,23140.0,23.0,11.92,,nom_exact_unique,LDVG,83.42,MAINVILLIERS AVEC VOUS ET POUR VOUS,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+sans_code:1 - Mairie de Brie-Comte-Robert,,Mairie de Brie-Comte-Robert,,,,,,,,,,,commune_non_identifiee,,,,,,,commune_non_identifiee
 sans_code:1 - Mairie de Capesterre-Belle-Eau,,Mairie de Capesterre-Belle-Eau,,,,,,,,,,,commune_non_identifiee,,,,,,,commune_non_identifiee
 sans_code:1 - Mairie de Fontenay-aux-Roses,,Mairie de Fontenay-aux-Roses,,,,,,,,,,,commune_non_identifiee,,,,,,,commune_non_identifiee
 sans_code:1 - Mairie de Levallois-Perret,,Mairie de Levallois-Perret,,,,,,,,,,,commune_non_identifiee,,,,,,,commune_non_identifiee
 sans_code:1 - Mairie de Lomme,,Mairie de Lomme,,,,,,,,,,,commune_non_identifiee,,,,,,,commune_non_identifiee
 sans_code:1 - Mairie de Mazamet,,Mairie de Mazamet,,,,,,,,,,,commune_non_identifiee,,,,,,,commune_non_identifiee
+sans_code:1 - Mairie de Montreuil,,Mairie de Montreuil,,,,,,,,,,,commune_non_identifiee,,,,,,,commune_non_identifiee
+sans_code:1 - Mairie de Perenchies,,Mairie de Perenchies,,,,,,,,,,,commune_non_identifiee,,,,,,,commune_non_identifiee
+sans_code:1 - Mairie de Portes-lès-Valence,,Mairie de Portes-lès-Valence,,,,,,,,,,,commune_non_identifiee,,,,,,,commune_non_identifiee
 sans_code:1 - Mairie de Valserhône,,Mairie de Valserhône,,,,,,,,,,,commune_non_identifiee,,,,,,,commune_non_identifiee
 sans_code:1 - Mairie de Wattrelos,,Mairie de Wattrelos,,,,,,,,,,,commune_non_identifiee,,,,,,,commune_non_identifiee
+sans_code:1 - Mairie déléguée - Cherbourg-Octeville,,Mairie déléguée - Cherbourg-Octeville,,,,,,,,,,,commune_non_identifiee,,,,,,,commune_non_identifiee
+sans_code:1 - Mairie déléguée - Costes,,Mairie déléguée - Costes,,,,,,,,,,,commune_non_identifiee,,,,,,,commune_non_identifiee
 sans_code:1 - Mairie déléguée - Oucques-la-Nouvelle,,Mairie déléguée - Oucques-la-Nouvelle,,,,,,,,,,,commune_non_identifiee,,,,,,,commune_non_identifiee
+44088,44088,Maisdon-sur-Sèvre,44,,,,3095.0,2023.0,27280.0,6.0,17.45,,nom_exact_unique,,100.0,Ensemble construire pour Demain,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+62548,62548,Marck,62,,,,10467.0,2023.0,25410.0,12.0,31.55,,nom_exact_unique,LLR,80.13,"Ensemble, fiers de Marck !",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+91363,91363,Marcoussis,91,,,,8618.0,2023.0,32750.0,9.0,16.8,,nom_exact_unique,LUG,100.0,Marcoussis naturellement,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+67282,67282,Marlenheim,67,,,,4185.0,2023.0,28720.0,8.0,14.59,,nom_exact_unique,LDVD,56.73,Unis pour Marlenheim,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 78372,78372,Marly-le-Roi,78,,,,16756.0,2023.0,35970.0,6.0,6.54,,nom_exact_unique,LDVC,35.91,Oxygène Demain Marly le Roi,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
 59386,59386,Marquette-lez-Lille,59,,,,12622.0,2023.0,26690.0,12.0,4.86,,nom_exact_unique,LDVD,100.0,"Marquette, Coeur de vie",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+73153,73153,Marthod,73,,,,1346.0,2023.0,29160.0,,14.78,,nom_exact_unique,,70.33,"Marthod, une âme, une dynamique",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 13056,13056,Martigues,13,,,,48298.0,2023.0,25120.0,20.1,71.44,,nom_exact_unique,LDVG,44.14,GABY CHARROUX POUR MARTIGUES !,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+82105,82105,Mas-Grenier,82,,,,1282.0,2023.0,25740.0,,24.66,,nom_exact_unique,,66.67,Agir Ensemble pour Mas Grenier,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 53147,53147,Mayenne,53,,,,12883.0,2023.0,24830.0,15.0,19.88,,nom_exact_unique,LDVC,58.82,MAYENNE S'ECRIT ENSEMBLE,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 84072,84072,Mazan,84,,,,6285.0,2023.0,26770.0,13.0,37.92,,nom_exact_unique,LDVC,49.74,S'unir pour réussir,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
 77288,77288,Melun,77,,,,45995.0,2023.0,21310.0,27.8,8.04,,nom_exact_unique,LDVC,51.7,"MELUN, TERRE D'AVENIRS",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+48095,48095,Mende,48,,,,12464.0,2023.0,25380.0,14.0,36.56,,nom_exact_unique,LDVD,52.5,Choisissons Mende Pour un Nouveau Souffle,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+06083,06083,Menton,06,,,,30604.0,2023.0,25700.0,17.2,14.05,,nom_exact_unique,LUXD,49.09,Masson Pour Menton,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
 59400,59400,Merville,59,,,,9808.0,2023.0,23420.0,17.0,26.96,,code_courant,LDVC,61.03,Merville en grand,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 62573,62573,Meurchin,62,,,,3691.0,2023.0,24130.0,15.0,4.64,,nom_exact_unique,LDVG,67.62,"MEURCHIN, NOTRE AVENIR COMMUN",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 89257,89257,Migennes,89,,,,6688.0,2023.0,19720.0,30.0,16.58,,nom_exact_unique,LLR,39.8,POUR L'AVENIR DE MIGENNES,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
 33284,33284,Mios,33,,,,12043.0,2023.0,28780.0,7.0,137.41,,nom_exact_unique,LDVG,65.45,100% MIOS,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+13063,13063,Miramas,13,,,,26203.0,2023.0,22050.0,25.1,25.74,,nom_exact_unique,LDVG,57.45,POUR MIRAMAS,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 01249,01249,Miribel,01,,,,10395.0,2023.0,29650.0,13.0,24.49,,code_courant,LDIV,39.85,MIRIBEL AU COEUR,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
 67300,67300,Molsheim,67,,,,9318.0,2023.0,26460.0,13.0,10.85,,nom_exact_unique,LDIV,100.0,"Molsheim, le choix de l'avenir",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 14437,14437,Mondeville,14,,,,10331.0,2023.0,24250.0,15.0,9.05,,code_courant,LDVG,63.7,"A vos côtés, au quotidien",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 44100,44100,Monnières,44,,,,2388.0,2023.0,27170.0,7.0,9.78,,code_courant,,100.0,"MONNIERES,CE QUI NOUS LIE",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+sans_code:1 - Mons-en-Baroeul,,Mons-en-Baroeul,,,,,,,,,,,commune_non_identifiee,,,,,,,commune_non_identifiee
+40192,40192,Mont-de-Marsan,40,,,,31592.0,2023.0,24650.0,17.4,36.88,,nom_exact_unique,LUG,37.96,MONT-DE-MARSAN AUTREMENT,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
 76451,76451,Mont-Saint-Aignan,76,,,,20165.0,2023.0,31640.0,14.0,7.94,,nom_exact_unique,LDVD,56.37,J'AIME MONT-SAINT-AIGNAN,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 54382,54382,Mont-Saint-Martin,54,,,,9361.0,2023.0,19910.0,34.0,8.8,,code_courant,LDIV,57.79,MONT SAINT MARTIN LIBRE,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 74189,74189,Mont-Saxonnex,74,,,,1622.0,2023.0,32990.0,,26.28,,nom_exact_unique,,51.71,MONT VILLAGE 2026,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+85146,85146,Montaigu-Vendée,85,,,,21134.0,2023.0,27250.0,6.4,116.65,,nom_exact_unique,LDVD,72.6,"Montaigu-Vendée, Une Ambition Partagée",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+45208,45208,Montargis,45,,,,14825.0,2023.0,18280.0,38.0,4.46,,nom_exact_unique,LRN,34.64,AIMER MONTARGIS,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
 60414,60414,Montataire,60,,,,14257.0,2023.0,19240.0,32.0,10.66,,nom_exact_unique,LUG,77.59,Citoyen.ne.s rassemblé.e.s pour Montataire,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 24288,24288,Montazeau,24,,,,292.0,2023.0,26500.0,,13.78,,nom_exact_unique,,100.0,ENSEMBLE POUR MONTAZEAU,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+31364,31364,Montberon,31,,,,3158.0,2023.0,30430.0,6.0,6.35,,nom_exact_unique,,65.7,"Ensemble, cultivons l'avenir",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 42147,42147,Montbrison,42,,,,16123.0,2023.0,25330.0,14.0,16.33,,nom_exact_unique,LDVD,73.97,CONTINUONS ENSEMBLE,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+42148,42148,Montchal,42,,,,512.0,2023.0,25450.0,,8.84,,nom_exact_unique,,100.0,Montchal construisons l'avenir,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 78418,78418,Montesson,78,,,,14549.0,2023.0,36630.0,7.0,7.36,,nom_exact_unique,LDVD,49.31,MONTESSON AGISSONS ENSEMBLE,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+34169,34169,Montferrier-sur-Lez,34,,,,4135.0,2023.0,38560.0,7.0,7.7,,nom_exact_unique,LDIV,42.92,Pour Montferrier ! Montferrier vous appartient,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+35188,35188,Montfort-sur-Meu,35,,,,6810.0,2023.0,27390.0,9.0,14.02,,nom_exact_unique,LDVD,63.96,Montfort citoyenne,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+35189,35189,Montgermont,35,,,,3827.0,2023.0,29960.0,10.0,4.67,,nom_exact_unique,LDVG,46.98,AGIR ENSEMBLE POUR MONTGERMONT,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
 78423,78423,Montigny-le-Bretonneux,78,,,,32465.0,2023.0,34050.0,8.9,11.65,,nom_exact_unique,LDVD,72.53,MONTIGNY ENSEMBLE,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+95424,95424,Montigny-lès-Cormeilles,95,,,,22457.0,2023.0,24460.0,20.3,4.07,,nom_exact_unique,LUG,64.18,ENSEMBLE POUR MONTIGNY,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+57480,57480,Montigny-lès-Metz,57,,,,21718.0,2023.0,24490.0,20.4,6.7,,nom_exact_unique,LDVC,81.49,MONTIGNY AVANCE,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+82130,82130,Montjoi,82,,,,172.0,2023.0,28560.0,,14.67,,code_courant,,100.0,"Votre voix, notre commune",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+04130,04130,Montlaux,04,,,,209.0,2023.0,21200.0,,19.75,,nom_exact_unique,,75.0,Ensemble poursuivons notre élan pour Montlaux,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+95427,95427,Montmagny,95,,,,15105.0,2023.0,23890.0,23.0,2.91,,nom_exact_unique,LDVG,49.8,MONTMAGNY UN NOUVEAU DEPART,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
 49214,49214,Montreuil-Juigné,49,,,,7808.0,2023.0,27720.0,7.0,13.81,,nom_exact_unique,LDVC,89.26,energies citoyennes,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+77307,77307,Montévrain,77,,,,15687.0,2023.0,30410.0,10.0,5.44,,nom_exact_unique,LDIV,47.67,DEMAIN MONTÉVRAIN 2026,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
 77316,77316,Moret-Loing-et-Orvanne,77,,,,12810.0,2023.0,30010.0,8.0,33.4,,nom_exact_unique,LDVG,55.7,"MLO TERRE DE VIE, TERRE D'AVENIR",2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+74190,74190,Morillon,74,,,,719.0,2023.0,29330.0,,14.51,,nom_exact_unique,,54.93,AGIR ENSEMBLE POUR MORILLON,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+29151,29151,Morlaix,29,,,,15194.0,2023.0,23610.0,21.0,24.82,,nom_exact_unique,LUG,64.76,Morlaix Ensemble,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+74191,74191,Morzine,74,,,,2658.0,2023.0,30280.0,9.0,44.1,,nom_exact_unique,,63.35,MORZINE AVORIAZ AVEC VOUS,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+16233,16233,Mosnac-Saint-Simeux,16,,,,950.0,2023.0,26750.0,,15.73,,code_courant,,100.0,BIEN VIVRE A MOSNAC SAINT SIMEUX,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+77320,77320,Mouroux,77,,,,5810.0,2023.0,27860.0,8.0,16.77,,nom_exact_unique,LDIV,58.31,MOUROUX AVANCE POUR TOUS,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+95436,95436,Mours,95,,,,1693.0,2023.0,31650.0,,2.45,,nom_exact_unique,,67.13,"MOURS, NATURELLEMENT TOURNEE VERS LE FUTUR !",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+59421,59421,Mouvaux,59,,,,13369.0,2023.0,32540.0,9.0,4.17,,nom_exact_unique,LDVD,54.91,MOUVAUX a de l'avenir avec Eric DURAND,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+68224,68224,Mulhouse,68,,,,104978.0,2023.0,18680.0,36.5,22.18,,nom_exact_unique,LDVC,24.07,Liste Citoyenne Pour Vous Pour Mulhouse Marquet 2026,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
 34178,34178,Murviel-lès-Béziers,34,,,,3000.0,2023.0,23970.0,19.0,32.36,,nom_exact_unique,,68.53,UN NOUVEL ELAN POUR MURVIEL,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 34157,34157,Mèze,34,,,,12669.0,2023.0,24180.0,20.0,34.59,,nom_exact_unique,LDVC,69.75,AGIR POUR MÈZE AVEC THIERRY BAËZA 2026 2032,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+54359,54359,Méhoncourt,54,,,,240.0,2023.0,27820.0,,7.87,,nom_exact_unique,,55.35,POUR UNE MAIRIE QUI VOUS RESSEMBLE ET NOUS RASSEMBLE,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 11262,11262,Narbonne,11,,,,57587.0,2023.0,22220.0,25.9,172.96,,nom_exact_unique,LDVD,59.16,Nouveau Narbonne 2026,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
 41158,41158,Naveil,41,,,,2442.0,2023.0,27150.0,8.0,13.28,,nom_exact_unique,,100.0,"NAVEIL, UNE COMMUNE DYNAMIQUE, UN AVENIR ENSEMBLE",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+59422,59422,Naves,59,,,,620.0,2023.0,26610.0,,5.19,,code_courant,,62.0,NAVES ENSEMBLE 2026,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+78442,78442,Neauphle-le-Château,78,,,,3250.0,2023.0,36830.0,5.0,2.15,,nom_exact_unique,,43.38,OUI A NEAUPHLE,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+77333,77333,Nemours,77,,,,12889.0,2023.0,21490.0,25.0,10.83,,nom_exact_unique,LLR,51.27,Nemours Toujours !,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+62604,62604,Neufchâtel-Hardelot,62,,,,4115.0,2023.0,28640.0,11.0,20.85,,nom_exact_unique,LDVC,53.17,UNIS VERS DEMAIN,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+92051,92051,Neuilly-sur-Seine,92,,,,59538.0,2023.0,56030.0,7.5,3.73,,nom_exact_unique,LDVD,64.57,FROMANTIN 2026,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 74200,74200,Neuvecelle,74,,,,3256.0,2023.0,42290.0,6.0,4.0,,nom_exact_unique,,64.36,"NEUVECELLE, AGIR, SOUTENIR ET VIVRE",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 58194,58194,Nevers,58,,,,33085.0,2023.0,21900.0,26.0,17.33,,nom_exact_unique,LDVC,44.79,Nevers à venir,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+53165,53165,Niafles,53,,,,344.0,2023.0,27460.0,,8.0,,nom_exact_unique,,100.0,BIEN VIVRE ENSEMBLE A NIAFLES,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 sans_code:1 - Noeux-les-Mines,,Noeux-les-Mines,,,,,,,,,,,commune_non_identifiee,,,,,,,commune_non_identifiee
 60463,60463,Nogent-sur-Oise,60,,,,21907.0,2023.0,19370.0,32.6,7.46,,nom_exact_unique,LDVC,41.84,J'AIME NOGENT,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+60464,60464,Nointel,60,,,,1170.0,2023.0,28300.0,,9.35,,code_courant,,59.0,NOINTEL A VENIR,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+85163,85163,Noirmoutier-en-l'Île,85,,,,4505.0,2023.0,27310.0,11.0,19.59,,nom_exact_unique,LDVD,55.13,ENGAGÉS POUR NOIRMOUTIER,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+93051,93051,Noisy-le-Grand,93,,,,72978.0,2023.0,26370.0,18.7,12.95,,nom_exact_unique,LDVC,34.83,Projet Citoyen,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+77339,77339,Noisy-sur-École,77,,,,1797.0,2023.0,37060.0,,29.91,,nom_exact_unique,,51.44,"ENSEMBLE, POUR UN AVENIR RAISONNÉ",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 27441,27441,Notre-Dame-d'Épine,27,,,,67.0,2023.0,,,1.7,,nom_exact_unique,,100.0,NOTRE DAME D EPINE,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 67348,67348,Obernai,67,,,,12587.0,2023.0,27250.0,11.0,25.69,,nom_exact_unique,LDVD,59.19,OBERNAI NOTRE COEUR BAT ICI,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
 83090,83090,Ollioules,83,,,,14568.0,2023.0,28010.0,14.0,19.89,,nom_exact_unique,LLR,67.07,Robert Bénéventi Ollioules pour tous 2026,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 63263,63263,Orcines,63,,,,3609.0,2023.0,32230.0,5.0,42.73,,nom_exact_unique,LDVG,55.47,Vivons Orcines,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 94054,94054,Orly,94,,,,24658.0,2023.0,21560.0,26.5,6.69,,nom_exact_unique,LDVG,52.94,"Engagés pour Orly, utiles pour vous",2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
 44114,44114,Orvault,44,,,,28534.0,2023.0,30410.0,11.3,27.67,,nom_exact_unique,LDVD,52.55,Un nouvel état d'esprit pour Orvault,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+49126,49126,Orée d'Anjou,49,,,,17162.0,2023.0,25770.0,7.0,156.34,,nom_exact_unique,LDIV,42.88,"OREE D'ANJOU, LE LIEN QUI NOUS RASSEMBLE",2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+95476,95476,Osny,95,,,,17954.0,2023.0,29260.0,14.0,12.52,,nom_exact_unique,LDIV,55.22,OSNY ENSEMBLE VERS LE FUTUR,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 62643,62643,Outreau,62,,,,13138.0,2023.0,21970.0,19.0,7.09,,nom_exact_unique,LDVC,53.08,OUTREAU C'EST VOUS,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+35210,35210,Pacé,35,,,,11703.0,2023.0,32050.0,7.0,34.94,,code_courant,LDVD,48.44,PACÉ ENSEMBLE 2026,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+93055,93055,Pantin,93,,,,61929.0,2023.0,21820.0,28.9,5.01,,nom_exact_unique,LDVG,42.1,PANTIN AU COEUR,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
 33312,33312,Parempuyre,33,,,,10672.0,2023.0,27370.0,10.0,21.8,,nom_exact_unique,LDVD,45.07,PAREMPUYRE AVENIR,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+40217,40217,Parentis-en-Born,40,,,,7586.0,2023.0,26360.0,8.0,111.55,,nom_exact_unique,LDVC,54.35,UNION CITOYENNE POUR PARENTIS,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 32307,32307,Pavie,32,,,,2566.0,2023.0,27370.0,8.0,24.67,,nom_exact_unique,,100.0,ENSEMBLE POUR PAVIE,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+31410,31410,Pechbonnieu,31,,,,4922.0,2023.0,30000.0,8.0,7.52,,nom_exact_unique,LDVG,67.43,"Pechbonnieu pour vous, avec vous",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+84088,84088,Pernes-les-Fontaines,84,,,,10504.0,2023.0,27370.0,12.0,51.12,,nom_exact_unique,LDVD,59.55,Pernes Ensemble,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+76618,76618,Petit-Caux,76,,,,9513.0,2023.0,26050.0,9.0,91.11,,nom_exact_unique,LDVC,56.49,Petit-Caux le coeur de nos villages,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+97405,97405,Petite-Île,974,,,,13067.0,2023.0,19110.0,36.0,33.93,,nom_exact_unique,LDVC,79.36,"PETITE-ILE, NOTRE FORCE COMMUNE",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 68256,68256,Pfastatt,68,,,,10314.0,2023.0,26270.0,14.0,5.24,,nom_exact_unique,LDVD,56.71,PFASTATT AVENIR,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+31417,31417,Pibrac,31,,,,8977.0,2023.0,34480.0,7.0,25.86,,nom_exact_unique,LDIV,56.23,Demain Pibrac 2026,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 29160,29160,Plabennec,29,,,,8686.0,2023.0,27400.0,6.0,50.43,,nom_exact_unique,LDVD,37.37,En avant avec vous,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+31424,31424,Plaisance-du-Touch,31,,,,21079.0,2023.0,29270.0,11.8,26.53,,nom_exact_unique,LDVG,44.26,Plaisance citoyenne,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
 78490,78490,Plaisir,78,,,,31811.0,2023.0,28640.0,13.5,18.68,,nom_exact_unique,LDVC,41.69,"PLAISIR, CŒUR DE VIE",2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+56162,56162,Ploemeur,56,,,,18872.0,2023.0,30420.0,7.0,39.72,,nom_exact_unique,LDVC,61.13,PASSIONNEMENT PLOEMEUR,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+29185,29185,Plouescat,29,,,,3554.0,2023.0,25330.0,12.0,14.79,,nom_exact_unique,LDVC,50.22,Ensemble pour Plouescat,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+22215,22215,Ploufragan,22,,,,11507.0,2023.0,25330.0,13.0,27.06,,nom_exact_unique,LUG,64.69,"Ploufragan pour vous, avec vous",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+29193,29193,Plougourvest,29,,,,1522.0,2023.0,25330.0,,14.07,,nom_exact_unique,,100.0,Ensemble pour Plougourvest,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+29212,29212,Plouzané,29,,,,13567.0,2023.0,28140.0,8.0,33.14,,nom_exact_unique,LDVD,60.85,Plouzane passionnement !,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 22174,22174,Pléboulle,22,,,,721.0,2023.0,26720.0,,14.1,,nom_exact_unique,,100.0,"ENSEMBLE, CONSTRUISONS PLÉBOULLE",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+22187,22187,Plérin,22,,,,14425.0,2023.0,28670.0,9.0,27.72,,nom_exact_unique,LDVD,45.34,"PLÉRIN, la volonté commune",2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+22202,22202,Plévin,22,,,,754.0,2023.0,23470.0,,27.36,,nom_exact_unique,,100.0,BIEN VIVRE A PLEVIN,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+51436,51436,Pogny,51,,,,894.0,2023.0,29380.0,,14.05,,nom_exact_unique,,100.0,Transmettre aujourd'hui pour construire demain,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 78498,78498,Poissy,78,,,,40983.0,2023.0,27030.0,18.0,13.28,,nom_exact_unique,LDVD,52.96,ENSEMBLE POUR POISSY,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+86194,86194,Poitiers,86,,,,89916.0,2023.0,22350.0,27.4,42.11,,nom_exact_unique,LDVC,47.32,"Anthony BROTTIER Notre priorité, c'est vous !",2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
 77373,77373,Pontault-Combault,77,,,,39096.0,2023.0,27700.0,12.8,13.64,,nom_exact_unique,LDVG,63.15,Ensemble pour Pontault-Combault,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 56178,56178,Pontivy,56,,,,14640.0,2023.0,24460.0,17.0,24.85,,nom_exact_unique,LDVD,56.88,PONTIVY COMMENCE AVEC VOUS - Soizic PERRAULT,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+60510,60510,Porcheux,60,,,,677.0,2023.0,27510.0,,4.71,,nom_exact_unique,,52.12,"PORCHEUX, CONTINUONS UNIS !",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+44132,44132,Pornichet,44,,,,12800.0,2023.0,31310.0,8.0,12.67,,nom_exact_unique,LDVD,71.03,PORNICHET AVANT TOUT,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 2A247,2A247,Porto-Vecchio,2A,,,,11198.0,2023.0,22950.0,26.0,168.65,,nom_exact_unique,LREG,50.6,PÀ PORTIVECHJU,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 71356,71356,Pouilloux,71,,,,946.0,2023.0,25910.0,,18.4,,nom_exact_unique,,100.0,Engagés et déterminés pour Pouilloux,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+79216,79216,Prahecq,79,,,,2252.0,2023.0,27300.0,7.0,24.95,,nom_exact_unique,,100.0,PRAHECQ POURSUIVONS DEMAIN,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 07186,07186,Privas,07,,,,8538.0,2023.0,22810.0,24.0,12.14,,nom_exact_unique,LDVD,44.43,PASSION PRIVAS,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+60515,60515,Pronleroy,60,,,,365.0,2023.0,27780.0,,8.97,,nom_exact_unique,,61.54,ENSEMBLE POUR DEMAIN,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 77379,77379,Provins,77,,,,11632.0,2023.0,21450.0,28.0,14.72,,nom_exact_unique,LLR,59.98,OLIVIER LAVENKA - AIMONS PROVINS,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 74218,74218,Publier,74,,,,7864.0,2023.0,34680.0,8.0,8.92,,nom_exact_unique,LDVD,100.0,UNIS POUR PUBLIER AMPHION,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+51450,51450,Puisieulx,51,,,,466.0,2023.0,33310.0,,9.07,,nom_exact_unique,,100.0,ENSEMBLE POUR PUISIEULX,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+54437,54437,Pulligny,54,,,,1155.0,2023.0,27820.0,,9.3,,nom_exact_unique,,66.32,S'engager pour Pulligny,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 92062,92062,Puteaux,92,,,,44002.0,2023.0,35160.0,11.6,3.19,,nom_exact_unique,LUD,72.35,Puteaux au coeur,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+16271,16271,Puymoyen,16,,,,2403.0,2023.0,31390.0,5.0,7.26,,nom_exact_unique,,55.14,"Puymoyen demain, avec vous,pour vous",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+29232,29232,Quimper,29,,,,64385.0,2023.0,25490.0,14.5,84.45,,nom_exact_unique,LUG,49.82,Quimper ensemble,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
 59484,59484,Quiévrechain,59,,,,5949.0,2023.0,18600.0,33.0,4.71,,nom_exact_unique,LDVD,61.25,"Quiévrechain, plus belle, plus forte, plus fière !",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+29229,29229,Quéménéven,29,,,,1119.0,2023.0,25080.0,,28.21,,nom_exact_unique,,100.0,"Quéménéven, une commune d'avenir",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+59491,59491,Raismes,59,,,,12199.0,2023.0,20000.0,30.0,33.31,,nom_exact_unique,LCOM,66.62,RAISMES AU COEUR,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+78517,78517,Rambouillet,78,,,,27724.0,2023.0,31530.0,9.0,35.19,,nom_exact_unique,LDVD,52.72,RAMBOUILLET POUR VOUS,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
 31446,31446,Ramonville-Saint-Agne,31,,,,15158.0,2023.0,27310.0,19.0,6.46,,nom_exact_unique,LDVC,53.39,Ramonville et vous,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+84096,84096,Rasteau,84,,,,813.0,2023.0,26760.0,,18.81,,nom_exact_unique,,100.0,"Rasteau, un village, un avenir",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+62692,62692,Rebergues,62,,,,403.0,2023.0,24490.0,,4.74,,nom_exact_unique,,100.0,Ensemble pour le Rebergues de demain,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 74220,74220,Reignier-Ésery,74,,,,8464.0,2023.0,39010.0,9.0,25.08,,nom_exact_unique,LDVD,67.7,Réunis pour Reignier-Esery,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 44143,44143,Rezé,44,,,,43556.0,2023.0,26580.0,14.1,13.78,,nom_exact_unique,LDVG,53.41,"Rezé citoyenne, une gauche unie et solidaire",2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
 68271,68271,Riedisheim,68,,,,12200.0,2023.0,29110.0,12.0,6.96,,nom_exact_unique,LDVC,56.61,AGIR,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 40243,40243,Rion-des-Landes,40,,,,3142.0,2023.0,24260.0,11.0,134.06,,nom_exact_unique,,100.0,RION 2026 : L'ÉNERGIE DE TOUT UN VILLAGE,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+42184,42184,Riorges,42,,,,11139.0,2023.0,25200.0,13.0,15.51,,nom_exact_unique,LSOC,57.41,RIORGES L'AVENIR ENSEMBLE,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 05119,05119,Risoul,05,,,,664.0,2023.0,26860.0,,30.34,,nom_exact_unique,,100.0,"RISOUL, UNE COMMUNE QUI NOUS RASSEMBLE",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+42186,42186,Rive-de-Gier,42,,,,15242.0,2023.0,21750.0,25.0,7.33,,nom_exact_unique,LDVD,50.61,RIV'@VENIR,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+80674,80674,Rivery,80,,,,3636.0,2023.0,26090.0,15.0,6.37,,nom_exact_unique,LDVG,100.0,"RIVERY, ENSEMBLE ""AU COEUR D'UNE VILLE"" EN MOUVEMENT",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+97221,97221,Rivière-Salée,972,,,,11829.0,2023.0,,,39.38,,nom_exact_unique,LDVD,62.36,RASSEMBLEMENT SALEEN,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 68278,68278,Rixheim,68,,,,14380.0,2023.0,29340.0,11.0,19.53,,nom_exact_unique,LDVC,100.0,RIXHEIM VIVRE ENSEMBLE 2026,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 12202,12202,Rodez,12,,,,23981.0,2023.0,24800.0,17.4,11.18,,nom_exact_unique,LDVC,49.12,"RODEZ POUR LA VIE, EN PARTAGE !",2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+77390,77390,Roissy-en-Brie,77,,,,23229.0,2023.0,27060.0,13.5,13.65,,nom_exact_unique,LDVC,66.62,Roissy unie vers l'avenir,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+sans_code:1 - Romagné,,Romagné,,,,,,,,,,,homonymie,,,,,,,commune_non_identifiee
 10323,10323,Romilly-sur-Seine,10,,,,14959.0,2023.0,19520.0,32.0,25.32,,nom_exact_unique,LDVC,36.25,"TOUS UNIS, RÉVEILLONS ROMILLY !",2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+06105,06105,Roquefort-les-Pins,06,,,,7292.0,2023.0,38940.0,7.0,21.53,,nom_exact_unique,LDIV,50.47,Choisir Roquefort !,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+48130,48130,Rousses,48,,,,115.0,2023.0,,,22.38,,nom_exact_unique,,52.63,NOTRE MOTIVATION ET NOS EXPERIENCES AU SERVICE DE ROUSSES,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+54464,54464,Rouves,54,,,,100.0,2023.0,,,3.69,,nom_exact_unique,,100.0,"ROUVES, ENSEMBLE",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 35247,35247,Roz-sur-Couesnon,35,,,,1059.0,2023.0,24150.0,,25.86,,nom_exact_unique,,100.0,Ensemble pour notre Territoire,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+77395,77395,Rumont,77,,,,125.0,2023.0,31540.0,,6.61,,code_courant,,100.0,POUR RUMONT,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+57565,57565,Rédange,57,,,,1014.0,2023.0,38240.0,,5.5,,nom_exact_unique,,100.0,"REDANGE, POUR VOUS !",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+91534,91534,Saclay,91,,,,4437.0,2023.0,37900.0,6.0,13.65,,nom_exact_unique,LDVD,54.67,Générations Saclay,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+38353,38353,Saint-Alban-du-Rhône,38,,,,965.0,2023.0,28280.0,,3.56,,nom_exact_unique,,100.0,ENSEMBLE POUR SAINT ALBAN,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 59526,59526,Saint-Amand-les-Eaux,59,,,,15974.0,2023.0,23310.0,19.0,33.81,,nom_exact_unique,LDVG,51.06,ENSEMBLE SAINT-AMAND AU COEUR,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+38357,38357,Saint-André-le-Gaz,38,,,,2754.0,2023.0,27230.0,8.0,8.89,,nom_exact_unique,,62.41,AGIR POUR SAINT ANDRE LE GAZ,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+33376,33376,Saint-Aubin-de-Médoc,33,,,,7769.0,2023.0,34760.0,6.0,34.72,,nom_exact_unique,LDVD,100.0,AGIR POUR SAINT-AUBIN,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+63322,63322,Saint-Beauzire,63,,,,2210.0,2023.0,28760.0,5.0,16.08,,code_courant,,55.23,AGIR AVEC VOUS ET POUR VOUS,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 44154,44154,Saint-Brevin-les-Pins,44,,,,14541.0,2023.0,28760.0,8.0,19.29,,nom_exact_unique,LDVC,53.29,ENGAGÉS POUR SAINT-BREVIN,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+39478,39478,Saint-Claude,39,,,,8386.0,2023.0,22680.0,22.0,70.19,,code_courant,LDVG,61.08,UN NOUVEAU SOUFFLE,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
 92064,92064,Saint-Cloud,92,,,,29855.0,2023.0,45740.0,7.7,7.56,,nom_exact_unique,LUD,56.08,Mon Parti c'est Saint-Cloud,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+03224,03224,Saint-Clément,03,,,,284.0,2023.0,21130.0,,25.98,,code_courant,,100.0,SAINT CLEMENT NOUS RASSEMBLE,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 37214,37214,Saint-Cyr-sur-Loire,37,,,,17029.0,2023.0,30370.0,9.0,13.5,,nom_exact_unique,LDVD,73.83,SAINT CYR NOTRE AMBITION !,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+33393,33393,Saint-Denis-de-Pile,33,,,,5955.0,2023.0,24380.0,17.0,28.27,,nom_exact_unique,LDVG,73.6,Saint Denis de Pile Terre d'avenir,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 45274,45274,Saint-Denis-en-Val,45,,,,7766.0,2023.0,30240.0,8.0,17.11,,nom_exact_unique,LDIV,44.9,FAISONS VIVRE SAINT-DENIS-EN-VAL ENSEMBLE,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
 88413,88413,Saint-Dié-des-Vosges,88,,,,19251.0,2023.0,20860.0,29.0,46.15,,nom_exact_unique,LDVD,49.82,"Saint-Dié-des-Vosges, une ville qui bouge avec Bruno TOUSSAINT",2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+30248,30248,Saint-Dézéry,30,,,,457.0,2023.0,25660.0,,6.01,,nom_exact_unique,,100.0,Au coeur de Saint-Dézéry,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+31483,31483,Saint-Gaudens,31,,,,12139.0,2023.0,21660.0,26.0,27.35,,nom_exact_unique,LDIV,58.11,SAINT-GAUDENS ENSEMBLE,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+69204,69204,Saint-Genis-Laval,69,,,,21212.0,2023.0,30480.0,11.7,12.92,,nom_exact_unique,LDVD,39.43,SAINT-GENIS AU COEUR,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
 30255,30255,Saint-Geniès-de-Malgoirès,30,,,,3225.0,2023.0,23370.0,22.0,11.54,,nom_exact_unique,,52.57,SAINT GENIÈS UN NOUVEL ÉLAN,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 17337,17337,Saint-Georges-d'Oléron,17,,,,4067.0,2023.0,25140.0,15.0,46.55,,nom_exact_unique,LDVD,50.27,Allez Saint-Georges 2026,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 03236,03236,Saint-Germain-des-Fossés,03,,,,3579.0,2023.0,23240.0,19.0,8.3,,nom_exact_unique,LDVD,80.34,"SAINT-GERMAIN,LA VILLE QU' ON AIME",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+78551,78551,Saint-Germain-en-Laye,78,,,,45931.0,2023.0,37970.0,9.5,51.94,,nom_exact_unique,LDVD,65.98,Union pour Saint-Germain Fourqueux,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+19207,19207,Saint-Germain-les-Vergnes,19,,,,1153.0,2023.0,27740.0,,19.15,,nom_exact_unique,,50.3,ENSEMBLE CONSTRUISONS DEMAIN,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+91552,91552,Saint-Germain-lès-Arpajon,91,,,,11623.0,2023.0,27610.0,14.0,6.31,,nom_exact_unique,LDVD,74.59,Ensemble pour Saint-Germain-lès-Arpajon,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+35274,35274,Saint-Germain-sur-Ille,35,,,,1017.0,2023.0,28790.0,,3.9,,nom_exact_unique,,100.0,VIVONS SAINT GERMAIN,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+02680,02680,Saint-Gobain,02,,,,2288.0,2023.0,23750.0,,29.73,,nom_exact_unique,,66.43,TOUJOURS ENSEMBLE POUR L'AVENIR,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+34255,34255,Saint-Gély-du-Fesc,34,,,,10472.0,2023.0,33420.0,6.0,16.51,,nom_exact_unique,LDVD,68.82,SAINT GELY EN CONFIANCE,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 85226,85226,Saint-Hilaire-de-Riez,85,,,,13074.0,2023.0,27070.0,10.0,48.85,,nom_exact_unique,LDVC,55.97,SAINT-HILAIRE PASSIONNÉMENT,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 31488,31488,Saint-Jean,31,,,,11261.0,2023.0,29400.0,10.0,5.94,,nom_exact_unique,LUG,100.0,Saint-Jean ma ville,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 17347,17347,Saint-Jean-d'Angély,17,,,,6784.0,2023.0,22200.0,23.0,18.78,,nom_exact_unique,LSOC,69.06,ANGERIENS ET FIERS D'AGIR,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 45284,45284,Saint-Jean-de-Braye,45,,,,23147.0,2023.0,24550.0,17.6,13.7,,nom_exact_unique,LDVD,56.02,"ENSEMBLE, SOYONS FIERS DE SAINT-JEAN DE BRAYE",2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+85234,85234,Saint-Jean-de-Monts,85,,,,8868.0,2023.0,26700.0,12.0,61.72,,nom_exact_unique,LDVD,61.33,ENSEMBLE CREONS L'AVENIR,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
 74240,74240,Saint-Jean-de-Tholome,74,,,,1180.0,2023.0,36080.0,,12.37,,nom_exact_unique,,63.69,Vivre ensemble à Saint-Jean,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+34270,34270,Saint-Jean-de-Védas,34,,,,13328.0,2023.0,27920.0,12.0,12.89,,nom_exact_unique,LDIV,32.36,EN AVANT SAINT JEAN,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
 74241,74241,Saint-Jeoire,74,,,,3457.0,2023.0,29920.0,10.0,22.75,,nom_exact_unique,,100.0,"Saint-Jeoire, continuons ensemble !",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+31490,31490,Saint-Jory,31,,,,8662.0,2023.0,24170.0,16.0,19.1,,nom_exact_unique,LDVG,77.26,ENSEMBLE POUR L'AVENIR DE SAINT-JORY,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+38405,38405,Saint-Joseph-de-Rivière,38,,,,1254.0,2023.0,29690.0,,17.39,,nom_exact_unique,,100.0,REUSSIR ENSEMBLE POUR SAINT JOSEPH,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 87154,87154,Saint-Junien,87,,,,11415.0,2023.0,24690.0,16.0,56.82,,nom_exact_unique,LUG,63.24,ENSEMBLE POUR SAINT-JUNIEN,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+42279,42279,Saint-Just-Saint-Rambert,42,,,,15764.0,2023.0,29650.0,7.0,40.63,,nom_exact_unique,LDVD,77.05,UNION POUR SAINT-JUST SAINT-RAMBERT,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+81257,81257,Saint-Juéry,81,,,,6564.0,2023.0,23640.0,18.0,9.21,,code_courant,LDVG,100.0,Saint-Juéry dynamique & citoyenne,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 74244,74244,Saint-Laurent,74,,,,841.0,2023.0,39350.0,,10.96,,code_courant,,100.0,TOUS ENSEMBLE POUR SAINT LAURENT,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 97311,97311,Saint-Laurent-du-Maroni,973,,,,54429.0,2023.0,,,4830.0,,nom_exact_unique,LDIV,42.04,"NOTRE VILLE, NOTRE HISTOIRE, NOTRE AVENIR",2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+97413,97413,Saint-Leu,974,,,,36163.0,2023.0,19680.0,34.3,118.37,,nom_exact_unique,LDVC,50.87,UNION SAINT-LEUSIENNE,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
 33433,33433,Saint-Loubès,33,,,,10027.0,2023.0,27120.0,11.0,25.07,,nom_exact_unique,LDVD,46.01,RASSEMBLER ET AGIR POUR SAINT-LOUBÈS,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+68297,68297,Saint-Louis,68,,,,22805.0,2023.0,27670.0,20.0,16.85,,code_courant,LDVD,77.82,Ensemble pour Saint-Louis,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+31497,31497,Saint-Loup-Cammas,31,,,,2334.0,2023.0,33120.0,4.0,3.65,,nom_exact_unique,,100.0,ENSEMBLE POUR SAINT-LOUP-CAMMAS,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+71442,71442,Saint-Léger-sur-Dheune,71,,,,1533.0,2023.0,24830.0,,12.16,,nom_exact_unique,,52.79,Pour Saint-Léger: Poursuivons ensemble!,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 50502,50502,Saint-Lô,50,,,,19471.0,2023.0,23360.0,21.0,23.19,,nom_exact_unique,LDVC,43.54,Engagés pour Saint-Lô,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+79270,79270,Saint-Maixent-l'École,79,,,,7595.0,2023.0,22140.0,23.0,5.22,,nom_exact_unique,LDVG,50.56,"ENSEMBLE, CONTINUONS ! POUR SAINT-MAIXENT-L'ECOLE",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 35288,35288,Saint-Malo,35,,,,47439.0,2023.0,27160.0,13.1,36.58,,nom_exact_unique,LDVD,51.43,Hissons Haut Saint-Malo,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
 94068,94068,Saint-Maur-des-Fossés,94,,,,76572.0,2023.0,37390.0,9.2,11.25,,nom_exact_unique,LLR,55.18,Saint-Maur au coeur de nos choix,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+83116,83116,Saint-Maximin-la-Sainte-Baume,83,,,,17896.0,2023.0,27850.0,11.0,64.13,,nom_exact_unique,LDVD,54.24,Tous Unis Pour Saint-Maximin,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+44184,44184,Saint-Nazaire,44,,,,74568.0,2023.0,24750.0,18.0,46.79,,code_courant,LDVG,48.53,"Saint-Nazaire fraternelle, responsable et créative",2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+38431,38431,Saint-Nazaire-les-Eymes,38,,,,3016.0,2023.0,38730.0,3.0,8.49,,nom_exact_unique,,100.0,L'ESPRIT VILLAGE,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 62765,62765,Saint-Omer,62,,,,14382.0,2023.0,20050.0,31.0,16.4,,code_courant,LUC,72.1,Saint-Omer pour tous et pour chacun,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 31506,31506,Saint-Orens-de-Gameville,31,,,,14646.0,2023.0,28860.0,11.0,13.06,,nom_exact_unique,LDVC,57.24,Continuons ensemble pour Saint-Orens 2026-2032,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+17376,17376,Saint-Ouen-d'Aunis,17,,,,2150.0,2023.0,27610.0,5.0,8.82,,nom_exact_unique,,66.77,CAP SUR L'AVENIR,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+95572,95572,Saint-Ouen-l'Aumône,95,,,,25578.0,2023.0,23920.0,22.5,12.21,,nom_exact_unique,LDVG,57.5,AGIR AVEC VOUS POUR SAINT-OUEN-L'AUMONE,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+88430,88430,Saint-Ouen-lès-Parey,88,,,,487.0,2023.0,24920.0,,21.09,,nom_exact_unique,,53.88,Ensemble pour un nouvel elan à Saint-Ouen-lès-Parey,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+50537,50537,Saint-Pierre-de-Coutances,50,,,,387.0,2023.0,25980.0,,4.04,,nom_exact_unique,,59.28,Bien vivre à Saint-Pierre-de-Coutances,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 91573,91573,Saint-Pierre-du-Perray,91,,,,11993.0,2023.0,29490.0,9.0,11.59,,nom_exact_unique,LDVC,81.44,Ensemble pour Saint-Pierre-du-Perray,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+17340,17340,Saint-Pierre-La-Noue,17,,,,1486.0,2023.0,25400.0,,24.91,,nom_exact_unique,,67.68,AGIR POUR VOUS A ST PIERRE LA NOUE,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+30294,30294,Saint-Privat-des-Vieux,30,,,,5703.0,2023.0,26260.0,12.0,15.8,,nom_exact_unique,LDIV,75.73,AU SERVICE DES ST PRIVADENS,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 02691,02691,Saint-Quentin,02,,,,52813.0,2023.0,20470.0,30.1,22.56,,nom_exact_unique,LDVD,61.68,"Frédérique MACAREZ, Avançons ensemble pour Saint-Quentin",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+17397,17397,Saint-Savinien,17,,,,2460.0,2023.0,23780.0,15.0,47.0,,nom_exact_unique,,100.0,Ensemble pour Saint-Savinien,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+41230,41230,Saint-Sulpice-de-Pommeray,41,,,,1829.0,2023.0,27520.0,,11.5,,nom_exact_unique,,100.0,Ensemble pour Saint-Sulpice de Pommeray,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+81271,81271,Saint-Sulpice-la-Pointe,81,,,,9719.0,2023.0,27580.0,10.0,23.99,,nom_exact_unique,LDVC,62.11,UN AVENIR ENSEMBLE POUR SAINT-SULPICE,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 44190,44190,Saint-Sébastien-sur-Loire,44,,,,28596.0,2023.0,28930.0,9.7,11.66,,nom_exact_unique,LDVD,62.77,SAINT SEBASTIEN DEMAIN,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+40284,40284,Saint-Vincent-de-Tyrosse,40,,,,8014.0,2023.0,25120.0,12.0,20.98,,nom_exact_unique,LDVG,100.0,Ensemble pour Tyrosse,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+95580,95580,Saint-Witz,95,,,,2724.0,2023.0,36470.0,5.0,7.66,,nom_exact_unique,,100.0,"AVEC VOUS, POUR SAINT-WITZ",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 03264,03264,Saint-Yorre,03,,,,2641.0,2023.0,23960.0,15.0,6.35,,nom_exact_unique,,51.84,ÉXPERIENCE & ÉNERGIE POUR SAINT-YORRE,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 44158,44158,Saint-Étienne-de-Montluc,44,,,,7780.0,2023.0,30120.0,6.0,57.57,,nom_exact_unique,LDVC,67.34,Agir Ensemble Pour Saint-Etienne-de-Montluc,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+69202,69202,Sainte-Foy-lès-Lyon,69,,,,21692.0,2023.0,32180.0,10.1,6.83,,nom_exact_unique,LLR,77.8,"Pour Sainte-Foy, Toujours !",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+14592,14592,Sainte-Honorine-du-Fay,14,,,,1362.0,2023.0,27470.0,,7.56,,nom_exact_unique,,100.0,AGIR POUR L'AVENIR,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 44172,44172,Sainte-Luce-sur-Loire,44,,,,16400.0,2023.0,28980.0,9.0,11.45,,nom_exact_unique,LDVG,55.99,ENSEMBLE POUR SAINTE LUCE,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 97228,97228,Sainte-Marie,972,,,,14756.0,2023.0,,,44.55,,code_courant,LDVG,70.28,NOU TOUJOU PARÉ,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+68298,68298,Sainte-Marie-aux-Mines,68,,,,4851.0,2023.0,22390.0,21.0,45.23,,nom_exact_unique,LDVG,57.55,"Continuons, Ensemble",2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+37226,37226,Sainte-Maure-de-Touraine,37,,,,4092.0,2023.0,24020.0,14.0,40.41,,nom_exact_unique,LDIV,54.29,AGISSONS POUR SAINTE MAURE DE TOURAINE,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+sans_code:1 - Saline,,Saline,,,,,,,,,,,commune_non_identifiee,,,,,,,commune_non_identifiee
 67432,67432,Salmbach,67,,,,585.0,2023.0,29500.0,,8.91,,nom_exact_unique,,51.16,Proches de vous et engagés pour demain à Salmbach,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+18243,18243,Santranges,18,,,,440.0,2023.0,23840.0,,24.31,,nom_exact_unique,,100.0,unis pour Santranges,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+57630,57630,Sarrebourg,57,,,,12170.0,2023.0,22700.0,22.0,16.4,,nom_exact_unique,LDVD,57.82,Sarrebourg au coeur,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 54493,54493,Saulnes,54,,,,2259.0,2023.0,27010.0,18.0,4.0,,nom_exact_unique,,51.23,SAULNES ENSEMBLE 2026,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+58273,58273,Sauvigny-les-Bois,58,,,,1409.0,2023.0,27320.0,,29.64,,nom_exact_unique,,59.0,SAUVIGNY DYNAMIQUE,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
 67437,67437,Saverne,67,,,,11460.0,2023.0,25230.0,17.0,26.01,,nom_exact_unique,LDVD,66.85,"SAVERNE, BIEN PLUS QU'UNE VILLE",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 49331,49331,Segré-en-Anjou Bleu,49,,,,17667.0,2023.0,24390.0,12.0,241.54,,nom_exact_unique,LDIV,52.31,SEGRÉ EN ANJOU BLEU LA FORCE DU COLLECTIF,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 60612,60612,Senlis,60,,,,15157.0,2023.0,29500.0,12.0,24.05,,code_courant,LDVC,49.36,Vivons bien Senlis,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+09290,09290,Sentein,09,,,,175.0,2023.0,16220.0,,59.18,,nom_exact_unique,,100.0,"SENTEIN, UNE COMMUNE QUI AVANCE AVEC VOUS",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 13106,13106,Septèmes-les-Vallons,13,,,,11995.0,2023.0,25500.0,18.0,17.84,,nom_exact_unique,LUG,60.63,ENSEMBLE POUR SEPTEMES 2026,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 34300,34300,Servian,34,,,,5517.0,2023.0,24310.0,17.0,40.61,,nom_exact_unique,LDVD,54.25,SERVIAN NOUVELLE ÈRE,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 38486,38486,Seyssins,38,,,,8092.0,2023.0,32820.0,6.0,8.0,,nom_exact_unique,LDVC,43.59,Seyssins Nature et Solidaire,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+11379,11379,Sigean,11,,,,5657.0,2023.0,23520.0,18.0,35.35,,nom_exact_unique,LDVD,55.16,RASSEMBLÉS POUR UN SIGEAN D'AVANCE,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 04209,04209,Sisteron,04,,,,7850.0,2023.0,23230.0,21.0,50.25,,nom_exact_unique,LDVD,45.94,Avec Jean-Pierre Templier avançons en confiance,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
 83129,83129,Six-Fours-les-Plages,83,,,,37109.0,2023.0,27670.0,12.4,26.58,,nom_exact_unique,LUXD,50.06,UN NOUVEL ÉLAN AVEC FRÉDÉRIC BOCCALETTI,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+83131,83131,Solliès-Toucas,83,,,,6269.0,2023.0,29180.0,8.0,30.09,,nom_exact_unique,LDIV,75.5,GÉNÉRATIONS TOUCASSINES,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+59574,59574,Somain,59,,,,11766.0,2023.0,21160.0,24.0,12.32,,nom_exact_unique,LDIV,52.58,SOMAIN AU COEUR AVEC JEAN-BAPTISTE GROS ET SON EQUIPE,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+76681,76681,Sotteville-lès-Rouen,76,,,,29003.0,2023.0,23630.0,22.4,7.44,,nom_exact_unique,LUG,65.33,VIVRE SOTTEVILLE,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 14061,14061,Souleuvre en Bocage,14,,,,8629.0,2023.0,24390.0,12.0,187.28,,nom_exact_unique,LDVC,64.26,"SOULEUVRE EN BOCAGE, UNIS POUR DEMAIN",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 72340,72340,Souligné-sous-Ballon,72,,,,1244.0,2023.0,26330.0,,12.76,,nom_exact_unique,,100.0,CONSTRUISONS ENSEMBLE L'AVENIR DE SOULIGNÉ,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+37252,37252,Souvigny-de-Touraine,37,,,,380.0,2023.0,26190.0,,26.18,,nom_exact_unique,,51.28,ENSEMBLE POUR SOUVIGNY-DE-TOURAINE,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 94071,94071,Sucy-en-Brie,94,,,,27764.0,2023.0,31540.0,11.7,10.43,,nom_exact_unique,LLR,49.19,Pour l'amour de Sucy,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+32425,32425,Ségoufielle,32,,,,1197.0,2023.0,28620.0,,5.24,,nom_exact_unique,,100.0,UN NOUVEL ELAN,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+67462,67462,Sélestat,67,,,,19589.0,2023.0,25480.0,15.0,44.4,,nom_exact_unique,LDVC,53.49,AGIR ENSEMBLE POUR SELESTAT,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+51562,51562,Taissy,51,,,,2194.0,2023.0,32200.0,4.0,11.53,,nom_exact_unique,,58.93,"TAISSY, POURSUIVONS VERS L'AVENIR",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 57663,57663,Talange,57,,,,8120.0,2023.0,23740.0,20.0,3.7,,nom_exact_unique,LCOM,71.87,Patrick ABATE pour Talange dans le dialogue et l'action,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+21617,21617,Talant,21,,,,11896.0,2023.0,26700.0,18.0,4.9,,nom_exact_unique,LDVD,45.26,TALANT PAR COEUR AVEC ADRIEN GUENÉ,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
 33522,33522,Talence,33,,,,46338.0,2023.0,26650.0,20.4,8.35,,nom_exact_unique,LDVC,66.39,Talence Ensemble,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+05170,05170,Tallard,05,,,,2292.0,2023.0,24950.0,12.0,15.02,,nom_exact_unique,,100.0,TALLARD DEMAIN !,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+50564,50564,Terre-et-Marais,50,,,,1271.0,2023.0,24840.0,,35.59,,nom_exact_unique,,52.96,CONTINUONS ENSEMBLE POUR TERRE ET MARAIS,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+34309,34309,Teyran,34,,,,4787.0,2023.0,33040.0,5.0,10.04,,nom_exact_unique,LDIV,73.48,TEYRAN AU COEUR,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+63430,63430,Thiers,63,,,,11637.0,2023.0,21650.0,26.0,44.49,,nom_exact_unique,LDVC,64.3,Mieux vivre à Thiers,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
 04218,04218,Thorame-Basse,04,,,,206.0,2023.0,23470.0,,97.72,,nom_exact_unique,,100.0,"THORAME-BASSE,UNE HISTOIRE,UN AVENIR",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 66210,66210,Thuir,66,,,,8243.0,2023.0,23610.0,21.0,19.9,,nom_exact_unique,LDVG,54.37,THUIR TOUJOURS UN TEMPS D'AVANCE,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 74280,74280,Thônes,74,,,,6654.0,2023.0,29000.0,8.0,52.33,,nom_exact_unique,LDVD,58.41,THONES COEUR DE NOTRE AVENIR,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+51573,51573,Tinqueux,51,,,,10771.0,2023.0,26630.0,10.0,4.15,,nom_exact_unique,LDVD,44.55,TINQUEUX VOTRE VILLE,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
 77468,77468,Torcy,77,,,,22810.0,2023.0,24270.0,20.1,6.0,,code_courant,LUG,100.0,"Torcy 2026, continuons ensemble",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 40317,40317,Tosse,40,,,,3556.0,2023.0,28160.0,10.0,17.94,,nom_exact_unique,LDVC,69.91,TOSSE L'AVENIR ENSEMBLE,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+54528,54528,Toul,54,,,,15768.0,2023.0,22260.0,24.0,30.59,,nom_exact_unique,LDVG,100.0,Toul Ensemble,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+71543,71543,Tournus,71,,,,5701.0,2023.0,23490.0,20.0,14.62,,nom_exact_unique,LDVC,57.76,Tournus Citoyens 2026,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+80765,80765,Tours-en-Vimeu,80,,,,805.0,2023.0,24630.0,,13.39,,nom_exact_unique,,100.0,"ENSEMBLE, CONTINUONS !",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+71545,71545,Tramayes,71,,,,1070.0,2023.0,23250.0,,18.6,,nom_exact_unique,,68.45,"Pour notre village : une nouvelle équipe, une autre gestion",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+35339,35339,Trans-la-Forêt,35,,,,634.0,2023.0,23890.0,,14.83,,nom_exact_unique,,100.0,Unis au service de l'avenir,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+44209,44209,Treillières,44,,,,10600.0,2023.0,31030.0,6.0,29.05,,nom_exact_unique,LDVD,55.68,TREILLIÈRES EN ACTIONS,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+78624,78624,Triel-sur-Seine,78,,,,12206.0,2023.0,32940.0,8.0,13.58,,nom_exact_unique,LDIV,59.74,TRIEL C'EST VOUS !,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+44210,44210,Trignac,44,,,,8397.0,2023.0,24200.0,13.0,14.38,,nom_exact_unique,LDVG,51.76,ENSEMBLE POUR TRIGNAC,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+49353,49353,Trélazé,49,,,,16333.0,2023.0,23960.0,17.0,12.2,,nom_exact_unique,LDVG,46.97,Ensemble pour Trélazé,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
 24557,24557,Trélissac,24,,,,7372.0,2023.0,26190.0,12.0,22.88,,nom_exact_unique,LDVC,53.06,TRELISSAC C'EST VOUS,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+01427,01427,Trévoux,01,,,,7013.0,2023.0,27200.0,14.0,5.71,,nom_exact_unique,LDIV,53.36,Trévoux avec vous !,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
 77479,77479,Vaires-sur-Marne,77,,,,13931.0,2023.0,29990.0,13.0,6.02,,nom_exact_unique,LDVD,47.39,VIVRE VAIRES,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+16175,16175,Val des Vignes,16,,,,1352.0,2023.0,24950.0,,50.66,,nom_exact_unique,,100.0,ENERGIE NOUVELLE pour VAL DES VIGNES,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+06152,06152,Valbonne,06,,,,11939.0,2023.0,32590.0,11.0,18.97,,nom_exact_unique,LECO,54.51,FUTUR et NATURE,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 14726,14726,Valdallière,14,,,,5696.0,2023.0,23750.0,12.0,157.94,,nom_exact_unique,LDVC,53.26,"14 communes écoutées, un avenir à partager",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 26362,26362,Valence,26,,,,64458.0,2023.0,22790.0,24.1,36.69,,code_courant,LDVD,58.12,NICOLAS DARAGON POUR VALENCE NATURELLEMENT,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+06155,06155,Vallauris,06,,,,29259.0,2023.0,24950.0,19.4,13.04,,nom_exact_unique,LDVD,73.16,Rassemblement pour l'avenir de Vallauris Golfe-Juan,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 89428,89428,Vallery,89,,,,575.0,2023.0,26480.0,,12.43,,nom_exact_unique,,100.0,VALLERY AVEC VOUS,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+76718,76718,Valliquerville,76,,,,1494.0,2023.0,28790.0,,13.39,,nom_exact_unique,,59.34,Avançons tous ensemble pour l'avenir de Valliquerville,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 56260,56260,Vannes,56,,,,55790.0,2023.0,27430.0,15.1,32.3,,nom_exact_unique,LDVD,50.4,"Ici, c'est Vannes !",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+92075,92075,Vanves,92,,,,28622.0,2023.0,34820.0,10.0,1.56,,nom_exact_unique,LUDI,54.46,Vanves en confiance,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
 58303,58303,Varennes-Vauzelles,58,,,,9146.0,2023.0,25060.0,13.0,33.99,,nom_exact_unique,LDVG,44.63,TOUJOURS UNIS POUR VARENNES VAUZELLES,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+57700,57700,Vaudreching,57,,,,499.0,2023.0,25350.0,,4.69,,nom_exact_unique,,100.0,ENSEMBLE CONTINUONS POUR VAUDRECHING,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+38527,38527,Vaujany,38,,,,357.0,2023.0,29340.0,,64.54,,nom_exact_unique,,73.16,VAUJANY ENSEMBLE POUR DEMAIN,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+30341,30341,Vauvert,30,,,,11671.0,2023.0,22720.0,24.0,109.86,,nom_exact_unique,LRN,57.5,"VAUVERT, VIVANTE ET FIÈRE !",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+84141,84141,Vedène,84,,,,11974.0,2023.0,25520.0,14.0,11.18,,nom_exact_unique,LDVD,52.36,Vedène au coeur,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+13112,13112,Velaux,13,,,,8941.0,2023.0,32600.0,6.0,25.23,,nom_exact_unique,LDVD,49.33,VELAUX L'AVENTURE CITOYENNE,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+06157,06157,Vence,06,,,,19917.0,2023.0,28120.0,16.0,39.23,,nom_exact_unique,LDVD,36.84,Vence évidemment,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+34327,34327,Vendargues,34,,,,7262.0,2023.0,28410.0,10.0,8.98,,nom_exact_unique,LDVD,58.75,VENDARGUES CAP 2026,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+62842,62842,Vendin-le-Vieil,62,,,,8536.0,2023.0,22900.0,20.0,10.67,,nom_exact_unique,LDVG,69.39,CAP 2026 - CONTINUONS AVEC VOUS POUR VENDIN LE VIEIL,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+41269,41269,Vendôme,41,,,,15758.0,2023.0,23820.0,20.0,23.89,,nom_exact_unique,LDVD,50.62,VENDÔME PASSIONNÉMENT,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+27681,27681,Vernon,27,,,,25290.0,2023.0,23540.0,23.5,34.92,,code_courant,LDVD,59.54,GENERATIONS VERNON,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+49323,49323,Verrières-en-Anjou,49,,,,8116.0,2023.0,27010.0,9.0,24.83,,nom_exact_unique,LDIV,65.04,ENSEMBLE réussir Verrières,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+91645,91645,Verrières-le-Buisson,91,,,,15057.0,2023.0,41260.0,8.0,9.91,,nom_exact_unique,LDVD,43.91,Unis pour Verrières,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+78646,78646,Versailles,78,,,,84095.0,2023.0,38530.0,7.9,26.2,,nom_exact_unique,LDVD,64.56,Liste d'Union pour VERSAILLES - François de MAZIÈRES 2026,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+70550,70550,Vesoul,70,,,,15078.0,2023.0,21430.0,26.0,9.07,,nom_exact_unique,LUC,66.55,100% Vesoul,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+95652,95652,Viarmes,95,,,,5558.0,2023.0,30950.0,6.0,8.19,,nom_exact_unique,LDVD,60.57,"VIARMES, NOTRE VILLE, NOTRE AVENIR",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+55551,55551,Vigneulles-lès-Hattonchâtel,55,,,,1579.0,2023.0,25280.0,,62.59,,nom_exact_unique,,100.0,"La force d'un territoire, l'ambition de 7 villages",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+38548,38548,Villard-de-Lans,38,,,,4328.0,2023.0,28270.0,9.0,67.2,,nom_exact_unique,LDVC,55.76,VILLARD 2026,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+74304,74304,Ville-en-Sallaz,74,,,,899.0,2023.0,38570.0,,3.37,,nom_exact_unique,,100.0,Ensemble pour Ville en Sallaz,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+91661,91661,Villebon-sur-Yvette,91,,,,10291.0,2023.0,33110.0,8.0,7.41,,nom_exact_unique,LDVC,61.32,Villebon avec vous,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+94075,94075,Villecresnes,94,,,,11647.0,2023.0,31030.0,9.0,5.62,,nom_exact_unique,LDVD,64.53,Coeur de Villecresnes,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+66223,66223,Villefranche-de-Conflent,66,,,,215.0,2023.0,16450.0,,4.46,,nom_exact_unique,,100.0,ENSEMBLE POUR VILLEFRANCHE-DE-CONFLENT,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+06159,06159,Villefranche-sur-Mer,06,,,,5008.0,2023.0,29910.0,14.0,4.88,,nom_exact_unique,LDVD,51.74,ROBERT CAPELIER 2026,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+69264,69264,Villefranche-sur-Saône,69,,,,36172.0,2023.0,22150.0,25.8,9.48,,nom_exact_unique,LDVD,62.59,VILLEFRANCHE ENSEMBLE,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+sans_code:1 - Villejésus,,Villejésus,,,,,,,,,,,commune_non_identifiee,,,,,,,commune_non_identifiee
+31584,31584,Villemur-sur-Tarn,31,,,,6345.0,2023.0,23840.0,18.0,46.57,,nom_exact_unique,LDIV,59.11,ENSEMBLE POUR VILLEMUR,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+10420,10420,Villenauxe-la-Grande,10,,,,2605.0,2023.0,23710.0,17.0,18.05,,nom_exact_unique,,50.25,MAINTENANT OU JAMAIS,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+33550,33550,Villenave-d'Ornon,33,,,,42545.0,2023.0,26470.0,14.0,21.26,,nom_exact_unique,LDVD,64.29,"Du Souffle, Du Sens",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+59009,59009,Villeneuve-d'Ascq,59,,,,62868.0,2023.0,23900.0,24.0,27.46,,nom_exact_unique,LDVG,33.93,Ensemble pour Villeneuve d'Ascq 2026,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+30351,30351,Villeneuve-lès-Avignon,30,,,,13148.0,2023.0,31060.0,11.0,18.27,,nom_exact_unique,LDVD,73.29,VILLENEUVE AVANCE,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+31587,31587,Villeneuve-lès-Bouloc,31,,,,1687.0,2023.0,30110.0,,12.66,,nom_exact_unique,,65.93,ENTENTE ET INTERÊTS COMMUNAUX,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+34337,34337,Villeneuve-lès-Maguelone,34,,,,10872.0,2023.0,27100.0,13.0,22.7,,nom_exact_unique,LDVD,51.56,J'AIME VLM ENSEMBLE AU QUOTIDIEN,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+89464,89464,Villeneuve-sur-Yonne,89,,,,5135.0,2023.0,23290.0,20.0,40.0,,nom_exact_unique,LDIV,57.46,"ENSEMBLE, CONTINUONS !",2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+31588,31588,Villeneuve-Tolosane,31,,,,11044.0,2023.0,26510.0,15.0,5.08,,nom_exact_unique,LSOC,100.0,Ensemble faisons Villeneuve-Tolosane,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+02810,02810,Villers-Cotterêts,02,,,,10489.0,2023.0,22720.0,20.0,41.71,,nom_exact_unique,LDVC,52.51,Tous Pour Villers-Cotterêts,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+59622,59622,Villers-en-Cauchies,59,,,,1151.0,2023.0,24460.0,,8.94,,nom_exact_unique,,63.84,Agir ensemble pour Villers-en-Cauchies,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+54578,54578,Villers-lès-Nancy,54,,,,14718.0,2023.0,29990.0,11.0,9.95,,nom_exact_unique,LDVC,100.0,VILLERS RASSEMBLEE,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+79351,79351,Villiers-en-Plaine,79,,,,1806.0,2023.0,26710.0,,27.89,,nom_exact_unique,,100.0,Avançons pour Villiers-en-Plaine,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+95680,95680,Villiers-le-Bel,95,,,,30053.0,2023.0,17750.0,39.4,7.3,,nom_exact_unique,LSOC,51.31,"AVEC VOUS, POUR VOUS",2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+01450,01450,Villieu-Loyes-Mollon,01,,,,3849.0,2023.0,29770.0,6.0,15.91,,nom_exact_unique,LDIV,51.53,VLM AUTREMENT,2026,2,resultat_communes_2026_secondt_nuancepol.csv,liste_majoritaire_sans_identite
+78686,78686,Viroflay,78,,,,17237.0,2023.0,41040.0,6.0,3.49,,nom_exact_unique,LDVD,70.4,UNION POUR VIROFLAY,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+13117,13117,Vitrolles,13,,,,36758.0,2023.0,24670.0,19.6,36.58,,code_courant,LDVG,46.78,ENSEMBLE POUR VITROLLES,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+88516,88516,Vittel,88,,,,4780.0,2023.0,27200.0,12.0,24.13,,nom_exact_unique,LDVD,60.55,Avec vous pour Vittel,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+81325,81325,Viviers-lès-Montagnes,81,,,,2008.0,2023.0,26800.0,,17.91,,nom_exact_unique,,51.2,VIVIERS AU COEUR,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+78688,78688,Voisins-le-Bretonneux,78,,,,10624.0,2023.0,40110.0,5.0,2.38,,nom_exact_unique,LDVD,46.0,L'ÉQUIPE ALEXANDRA ROSETTI 2026,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+42338,42338,Vougy,42,,,,1546.0,2023.0,27320.0,,20.9,,code_courant,,100.0,"VOUGY,UNE ÉQUIPE,DES PROJETS ET DU LIEN",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+86297,86297,Vouneuil-sous-Biard,86,,,,6290.0,2023.0,27930.0,7.0,25.98,,nom_exact_unique,LDVC,51.84,ENSEMBLE POUR VOUNEUIL,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+74314,74314,Vulbens,74,,,,1783.0,2023.0,43690.0,,12.53,,nom_exact_unique,,100.0,"VULBENS, ENSEMBLE",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+69259,69259,Vénissieux,69,,,,65502.0,2023.0,18980.0,35.2,15.33,,nom_exact_unique,LFI,34.11,FAISONS MIEUX POUR VENISSIEUX,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+30342,30342,Vénéjan,30,,,,1260.0,2023.0,28640.0,,18.55,,nom_exact_unique,,54.09,"VENEJAN, TERRE DE LIENS",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+59636,59636,Wambrechies,59,,,,11012.0,2023.0,29610.0,8.0,15.47,,nom_exact_unique,LDVD,100.0,FAIRE WAMBRECHIES,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+59638,59638,Wannehain,59,,,,1338.0,2023.0,30150.0,,3.71,,nom_exact_unique,,100.0,Ensemble Agissons Pour Wannehain,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+59643,59643,Warneton,59,,,,231.0,2023.0,28370.0,,4.17,,nom_exact_unique,,100.0,A.P.W. Agir pour Warneton,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+59648,59648,Wattignies,59,,,,15525.0,2023.0,24100.0,22.0,6.31,,nom_exact_unique,LDVD,46.32,WATTIGNIES C'EST VOUS POUR VOUS,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+68375,68375,Wittelsheim,68,,,,10645.0,2023.0,26550.0,12.0,23.63,,nom_exact_unique,LUXD,34.61,RASSEMBLONS WITTELSHEIM,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+57751,57751,Woippy,57,,,,14967.0,2023.0,19490.0,34.0,14.58,,nom_exact_unique,LDVC,63.17,"NOTRE PARTI, C'EST WOIPPY !",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+54598,54598,Xivry-Circourt,54,,,,266.0,2023.0,24450.0,,12.04,,nom_exact_unique,,67.07,ENSEMBLE POUR LE VILLAGE,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+57757,57757,Yutz,57,,,,17391.0,2023.0,27540.0,19.0,13.97,,nom_exact_unique,LDVD,63.88,Le Renouveau Yussois,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+72124,72124,Écommoy,72,,,,4868.0,2023.0,24770.0,11.0,28.5,,nom_exact_unique,LMDM,58.07,UNIS POUR ÉCOMMOY,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+69081,69081,Écully,69,,,,17944.0,2023.0,32840.0,14.0,8.45,,nom_exact_unique,LDVD,75.93,SI BIEN ENSEMBLE A ECULLY,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+74112,74112,Epagny Metz-Tessy,74,,,,8925.0,2023.0,34550.0,6.0,12.06,,nom_exact_unique,LDVD,100.0,"EPAGNY METZ-TESSY, L'AVENIR ENSEMBLE",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+51230,51230,Épernay,51,,,,22174.0,2023.0,23270.0,21.1,22.69,,nom_exact_unique,LDVD,45.03,"""Avec Christine Mazy, les Sparnaciens au coeur de notre projet !""",2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+88160,88160,Épinal,88,,,,32251.0,2023.0,22490.0,26.0,59.24,,nom_exact_unique,LDVD,39.93,CHANGER POUR VOUS,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+93031,93031,Épinay-sur-Seine,93,,,,52833.0,2023.0,19650.0,32.8,4.57,,nom_exact_unique,LDVC,50.87,EPINAY NATURELLEMENT,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+91223,91223,Étampes,91,,,,26857.0,2023.0,22760.0,22.4,40.92,,nom_exact_unique,LDIV,50.24,UN AUTRE AVENIR POUR ÉTAMPES,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+26124,26124,Étoile-sur-Rhône,26,,,,5468.0,2023.0,27930.0,10.0,42.79,,nom_exact_unique,LDVD,100.0,"Etoile, brillons ensemble",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+27229,27229,Évreux,27,,,,49360.0,2023.0,20290.0,31.0,26.46,,nom_exact_unique,LDVD,34.58,UNIS POUR EVREUX,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+91228,91228,Évry-Courcouronnes,91,,,,66919.0,2023.0,21020.0,28.6,12.7,,nom_exact_unique,LDVC,57.21,Rassembler-Protéger-Avancer,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+95229,95229,Ézanville,95,,,,9858.0,2023.0,27970.0,13.0,5.19,,nom_exact_unique,LDVD,71.5,EZANVILLE NOTRE VILLE,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+47001,47001,Agen,47,,,,32801.0,2023.0,20990.0,29.8,11.49,,nom_exact_unique,LUG,39.05,VIVEMENT AGEN,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+49007,49007,Angers,49,,,,159022.0,2023.0,23930.0,22.0,42.71,,nom_exact_unique,LDVC,59.03,Angers pour Vous,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+sans_code:10 - Antibes-Juan-les-Pins,,Antibes-Juan-les-Pins,,,,,,,,,,,commune_non_identifiee,,,,,,,commune_non_identifiee
+68066,68066,Colmar,68,,,,66970.0,2023.0,23850.0,21.3,66.57,,nom_exact_unique,LDVD,37.7,"ERIC STRAUMANN, VOTRE MAIRE",2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+34172,34172,Montpellier,34,,,,310240.0,2023.0,21440.0,30.9,56.88,,nom_exact_unique,LUG,50.13,DEMAIN MONTPELLIER,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+54395,54395,Nancy,54,,,,103671.0,2023.0,24610.0,23.9,15.01,,nom_exact_unique,LUG,49.68,NANCY GRANDIT,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+51454,51454,Reims,51,,,,177674.0,2023.0,22410.0,25.7,46.9,,nom_exact_unique,LDVD,51.86,VIVONS REIMS,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+35238,35238,Rennes,35,,,,230890.0,2023.0,25100.0,22.7,50.39,,nom_exact_unique,LUG,43.78,RENNES SOLIDAIRE,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+13097,13097,Saint-Martin-de-Crau,13,,,,14145.0,2023.0,26140.0,13.0,214.87,,nom_exact_unique,LDVC,64.88,Saint-Martin avant tout,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+93070,93070,Saint-Ouen-sur-Seine,93,,,,53615.0,2023.0,23670.0,26.9,4.31,,code_courant,LUG,56.44,saint-ouen je t'aime,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+67482,67482,Strasbourg,67,,,,293771.0,2023.0,21980.0,29.6,78.26,,nom_exact_unique,LDVG,37.0,Pour Strasbourg,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+13108,13108,Tarascon,13,,,,15396.0,2023.0,19900.0,34.0,73.97,,nom_exact_unique,LRN,51.91,"TARASCON, LE TEMPS DU CHANGEMENT",2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+92004,92004,Asnières-sur-Seine,92,,,,93941.0,2023.0,32300.0,16.3,4.82,,nom_exact_unique,LLR,66.51,100% Asnières,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+33063,33063,Bordeaux,33,,,,267991.0,2023.0,27590.0,18.9,49.36,,nom_exact_unique,LUC,50.95,Faire Gagner Bordeaux,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+28085,28085,Chartres,28,,,,38324.0,2023.0,25220.0,18.7,16.85,,nom_exact_unique,LDVD,51.08,CHARTRES DEMAIN,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+21231,21231,Dijon,21,,,,161830.0,2023.0,25140.0,19.2,40.41,,nom_exact_unique,LSOC,58.41,Dijon. écologique sociale attractive,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+76351,76351,Le Havre,76,,,,166687.0,2023.0,22480.0,24.2,46.95,,nom_exact_unique,LUC,47.71,Le Havre !,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+37261,37261,Tours,37,,,,139259.0,2023.0,23390.0,24.1,34.67,,nom_exact_unique,LDVG,47.2,Tours inspire,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+94080,94080,Vincennes,94,,,,48193.0,2023.0,40120.0,8.9,1.91,,nom_exact_unique,LUC,61.45,AVEC VOUS POUR VINCENNES,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+25056,25056,Besançon,25,,,,118489.0,2023.0,23240.0,24.0,65.05,,nom_exact_unique,LDVD,53.29,ENSEMBLE BESANCON AVANCE,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+59350,59350,Lille,59,,,,238246.0,2023.0,22470.0,28.6,34.83,,nom_exact_unique,LUG,49.33,TOUT POUR LILLE DEMAIN,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+79191,79191,Niort,79,,,,59854.0,2023.0,25970.0,16.4,68.2,,nom_exact_unique,LDVC,65.08,"Niort, c'est tous ensemble!",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+38185,38185,Grenoble,38,,,,156140.0,2023.0,24270.0,23.6,18.13,,nom_exact_unique,LUG,56.59,OUI GRENOBLE,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+74010,74010,Annecy,74,,,,132117.0,2023.0,29760.0,12.1,66.93,,code_courant,LUC,49.36,Acteurs d'Annecy avec Antoine ARMAND,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+66136,66136,Perpignan,66,,,,121616.0,2023.0,19110.0,36.2,68.07,,nom_exact_unique,LRN,50.61,CONTINUONS ENSEMBLE AVEC LOUIS ALIOT,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+44109,44109,Nantes,44,,,,327734.0,2023.0,26720.0,19.1,65.19,,nom_exact_unique,LDVG,52.18,La gauche unie pour Nantes,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+13004,13004,Arles,13,,,,51811.0,2023.0,22740.0,24.5,758.93,,nom_exact_unique,LDVC,42.39,ARLES AU COEUR,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+69123,69123,Lyon,69,,,,519127.0,2023.0,28290.0,18.0,47.87,,nom_exact_unique,LDVG,50.67,"POUR VIVRE LYON, L'UNION DE LA GAUCHE ET DES ECOLOGISTES AVEC GREGORY DOUCET",2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+31555,31555,Toulouse,31,,,,514819.0,2023.0,24500.0,24.0,118.3,,nom_exact_unique,LDVD,53.87,"Avec Jean-Luc MOUDENC, Protégeons l'Avenir de Toulouse",2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+34003,34003,Agde,34,,,,29939.0,2023.0,23180.0,22.5,50.81,,nom_exact_unique,LRN,54.87,UN AVENIR POUR AGDE,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+2A004,2A004,Ajaccio,2A,,,,76320.0,2023.0,25880.0,18.0,82.03,,nom_exact_unique,LDVD,46.51,FORZA AIACCIU !,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+78015,78015,Andrésy,78,,,,13834.0,2023.0,32870.0,8.0,6.91,,nom_exact_unique,LDVD,41.94,OUVERTURE A ANDRESY,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+32013,32013,Auch,32,,,,22428.0,2023.0,24080.0,19.1,72.48,,nom_exact_unique,LDVG,37.74,AUCH AVEC VOUS,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+15014,15014,Aurillac,15,,,,26214.0,2023.0,24630.0,18.3,28.76,,nom_exact_unique,LDVD,61.47,UN CAP POUR AURILLAC,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+71014,71014,Autun,71,,,,13172.0,2023.0,22480.0,24.0,61.52,,nom_exact_unique,LUC,50.91,AUTUN CONSTRUISONS L'AVENIR ENSEMBLE,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+66012,66012,Baho,66,,,,3231.0,2023.0,25190.0,14.0,7.9,,nom_exact_unique,,54.8,UNIS POUR BAHO,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+55029,55029,Bar-le-Duc,55,,,,14607.0,2023.0,23480.0,22.0,23.62,,nom_exact_unique,LDVG,34.11,"Bar-le-Duc, un nouvel élan !",2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+30032,30032,Beaucaire,30,,,,15692.0,2023.0,20440.0,30.0,86.52,,code_courant,LRN,60.37,CONTINUONS À FAIRE BRILLER BEAUCAIRE !,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+49023,49023,Beaupréau-en-Mauges,49,,,,23989.0,2023.0,25400.0,7.2,230.45,,nom_exact_unique,LDIV,100.0,TOUS ENSEMBLE POUR BEAUPREAU EN MAUGES,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+06012,06012,Beausoleil,06,,,,11936.0,2023.0,25200.0,21.0,2.79,,nom_exact_unique,LDVD,54.09,AGIR POUR BEAUSOLEIL,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+03023,03023,Bellerive-sur-Allier,03,,,,8943.0,2023.0,26270.0,15.0,18.97,,nom_exact_unique,LDVD,77.51,BELLERIVE ATTRACTIVE,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+33056,33056,Blanquefort,33,,,,17215.0,2023.0,27730.0,12.0,33.72,,code_courant,LDVG,52.61,ENSEMBLE VIVRE BLANQUEFORT,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+74042,74042,Bonneville,74,,,,13335.0,2023.0,28480.0,12.0,27.15,,code_courant,LDVD,65.84,"AVEC VOUS, CONTINUONS BONNEVILLE",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+44020,44020,Bouguenais,44,,,,20530.0,2023.0,26590.0,13.8,31.5,,nom_exact_unique,LDVD,56.05,J'aime Bouguenais,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+26058,26058,Bourg-lès-Valence,26,,,,19992.0,2023.0,24730.0,17.0,20.3,,nom_exact_unique,LDVD,51.12,Gardons le cap !,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+18033,18033,Bourges,18,,,,64186.0,2023.0,24230.0,21.6,68.74,,nom_exact_unique,LUG,53.4,"Avec Yann GALUT, Bourges pour toutes et tous",2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+37032,37032,Bournan,37,,,,277.0,2023.0,25710.0,,14.67,,nom_exact_unique,,100.0,BIEN VIVRE À BOURNAN,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+29019,29019,Brest,29,,,,142346.0,2023.0,24030.0,20.3,49.51,,nom_exact_unique,LDVD,57.38,Une nouvelle histoire pour Brest,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+sans_code:2 - Bretigny,,Bretigny,,,,,,,,,,,homonymie,,,,,,,commune_non_identifiee
+77053,77053,Brie-Comte-Robert,77,,,,19003.0,2023.0,27660.0,13.0,19.93,,nom_exact_unique,LDIV,35.19,Union pour Brie,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+43040,43040,Brioude,43,,,,6527.0,2023.0,23000.0,21.0,13.52,,nom_exact_unique,LDVD,54.1,Brioude 2026 : pour vous et avec vous,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+91114,91114,Brunoy,91,,,,25643.0,2023.0,31120.0,12.2,6.62,,nom_exact_unique,LDVD,55.66,BRUNOY EVIDEMMENT,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+62119,62119,Béthune,62,,,,25224.0,2023.0,21370.0,28.0,9.46,,nom_exact_unique,LUDI,65.07,"PROCHE DE VOUS, FORTS ENSEMBLE",2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+06027,06027,Cagnes-sur-Mer,06,,,,53354.0,2023.0,27000.0,14.5,17.95,,nom_exact_unique,LUXD,50.21,UN NOUVEAU MAIRE POUR CAGNES-SUR-MER,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+66037,66037,Canet-en-Roussillon,66,,,,13227.0,2023.0,25040.0,18.0,22.39,,nom_exact_unique,LDVD,84.4,CONTINUONS ENSEMBLE !,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+31113,31113,Castanet-Tolosan,31,,,,15317.0,2023.0,28040.0,14.0,8.22,,nom_exact_unique,LUG,50.32,Castanet en Action,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie
+63075,63075,Chamalières,63,,,,17509.0,2023.0,31090.0,11.0,3.77,,nom_exact_unique,LUD,69.68,CHAMALIERES AU COEUR 2026,2026,1,resultat_communes_2026_premiert_nuancepol.csv,liste_majoritaire_sans_identite
+73065,73065,Chambéry,73,,,,59964.0,2023.0,24800.0,20.4,20.99,,nom_exact_unique,LUG,45.22,Chambéry avance avec Thierry Repentin,2026,2,resultat_communes_2026_secondt_nuancepol.csv,maire_identifie

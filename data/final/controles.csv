@@ -781,18 +781,301 @@
 1 - Vannes/demande_ddcf88b8d1fd0006,montant_non_lisible,Dépense 10
 1 - Vannes/demande_ddcf88b8d1fd0006,montant_non_lisible,Dépense 11
 1 - Vannes/demande_ddcf88b8d1fd0006,montant_non_lisible,Dépense 12
+1 - Vauvert/demande_7efd48d574f9329e,remboursement_non_etabli,Dépense 6 : lien avec paiement public non attesté
+1 - Vauvert/demande_7efd48d574f9329e,remboursement_non_etabli,Dépense 7 : lien avec paiement public non attesté
+1 - Vauvert/demande_7efd48d574f9329e,remboursement_non_etabli,Dépense 18 : lien avec paiement public non attesté
+1 - Vauvert/demande_7efd48d574f9329e,remboursement_non_etabli,Dépense 19 : lien avec paiement public non attesté
+1 - Vauvert/demande_7efd48d574f9329e,remboursement_non_etabli,Dépense 20 : lien avec paiement public non attesté
+1 - Vauvert/demande_7efd48d574f9329e,remboursement_non_etabli,Dépense 21 : lien avec paiement public non attesté
+1 - Vauvert/demande_7efd48d574f9329e,remboursement_non_etabli,Dépense 27 : lien avec paiement public non attesté
+1 - Vauvert/demande_7efd48d574f9329e,remboursement_non_etabli,Dépense 28 : lien avec paiement public non attesté
+1 - Vauvert/demande_7efd48d574f9329e,remboursement_non_etabli,Dépense 29 : lien avec paiement public non attesté
+1 - Vauvert/demande_7efd48d574f9329e,avertissement_extraction,"[""Dépense 19 : recu=True, mais les sources PDF indiquent False.""]"
+1 - Vendargues/demande_a21a3c304f152756,remboursement_non_etabli,Dépense 5 : lien avec paiement public non attesté
+1 - Vendargues/demande_a21a3c304f152756,remboursement_non_etabli,Dépense 6 : lien avec paiement public non attesté
+1 - Vendargues/demande_a21a3c304f152756,remboursement_non_etabli,Dépense 7 : lien avec paiement public non attesté
+1 - Vendargues/demande_a21a3c304f152756,montant_non_lisible,Dépense 8
+1 - Vendargues/demande_a21a3c304f152756,remboursement_non_etabli,Dépense 14 : lien avec paiement public non attesté
+1 - Vendargues/demande_a21a3c304f152756,remboursement_non_etabli,Dépense 15 : lien avec paiement public non attesté
+1 - Vendargues/demande_a21a3c304f152756,remboursement_non_etabli,Dépense 16 : lien avec paiement public non attesté
+1 - Vendargues/demande_a21a3c304f152756,montant_non_lisible,Dépense 17
+1 - Vernon 27681-01/demande_c74c4c28c1979323,montant_non_lisible,Dépense 1
+1 - Vernon 27681-01/demande_c74c4c28c1979323,montant_non_lisible,Dépense 2
+1 - Vernon 27681-01/demande_c74c4c28c1979323,montant_non_lisible,Dépense 3
+1 - Vernon 27681-01/demande_c74c4c28c1979323,montant_non_lisible,Dépense 4
+1 - Vernon 27681-01/demande_c74c4c28c1979323,montant_non_lisible,Dépense 5
+1 - Vernon 27681-01/demande_c74c4c28c1979323,montant_non_lisible,Dépense 6
+1 - Vernon 27681-01/demande_c74c4c28c1979323,montant_non_lisible,Dépense 7
+1 - Vernon 27681-01/demande_c74c4c28c1979323,montant_non_lisible,Dépense 8
+1 - Vernon 27681-01/demande_c74c4c28c1979323,montant_non_lisible,Dépense 9
+1 - Vernon 27681-01/demande_c74c4c28c1979323,montant_non_lisible,Dépense 10
+1 - Vernon 27681-01/demande_c74c4c28c1979323,montant_non_lisible,Dépense 11
+1 - Vernon 27681-01/demande_c74c4c28c1979323,montant_non_lisible,Dépense 12
+1 - Vernon 27681-01/demande_c74c4c28c1979323,montant_non_lisible,Dépense 13
+1 - Vernon 27681-01/demande_c74c4c28c1979323,montant_non_lisible,Dépense 14
+1 - Vernon 27681-01/demande_c74c4c28c1979323,montant_non_lisible,Dépense 15
+1 - Vernon 27681-01/demande_c74c4c28c1979323,montant_non_lisible,Dépense 16
+1 - Vernon 27681-01/demande_c74c4c28c1979323,montant_non_lisible,Dépense 17
+1 - Vernon 27681-01/demande_c74c4c28c1979323,montant_non_lisible,Dépense 18
+1 - Vernon 27681-01/demande_c74c4c28c1979323,montant_non_lisible,Dépense 19
+1 - Vernon 27681-01/demande_c74c4c28c1979323,montant_non_lisible,Dépense 20
+1 - Vernon 27681-01/demande_c74c4c28c1979323,montant_non_lisible,Dépense 21
+1 - Vernon 27681-01/demande_c74c4c28c1979323,montant_non_lisible,Dépense 22
+1 - Vernon 27681-01/demande_c74c4c28c1979323,montant_non_lisible,Dépense 23
+1 - Vernon 27681-01/demande_c74c4c28c1979323,montant_non_lisible,Dépense 24
+1 - Vernon 27681-01/demande_c74c4c28c1979323,montant_non_lisible,Dépense 25
+1 - Vernon 27681-01/demande_c74c4c28c1979323,montant_non_lisible,Dépense 26
+1 - Vernon 27681-01/demande_c74c4c28c1979323,montant_non_lisible,Dépense 27
+1 - Vernon 27681-01/demande_c74c4c28c1979323,montant_non_lisible,Dépense 28
+1 - Vernon 27681-01/demande_c74c4c28c1979323,montant_non_lisible,Dépense 29
+1 - Vernon 27681-01/demande_c74c4c28c1979323,montant_non_lisible,Dépense 30
+1 - Vernon 27681-01/demande_c74c4c28c1979323,montant_non_lisible,Dépense 31
+1 - Vernon 27681-01/demande_c74c4c28c1979323,montant_non_lisible,Dépense 32
+1 - Vernon 27681-01/demande_c74c4c28c1979323,montant_non_lisible,Dépense 33
+1 - Vernon 27681-01/demande_c74c4c28c1979323,montant_non_lisible,Dépense 34
+1 - Vernon 27681-01/demande_c74c4c28c1979323,montant_non_lisible,Dépense 35
+1 - Vernon 27681-01/demande_c74c4c28c1979323,montant_non_lisible,Dépense 36
+1 - Vernon 27681-01/demande_c74c4c28c1979323,montant_non_lisible,Dépense 37
+1 - Vernon 27681-01/demande_c74c4c28c1979323,montant_non_lisible,Dépense 38
+1 - Vernon 27681-01/demande_c74c4c28c1979323,montant_non_lisible,Dépense 39
+1 - Vesoul/demande_3adafcb5aadef552,montant_non_lisible,Dépense 9
+1 - Vesoul/demande_3adafcb5aadef552,remboursement_non_etabli,Dépense 20 : lien avec paiement public non attesté
+1 - Vesoul/demande_3adafcb5aadef552,avertissement_extraction,"[""Dépense 9 : mention_officielle=True, mais les sources PDF indiquent False."", ""Dépense 15 : mention_officielle=True, mais les sources PDF indiquent False.""]"
+1 - Villecresnes/demande_256c8caa1e36f43d,remboursement_non_etabli,Dépense 5 : lien avec paiement public non attesté
+1 - Villecresnes/demande_256c8caa1e36f43d,remboursement_non_etabli,Dépense 6 : lien avec paiement public non attesté
+1 - Villecresnes/demande_256c8caa1e36f43d,remboursement_non_etabli,Dépense 7 : lien avec paiement public non attesté
+1 - Villecresnes/demande_256c8caa1e36f43d,remboursement_non_etabli,Dépense 8 : lien avec paiement public non attesté
+1 - Villecresnes/demande_256c8caa1e36f43d,remboursement_non_etabli,Dépense 9 : lien avec paiement public non attesté
+1 - Villecresnes/demande_256c8caa1e36f43d,remboursement_non_etabli,Dépense 15 : lien avec paiement public non attesté
+1 - Villecresnes/demande_256c8caa1e36f43d,remboursement_non_etabli,Dépense 16 : lien avec paiement public non attesté
+1 - Villecresnes/demande_256c8caa1e36f43d,remboursement_non_etabli,Dépense 17 : lien avec paiement public non attesté
+1 - Villecresnes/demande_256c8caa1e36f43d,remboursement_non_etabli,Dépense 18 : lien avec paiement public non attesté
+1 - Villecresnes/demande_256c8caa1e36f43d,remboursement_non_etabli,Dépense 19 : lien avec paiement public non attesté
+1 - Villecresnes/demande_256c8caa1e36f43d,remboursement_non_etabli,Dépense 20 : lien avec paiement public non attesté
+1 - Villecresnes/demande_256c8caa1e36f43d,remboursement_non_etabli,Dépense 21 : lien avec paiement public non attesté
+1 - Villefranche-sur-Saône/demande_1cdad092bec52dbb,remboursement_non_etabli,Dépense 1 : lien avec paiement public non attesté
+1 - Villefranche-sur-Saône/demande_1cdad092bec52dbb,remboursement_non_etabli,Dépense 2 : lien avec paiement public non attesté
+1 - Villefranche-sur-Saône/demande_1cdad092bec52dbb,remboursement_non_etabli,Dépense 3 : lien avec paiement public non attesté
+1 - Villefranche-sur-Saône/demande_1cdad092bec52dbb,remboursement_non_etabli,Dépense 4 : lien avec paiement public non attesté
+1 - Villefranche-sur-Saône/demande_1cdad092bec52dbb,remboursement_non_etabli,Dépense 5 : lien avec paiement public non attesté
+1 - Villefranche-sur-Saône/demande_1cdad092bec52dbb,remboursement_non_etabli,Dépense 6 : lien avec paiement public non attesté
+1 - Villefranche-sur-Saône/demande_1cdad092bec52dbb,remboursement_non_etabli,Dépense 7 : lien avec paiement public non attesté
+1 - Villefranche-sur-Saône/demande_1cdad092bec52dbb,remboursement_non_etabli,Dépense 8 : lien avec paiement public non attesté
+1 - Villefranche-sur-Saône/demande_1cdad092bec52dbb,remboursement_non_etabli,Dépense 9 : lien avec paiement public non attesté
+1 - Villefranche-sur-Saône/demande_1cdad092bec52dbb,remboursement_non_etabli,Dépense 10 : lien avec paiement public non attesté
+1 - Villefranche-sur-Saône/demande_1cdad092bec52dbb,remboursement_non_etabli,Dépense 11 : lien avec paiement public non attesté
+1 - Villefranche-sur-Saône/demande_1cdad092bec52dbb,remboursement_non_etabli,Dépense 12 : lien avec paiement public non attesté
+1 - Villefranche-sur-Saône/demande_1cdad092bec52dbb,remboursement_non_etabli,Dépense 13 : lien avec paiement public non attesté
+1 - Villefranche-sur-Saône/demande_1cdad092bec52dbb,remboursement_non_etabli,Dépense 14 : lien avec paiement public non attesté
+1 - Villefranche-sur-Saône/demande_1cdad092bec52dbb,remboursement_non_etabli,Dépense 15 : lien avec paiement public non attesté
+1 - Villefranche-sur-Saône/demande_1cdad092bec52dbb,remboursement_non_etabli,Dépense 16 : lien avec paiement public non attesté
+1 - Villefranche-sur-Saône/demande_1cdad092bec52dbb,remboursement_non_etabli,Dépense 17 : lien avec paiement public non attesté
+1 - Villefranche-sur-Saône/demande_1cdad092bec52dbb,remboursement_non_etabli,Dépense 18 : lien avec paiement public non attesté
+1 - Villefranche-sur-Saône/demande_1cdad092bec52dbb,remboursement_non_etabli,Dépense 19 : lien avec paiement public non attesté
+1 - Villefranche-sur-Saône/demande_1cdad092bec52dbb,remboursement_non_etabli,Dépense 20 : lien avec paiement public non attesté
+1 - Villemur-sur-Tarn/demande_a3989ebf006f7f04,remboursement_non_etabli,Dépense 1 : lien avec paiement public non attesté
+1 - Villemur-sur-Tarn/demande_a3989ebf006f7f04,remboursement_non_etabli,Dépense 2 : lien avec paiement public non attesté
+1 - Villemur-sur-Tarn/demande_a3989ebf006f7f04,remboursement_non_etabli,Dépense 3 : lien avec paiement public non attesté
+1 - Villemur-sur-Tarn/demande_a3989ebf006f7f04,remboursement_non_etabli,Dépense 19 : lien avec paiement public non attesté
+1 - Villemur-sur-Tarn/demande_a3989ebf006f7f04,remboursement_non_etabli,Dépense 20 : lien avec paiement public non attesté
+1 - Villemur-sur-Tarn/demande_a3989ebf006f7f04,remboursement_non_etabli,Dépense 21 : lien avec paiement public non attesté
+1 - Villemur-sur-Tarn/demande_a3989ebf006f7f04,remboursement_non_etabli,Dépense 22 : lien avec paiement public non attesté
+1 - Villemur-sur-Tarn/demande_a3989ebf006f7f04,remboursement_non_etabli,Dépense 23 : lien avec paiement public non attesté
+1 - Villemur-sur-Tarn/demande_a3989ebf006f7f04,remboursement_non_etabli,Dépense 24 : lien avec paiement public non attesté
+1 - Villemur-sur-Tarn/demande_a3989ebf006f7f04,remboursement_non_etabli,Dépense 25 : lien avec paiement public non attesté
+1 - Villemur-sur-Tarn/demande_a3989ebf006f7f04,remboursement_non_etabli,Dépense 33 : lien avec paiement public non attesté
+1 - Villemur-sur-Tarn/demande_a3989ebf006f7f04,remboursement_non_etabli,Dépense 34 : lien avec paiement public non attesté
+1 - Villemur-sur-Tarn/demande_a3989ebf006f7f04,remboursement_non_etabli,Dépense 38 : lien avec paiement public non attesté
+1 - Villemur-sur-Tarn/demande_a3989ebf006f7f04,remboursement_non_etabli,Dépense 41 : lien avec paiement public non attesté
+1 - Villemur-sur-Tarn/demande_a3989ebf006f7f04,remboursement_non_etabli,Dépense 46 : lien avec paiement public non attesté
+1 - Villemur-sur-Tarn/demande_a3989ebf006f7f04,remboursement_non_etabli,Dépense 47 : lien avec paiement public non attesté
+1 - Villemur-sur-Tarn/demande_a3989ebf006f7f04,remboursement_non_etabli,Dépense 61 : lien avec paiement public non attesté
+1 - Villemur-sur-Tarn/demande_a3989ebf006f7f04,remboursement_non_etabli,Dépense 62 : lien avec paiement public non attesté
+1 - Villemur-sur-Tarn/demande_a3989ebf006f7f04,remboursement_non_etabli,Dépense 63 : lien avec paiement public non attesté
+1 - Villemur-sur-Tarn/demande_a3989ebf006f7f04,remboursement_non_etabli,Dépense 74 : lien avec paiement public non attesté
+1 - Villenauxe-la-Grande/demande_e82f9db745a17281,remboursement_non_etabli,Dépense 1 : lien avec paiement public non attesté
+1 - Villenauxe-la-Grande/demande_e82f9db745a17281,remboursement_non_etabli,Dépense 2 : lien avec paiement public non attesté
+1 - Villenauxe-la-Grande/demande_e82f9db745a17281,remboursement_non_etabli,Dépense 9 : lien avec paiement public non attesté
+1 - Villenauxe-la-Grande/demande_e82f9db745a17281,remboursement_non_etabli,Dépense 10 : lien avec paiement public non attesté
+1 - Villenauxe-la-Grande/demande_e82f9db745a17281,remboursement_non_etabli,Dépense 11 : lien avec paiement public non attesté
+1 - Villenauxe-la-Grande/demande_e82f9db745a17281,remboursement_non_etabli,Dépense 12 : lien avec paiement public non attesté
+1 - Villenave-d'Ornon/demande_c36c3ecd14c9ad1a,remboursement_non_etabli,Dépense 1 : lien avec paiement public non attesté
+1 - Villenave-d'Ornon/demande_c36c3ecd14c9ad1a,remboursement_non_etabli,Dépense 3 : lien avec paiement public non attesté
+1 - Villenave-d'Ornon/demande_c36c3ecd14c9ad1a,remboursement_non_etabli,Dépense 4 : lien avec paiement public non attesté
+1 - Villenave-d'Ornon/demande_c36c3ecd14c9ad1a,remboursement_non_etabli,Dépense 5 : lien avec paiement public non attesté
+1 - Villenave-d'Ornon/demande_c36c3ecd14c9ad1a,remboursement_non_etabli,Dépense 7 : lien avec paiement public non attesté
+1 - Villenave-d'Ornon/demande_c36c3ecd14c9ad1a,remboursement_non_etabli,Dépense 8 : lien avec paiement public non attesté
+1 - Villenave-d'Ornon/demande_c36c3ecd14c9ad1a,remboursement_non_etabli,Dépense 9 : lien avec paiement public non attesté
+1 - Villenave-d'Ornon/demande_c36c3ecd14c9ad1a,remboursement_non_etabli,Dépense 10 : lien avec paiement public non attesté
+1 - Villenave-d'Ornon/demande_c36c3ecd14c9ad1a,remboursement_non_etabli,Dépense 11 : lien avec paiement public non attesté
+1 - Villenave-d'Ornon/demande_c36c3ecd14c9ad1a,remboursement_non_etabli,Dépense 12 : lien avec paiement public non attesté
+1 - Villenave-d'Ornon/demande_c36c3ecd14c9ad1a,remboursement_non_etabli,Dépense 13 : lien avec paiement public non attesté
+1 - Villenave-d'Ornon/demande_c36c3ecd14c9ad1a,remboursement_non_etabli,Dépense 14 : lien avec paiement public non attesté
+1 - Villenave-d'Ornon/demande_c36c3ecd14c9ad1a,remboursement_non_etabli,Dépense 15 : lien avec paiement public non attesté
+1 - Villenave-d'Ornon/demande_c36c3ecd14c9ad1a,remboursement_non_etabli,Dépense 16 : lien avec paiement public non attesté
+1 - Villenave-d'Ornon/demande_c36c3ecd14c9ad1a,remboursement_non_etabli,Dépense 17 : lien avec paiement public non attesté
+1 - Villenave-d'Ornon/demande_c36c3ecd14c9ad1a,remboursement_non_etabli,Dépense 18 : lien avec paiement public non attesté
+1 - Villenave-d'Ornon/demande_c36c3ecd14c9ad1a,remboursement_non_etabli,Dépense 19 : lien avec paiement public non attesté
+1 - Villenave-d'Ornon/demande_c36c3ecd14c9ad1a,remboursement_non_etabli,Dépense 20 : lien avec paiement public non attesté
+1 - Villenave-d'Ornon/demande_c36c3ecd14c9ad1a,remboursement_non_etabli,Dépense 21 : lien avec paiement public non attesté
+1 - Villeneuve-d'Ascq/demande_60f590d76f40927e,remboursement_non_etabli,Dépense 3 : lien avec paiement public non attesté
+1 - Villeneuve-d'Ascq/demande_60f590d76f40927e,remboursement_non_etabli,Dépense 4 : lien avec paiement public non attesté
+1 - Villeneuve-d'Ascq/demande_60f590d76f40927e,remboursement_non_etabli,Dépense 5 : lien avec paiement public non attesté
+1 - Villeneuve-d'Ascq/demande_60f590d76f40927e,remboursement_non_etabli,Dépense 6 : lien avec paiement public non attesté
+1 - Villeneuve-d'Ascq/demande_60f590d76f40927e,remboursement_non_etabli,Dépense 7 : lien avec paiement public non attesté
+1 - Villeneuve-d'Ascq/demande_60f590d76f40927e,remboursement_non_etabli,Dépense 8 : lien avec paiement public non attesté
+1 - Villeneuve-d'Ascq/demande_60f590d76f40927e,remboursement_non_etabli,Dépense 12 : lien avec paiement public non attesté
+1 - Villeneuve-d'Ascq/demande_60f590d76f40927e,remboursement_non_etabli,Dépense 13 : lien avec paiement public non attesté
+1 - Villeneuve-lès-Avignon/demande_0a90b6333abc7207,remboursement_non_etabli,Dépense 1 : lien avec paiement public non attesté
+1 - Villeneuve-lès-Avignon/demande_0a90b6333abc7207,remboursement_non_etabli,Dépense 2 : lien avec paiement public non attesté
+1 - Villeneuve-lès-Avignon/demande_0a90b6333abc7207,remboursement_non_etabli,Dépense 3 : lien avec paiement public non attesté
+1 - Villeneuve-lès-Avignon/demande_0a90b6333abc7207,remboursement_non_etabli,Dépense 4 : lien avec paiement public non attesté
+1 - Villeneuve-lès-Avignon/demande_0a90b6333abc7207,remboursement_non_etabli,Dépense 5 : lien avec paiement public non attesté
+1 - Villeneuve-lès-Avignon/demande_0a90b6333abc7207,remboursement_non_etabli,Dépense 6 : lien avec paiement public non attesté
+1 - Villeneuve-lès-Avignon/demande_0a90b6333abc7207,remboursement_non_etabli,Dépense 7 : lien avec paiement public non attesté
+1 - Villeneuve-lès-Avignon/demande_0a90b6333abc7207,remboursement_non_etabli,Dépense 8 : lien avec paiement public non attesté
+1 - Villers-lès-Nancy/demande_5e203de7db153c75,montant_non_lisible,Dépense 1
+1 - Villers-lès-Nancy/demande_5e203de7db153c75,montant_non_lisible,Dépense 2
+1 - Villers-lès-Nancy/demande_5e203de7db153c75,montant_non_lisible,Dépense 3
+1 - Wambrechies/demande_81029597b92f41ab,remboursement_non_etabli,Dépense 1 : lien avec paiement public non attesté
+1 - Wambrechies/demande_81029597b92f41ab,remboursement_non_etabli,Dépense 2 : lien avec paiement public non attesté
+1 - Wambrechies/demande_81029597b92f41ab,remboursement_non_etabli,Dépense 3 : lien avec paiement public non attesté
+1 - Wambrechies/demande_81029597b92f41ab,remboursement_non_etabli,Dépense 4 : lien avec paiement public non attesté
+1 - Wambrechies/demande_81029597b92f41ab,remboursement_non_etabli,Dépense 5 : lien avec paiement public non attesté
+1 - Wambrechies/demande_81029597b92f41ab,remboursement_non_etabli,Dépense 8 : lien avec paiement public non attesté
+1 - Wambrechies/demande_81029597b92f41ab,remboursement_non_etabli,Dépense 9 : lien avec paiement public non attesté
+1 - Wambrechies/demande_81029597b92f41ab,remboursement_non_etabli,Dépense 10 : lien avec paiement public non attesté
+1 - Wambrechies/demande_81029597b92f41ab,remboursement_non_etabli,Dépense 13 : lien avec paiement public non attesté
+1 - Wambrechies/demande_81029597b92f41ab,remboursement_non_etabli,Dépense 14 : lien avec paiement public non attesté
+1 - Épinay-sur-Seine/demande_6cfc496dd9023bd5,remboursement_non_etabli,Dépense 28 : lien avec paiement public non attesté
+1 - Épinay-sur-Seine/demande_6cfc496dd9023bd5,remboursement_non_etabli,Dépense 29 : lien avec paiement public non attesté
+1 - Épinay-sur-Seine/demande_6cfc496dd9023bd5,remboursement_non_etabli,Dépense 30 : lien avec paiement public non attesté
+1 - Épinay-sur-Seine/demande_6cfc496dd9023bd5,remboursement_non_etabli,Dépense 33 : lien avec paiement public non attesté
+1 - Étoile-sur-Rhône/demande_016740b6f78c56bd,montant_non_lisible,Dépense 1
+1 - Étoile-sur-Rhône/demande_016740b6f78c56bd,montant_non_lisible,Dépense 2
+12 - Besançon/demande_003a0575bafed8e5,avertissement_extraction,"[""Dépense 3 : mention_officielle=True, mais les sources PDF indiquent False."", ""Dépense 4 : mention_officielle=True, mais les sources PDF indiquent False."", ""Dépense 5 : mention_officielle=True, mais les sources PDF indiquent False."", ""Dépense 6 : mention_officielle=True, mais les sources PDF indiquent False."", ""Dépense 7 : mention_officielle=True, mais les sources PDF indiquent False."", ""Dépense 8 : mention_officielle=True, mais les sources PDF indiquent False."", ""Dépense 11 : mention_officielle=True, mais les sources PDF indiquent False."", ""Dépense 12 : mention_officielle=True, mais les sources PDF indiquent False."", ""Dépense 22 : mention_officielle=True, mais les sources PDF indiquent False."", ""Dépense 23 : mention_officielle=True, mais les sources PDF indiquent False.""]"
+13 - Angers/demande_84c4dc57faebf3ff,montant_non_lisible,Dépense 51
+13 - Angers/demande_84c4dc57faebf3ff,montant_non_lisible,Dépense 142
+15 - Perpignan/demande_b5baac7edccbb39f,remboursement_non_etabli,Dépense 1 : lien avec paiement public non attesté
+15 - Perpignan/demande_b5baac7edccbb39f,remboursement_non_etabli,Dépense 2 : lien avec paiement public non attesté
+15 - Perpignan/demande_b5baac7edccbb39f,remboursement_non_etabli,Dépense 4 : lien avec paiement public non attesté
+15 - Perpignan/demande_b5baac7edccbb39f,remboursement_non_etabli,Dépense 5 : lien avec paiement public non attesté
+15 - Perpignan/demande_b5baac7edccbb39f,remboursement_non_etabli,Dépense 6 : lien avec paiement public non attesté
+15 - Perpignan/demande_b5baac7edccbb39f,remboursement_non_etabli,Dépense 8 : lien avec paiement public non attesté
+15 - Perpignan/demande_b5baac7edccbb39f,remboursement_non_etabli,Dépense 9 : lien avec paiement public non attesté
+15 - Perpignan/demande_b5baac7edccbb39f,remboursement_non_etabli,Dépense 10 : lien avec paiement public non attesté
+16 - Annecy 74010-01/demande_fbaebd41ff6c7b7c,montant_non_lisible,Dépense 1
+2 - Arnouville/demande_44506ef8baf6ad62,remboursement_non_etabli,Dépense 1 : lien avec paiement public non attesté
+2 - Arnouville/demande_44506ef8baf6ad62,remboursement_non_etabli,Dépense 2 : lien avec paiement public non attesté
+2 - Bonneville 74042-01/demande_205a8b54e5e72bf3,montant_non_lisible,Dépense 4
+2 - Bonneville 74042-01/demande_205a8b54e5e72bf3,montant_non_lisible,Dépense 13
+2 - Bonneville 74042-01/demande_205a8b54e5e72bf3,montant_non_lisible,Dépense 14
+2 - Bonneville 74042-01/demande_205a8b54e5e72bf3,montant_non_lisible,Dépense 15
+2 - Brioude/demande_5985bdeb970fe192,remboursement_non_etabli,Dépense 1 : lien avec paiement public non attesté
+2 - Brioude/demande_5985bdeb970fe192,remboursement_non_etabli,Dépense 2 : lien avec paiement public non attesté
+2 - Brioude/demande_5985bdeb970fe192,remboursement_non_etabli,Dépense 3 : lien avec paiement public non attesté
+2 - Brioude/demande_5985bdeb970fe192,remboursement_non_etabli,Dépense 4 : lien avec paiement public non attesté
+2 - Brioude/demande_5985bdeb970fe192,remboursement_non_etabli,Dépense 5 : lien avec paiement public non attesté
+2 - Brioude/demande_5985bdeb970fe192,remboursement_non_etabli,Dépense 6 : lien avec paiement public non attesté
+2 - Brunoy/demande_309edc319e0d773f,remboursement_non_etabli,Dépense 1 : lien avec paiement public non attesté
+2 - Brunoy/demande_309edc319e0d773f,remboursement_non_etabli,Dépense 2 : lien avec paiement public non attesté
+2 - Brunoy/demande_309edc319e0d773f,remboursement_non_etabli,Dépense 3 : lien avec paiement public non attesté
+2 - Brunoy/demande_309edc319e0d773f,remboursement_non_etabli,Dépense 4 : lien avec paiement public non attesté
+2 - Brunoy/demande_309edc319e0d773f,remboursement_non_etabli,Dépense 5 : lien avec paiement public non attesté
+2 - Brunoy/demande_309edc319e0d773f,remboursement_non_etabli,Dépense 6 : lien avec paiement public non attesté
+2 - Brunoy/demande_309edc319e0d773f,remboursement_non_etabli,Dépense 7 : lien avec paiement public non attesté
+2 - Brunoy/demande_309edc319e0d773f,remboursement_non_etabli,Dépense 8 : lien avec paiement public non attesté
+2 - Brunoy/demande_309edc319e0d773f,remboursement_non_etabli,Dépense 11 : lien avec paiement public non attesté
+2 - Brunoy/demande_309edc319e0d773f,remboursement_non_etabli,Dépense 13 : lien avec paiement public non attesté
+2 - Brunoy/demande_309edc319e0d773f,remboursement_non_etabli,Dépense 14 : lien avec paiement public non attesté
+2 - Brunoy/demande_309edc319e0d773f,remboursement_non_etabli,Dépense 15 : lien avec paiement public non attesté
+2 - Brunoy/demande_309edc319e0d773f,remboursement_non_etabli,Dépense 16 : lien avec paiement public non attesté
+2 - Brunoy/demande_309edc319e0d773f,remboursement_non_etabli,Dépense 18 : lien avec paiement public non attesté
+2 - Brunoy/demande_309edc319e0d773f,remboursement_non_etabli,Dépense 21 : lien avec paiement public non attesté
+2 - Brunoy/demande_309edc319e0d773f,remboursement_non_etabli,Dépense 24 : lien avec paiement public non attesté
+2 - Brunoy/demande_309edc319e0d773f,remboursement_non_etabli,Dépense 25 : lien avec paiement public non attesté
+2 - Brunoy/demande_309edc319e0d773f,remboursement_non_etabli,Dépense 27 : lien avec paiement public non attesté
+2 - Brunoy/demande_309edc319e0d773f,remboursement_non_etabli,Dépense 28 : lien avec paiement public non attesté
+2 - Brunoy/demande_309edc319e0d773f,remboursement_non_etabli,Dépense 29 : lien avec paiement public non attesté
+2 - Brunoy/demande_309edc319e0d773f,remboursement_non_etabli,Dépense 33 : lien avec paiement public non attesté
+2 - Brunoy/demande_309edc319e0d773f,remboursement_non_etabli,Dépense 34 : lien avec paiement public non attesté
+2 - Brunoy/demande_309edc319e0d773f,remboursement_non_etabli,Dépense 35 : lien avec paiement public non attesté
+2 - Brunoy/demande_309edc319e0d773f,remboursement_non_etabli,Dépense 37 : lien avec paiement public non attesté
+2 - Brunoy/demande_309edc319e0d773f,remboursement_non_etabli,Dépense 38 : lien avec paiement public non attesté
+2 - Brunoy/demande_309edc319e0d773f,remboursement_non_etabli,Dépense 40 : lien avec paiement public non attesté
+2 - Brunoy/demande_309edc319e0d773f,remboursement_non_etabli,Dépense 41 : lien avec paiement public non attesté
+2 - Brunoy/demande_309edc319e0d773f,montant_non_lisible,Dépense 42
+2 - Brunoy/demande_309edc319e0d773f,remboursement_non_etabli,Dépense 42 : lien avec paiement public non attesté
+2 - Brunoy/demande_309edc319e0d773f,remboursement_non_etabli,Dépense 43 : lien avec paiement public non attesté
+2 - Brunoy/demande_309edc319e0d773f,remboursement_non_etabli,Dépense 44 : lien avec paiement public non attesté
+2 - Brunoy/demande_309edc319e0d773f,remboursement_non_etabli,Dépense 45 : lien avec paiement public non attesté
+2 - Brunoy/demande_309edc319e0d773f,remboursement_non_etabli,Dépense 46 : lien avec paiement public non attesté
+2 - Brunoy/demande_309edc319e0d773f,remboursement_non_etabli,Dépense 47 : lien avec paiement public non attesté
+2 - Brunoy/demande_309edc319e0d773f,remboursement_non_etabli,Dépense 48 : lien avec paiement public non attesté
+2 - Brunoy/demande_309edc319e0d773f,remboursement_non_etabli,Dépense 49 : lien avec paiement public non attesté
+2 - Brunoy/demande_309edc319e0d773f,remboursement_non_etabli,Dépense 50 : lien avec paiement public non attesté
+2 - Brunoy/demande_309edc319e0d773f,remboursement_non_etabli,Dépense 51 : lien avec paiement public non attesté
+2 - Brunoy/demande_309edc319e0d773f,remboursement_non_etabli,Dépense 52 : lien avec paiement public non attesté
+2 - Brunoy/demande_309edc319e0d773f,remboursement_non_etabli,Dépense 53 : lien avec paiement public non attesté
+2 - Brunoy/demande_309edc319e0d773f,remboursement_non_etabli,Dépense 54 : lien avec paiement public non attesté
+2 - Brunoy/demande_309edc319e0d773f,remboursement_non_etabli,Dépense 57 : lien avec paiement public non attesté
+2 - Brunoy/demande_309edc319e0d773f,remboursement_non_etabli,Dépense 59 : lien avec paiement public non attesté
+2 - Brunoy/demande_309edc319e0d773f,remboursement_non_etabli,Dépense 60 : lien avec paiement public non attesté
+2 - Brunoy/demande_309edc319e0d773f,remboursement_non_etabli,Dépense 61 : lien avec paiement public non attesté
+2 - Brunoy/demande_309edc319e0d773f,remboursement_non_etabli,Dépense 62 : lien avec paiement public non attesté
+2 - Brunoy/demande_309edc319e0d773f,remboursement_non_etabli,Dépense 63 : lien avec paiement public non attesté
+2 - Brunoy/demande_309edc319e0d773f,remboursement_non_etabli,Dépense 65 : lien avec paiement public non attesté
+2 - Brunoy/demande_309edc319e0d773f,remboursement_non_etabli,Dépense 66 : lien avec paiement public non attesté
+2 - Brunoy/demande_309edc319e0d773f,remboursement_non_etabli,Dépense 67 : lien avec paiement public non attesté
+2 - Brunoy/demande_309edc319e0d773f,remboursement_non_etabli,Dépense 68 : lien avec paiement public non attesté
+2 - Brunoy/demande_309edc319e0d773f,montant_non_lisible,Dépense 70
+2 - Brunoy/demande_309edc319e0d773f,montant_non_lisible,Dépense 71
+2 - Brunoy/demande_309edc319e0d773f,montant_non_lisible,Dépense 72
+2 - Brunoy/demande_309edc319e0d773f,montant_non_lisible,Dépense 73
+2 - Brunoy/demande_309edc319e0d773f,montant_non_lisible,Dépense 74
+2 - Brunoy/demande_309edc319e0d773f,montant_non_lisible,Dépense 75
+2 - Brunoy/demande_309edc319e0d773f,montant_non_lisible,Dépense 76
+2 - Brunoy/demande_309edc319e0d773f,montant_non_lisible,Dépense 77
+2 - Brunoy/demande_309edc319e0d773f,montant_non_lisible,Dépense 78
+2 - Brunoy/demande_309edc319e0d773f,montant_non_lisible,Dépense 79
+2 - Brunoy/demande_309edc319e0d773f,montant_non_lisible,Dépense 80
+2 - Brunoy/demande_309edc319e0d773f,montant_non_lisible,Dépense 81
+2 - Brunoy/demande_309edc319e0d773f,montant_non_lisible,Dépense 82
+2 - Brunoy/demande_309edc319e0d773f,montant_non_lisible,Dépense 83
+2 - Canet-en-Roussillon/demande_29fce57ba10106e1,remboursement_non_etabli,Dépense 1 : lien avec paiement public non attesté
+2 - Canet-en-Roussillon/demande_29fce57ba10106e1,remboursement_non_etabli,Dépense 18 : lien avec paiement public non attesté
+2 - Canet-en-Roussillon/demande_29fce57ba10106e1,remboursement_non_etabli,Dépense 29 : lien avec paiement public non attesté
+1 - Abancourt/demande_6d42d4cddf73cbd3,commune_non_appariee,Abancourt : homonymie
+1 - Abancourt (59)/demande_04c282a230d12bba,commune_non_appariee,Abancourt (59) : commune_non_identifiee
+1 - Annoeullin/demande_0aa295753ec3b336,commune_non_appariee,Annoeullin : commune_non_identifiee
 1 - Arcs/demande_2fa69694303432ef,commune_non_appariee,Arcs : commune_non_identifiee
 1 - Arpaillargues-et-Aureilhac/demande_b1e4794309bcc6ac,commune_non_appariee,Arpaillargues-et-Aureilhac : commune_non_identifiee
+1 - Berck-sur-Mer/demande_f31405ecceac1152,commune_non_appariee,Berck-sur-Mer : commune_non_identifiee
 1 - Croix/demande_55e5c90881e25802,commune_non_appariee,Croix : homonymie
+1 - Escaud_uvres/demande_fd5e37dd9450587c,commune_non_appariee,Escaud_uvres : commune_non_identifiee
 1 - La Bernardière/demande_7207d82b5095a79c,commune_non_appariee,La Bernardière : commune_non_identifiee
+1 - La Queue-lez-Yvelines/demande_aebb0b80597763d2,commune_non_appariee,La Queue-lez-Yvelines : commune_non_identifiee
+1 - Lure (70204)/demande_4ec24b103af71ddd,commune_non_appariee,Lure (70204) : commune_non_identifiee
 1 - Lyon - 2e arrondissement/demande_77bc6fe30d31127f,commune_non_appariee,Lyon - 2e arrondissement : commune_non_identifiee
 1 - Lyon - 7e arrondissement/demande_1d7b4dfc1ce8fdb6,commune_non_appariee,Lyon - 7e arrondissement : commune_non_identifiee
+1 - Mairie de Brie-Comte-Robert/demande_9cf2fdaac3669ec3,commune_non_appariee,Mairie de Brie-Comte-Robert : commune_non_identifiee
 1 - Mairie de Capesterre-Belle-Eau/demande_d5d723e7c879c313,commune_non_appariee,Mairie de Capesterre-Belle-Eau : commune_non_identifiee
 1 - Mairie de Fontenay-aux-Roses/demande_909e4a80315ed9c9,commune_non_appariee,Mairie de Fontenay-aux-Roses : commune_non_identifiee
 1 - Mairie de Levallois-Perret/demande_13524cf2e9bc9830,commune_non_appariee,Mairie de Levallois-Perret : commune_non_identifiee
 1 - Mairie de Lomme/demande_c3634aad416ca639,commune_non_appariee,Mairie de Lomme : commune_non_identifiee
 1 - Mairie de Mazamet/demande_18f97c7c57013862,commune_non_appariee,Mairie de Mazamet : commune_non_identifiee
+1 - Mairie de Montreuil/demande_41f2de59fa592965,commune_non_appariee,Mairie de Montreuil : commune_non_identifiee
+1 - Mairie de Perenchies/demande_3bb12bd3885c7afc,commune_non_appariee,Mairie de Perenchies : commune_non_identifiee
+1 - Mairie de Portes-lès-Valence/demande_145bdbe1dd5fc5a9,commune_non_appariee,Mairie de Portes-lès-Valence : commune_non_identifiee
 1 - Mairie de Valserhône/demande_a63bd2c411ea82ab,commune_non_appariee,Mairie de Valserhône : commune_non_identifiee
 1 - Mairie de Wattrelos/demande_b7f288b5b1c88f65,commune_non_appariee,Mairie de Wattrelos : commune_non_identifiee
+1 - Mairie déléguée - Cherbourg-Octeville/demande_9366ad7d702b677a,commune_non_appariee,Mairie déléguée - Cherbourg-Octeville : commune_non_identifiee
+1 - Mairie déléguée - Costes/demande_6f09c43ecaaedcec,commune_non_appariee,Mairie déléguée - Costes : commune_non_identifiee
 1 - Mairie déléguée - Oucques-la-Nouvelle/demande_9f5771c15ef19be6,commune_non_appariee,Mairie déléguée - Oucques-la-Nouvelle : commune_non_identifiee
+1 - Mons-en-Baroeul/demande_c2dfe4eab68b1e0b,commune_non_appariee,Mons-en-Baroeul : commune_non_identifiee
 1 - Noeux-les-Mines/demande_83a00e775d3f21d1,commune_non_appariee,Noeux-les-Mines : commune_non_identifiee
+1 - Romagné/demande_8296af960d03ca3b,commune_non_appariee,Romagné : homonymie
+1 - Saline/demande_321b01df5d3971c0,commune_non_appariee,Saline : commune_non_identifiee
+1 - Villejésus/demande_c696968ed9fbf973,commune_non_appariee,Villejésus : commune_non_identifiee
+10 - Antibes-Juan-les-Pins/demande_74b5c33ec8847fc4,commune_non_appariee,Antibes-Juan-les-Pins : commune_non_identifiee
+2 - Bretigny/demande_c53569caa59be145,commune_non_appariee,Bretigny : homonymie
